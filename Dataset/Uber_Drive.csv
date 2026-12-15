@@ -1,0 +1,2016 @@
+﻿START_DATE*,END_DATE*,CATEGORY*,START*,STOP*,MILES*,PURPOSE*
+8/26/2016 7:06,8/26/2016 7:20,Business,Jacksonville,Jacksonville,5,
+8/23/2016 23:24,8/23/2016 23:33,Business,San Francisco,San Francisco,5.6,Charity ($)
+2/19/2016 14:02,2/19/2016 14:10,Business,Karachi,Morrisville,5.4,Airport/Travel
+15-13-2016 99:99,12/4/2016 9:34,Business,Durham,Durham,1.3,Between Offices
+7/16/2016 4:53,7/16/2016 5:09,Business,Fort Pierce,Fort Pierce,13.4,
+7/22/2016 7:39,7/22/2016 7:46,Business,San Francisco,San Francisco,2.9,Airport/Travel
+10/16/2016 17:01,10/16/2016 17:10,Business,Berkeley,West Palm Beach,5,Temporary Site
+10/11/2016 0:20,10/11/2016 0:22,Business,Durham,San Francisco,1.2,Meeting
+5/1/2016 23:19,,Business,Karachi,Karachi,0.5,
+2/28/2016 8:01,2/28/2016 8:03,Business,Morrisville,Islamabad,1.2,
+7/16/2016 21:14,7/16/2016 21:27,Business,Midtown,Durham,10.3,Customer Visit
+10/17/2016 22:50,10/17/2016 22:54,Business,Kissimmee,Kissimmee,1.8,Meal/Entertain
+11/22/2016 0:23,11/22/2016 0:37,Business,Whitebridge,Midtown,5.4,
+9/26/2016 18:32,9/26/2016 18:40,Business,Raleigh,Raleigh,5.8,
+3/16/2016 22:32,3/16/2016 22:43,Business,Cary,Cary,6.3,
+7/15/2016 20:11,7/15/2016 20:18,Business,Lahore,Lahore,3,Temporary Site
+4/12/2016 21:38,4/12/2016 21:46,Business,Downtown,Berkeley,4,Meal/Entertain
+9/23/2016 22:42,9/23/2016 23:26,Business,Chapel Hill,Lahore,16.3,Between Offices
+10/16/2016 13:08,10/16/2016 13:21,Business,Cary,Cary,8.6,
+11/20/2016 17:04,11/20/2016 17:24,Business,West Palm Beach,West Palm Beach,8.5,Temporary Site
+8/2/2016 23:47,8/2/2016 23:54,Business,Downtown,Cary,5.5,
+6/11/2016 20:42,6/11/2016 20:46,Business,Fort Pierce,Islamabad,2.2,Airport/Travel
+9/20/2016 18:28,9/20/2016 18:31,Business,Whitebridge,Whitebridge,2.9,Between Offices
+9/27/2016 17:02,9/27/2016 17:04,Business,Midtown,Whitebridge,1.4,
+10/4/2016 4:57,10/4/2016 5:01,Business,Kissimmee,Kissimmee,1.7,Charity ($)
+11/7/2016 22:04,11/7/2016 22:12,Business,Lahore,Lahore,5.2,Errand/Supplies
+3/29/2016 16:09,3/29/2016 16:21,Business,West Palm Beach,West Palm Beach,10.1,
+10/28/2016 11:59,10/28/2016 12:07,Personal,Whitebridge,Whitebridge,6.2,Temporary Site
+10/1/2016 17:05,10/1/2016 17:35,Personal,West Palm Beach,West Palm Beach,16.7,Moving
+5/16/2016 8:57,5/16/2016 9:25,Business,West Palm Beach,Karachi,8.8,
+10/9/2016 6:03,10/9/2016 6:08,Personal,Morrisville,Morrisville,2.5,Charity ($)
+2/5/2016 2:59,2/5/2016 3:02,Business,Orlando,Orlando,2.7,
+12/16/2016 16:10,12/16/2016 16:25,Business,Fort Pierce,Fort Pierce,5.5,Charity ($)
+12/28/2016 0:39,12/28/2016 0:47,Business,Jacksonville,San Francisco,7,
+4/29/2016 15:01,4/29/2016 15:45,Business,Islamabad,Raleigh,36.7,
+11/23/2016 19:54,11/23/2016 19:57,Business,Orlando,Orlando,2,
+6/13/2016 12:44,6/13/2016 13:12,Business,Cary,Cary,21.2,Customer Visit
+8/22/2016 16:44,8/22/2016 16:47,Business,Downtown,Downtown,2.6,
+8/5/2016 10:18,8/5/2016 11:19,Business,Durham,Raleigh,39.6,Temporary Site
+1/2/2016 0:37,1/2/2016 1:06,Business,Fort Pierce,Durham,11.2,
+11/8/2016 10:19,11/8/2016 10:30,Business,Fort Pierce,Fort Pierce,7.5,
+10/12/2016 16:11,10/12/2016 16:15,Business,Chapel Hill,Chapel Hill,4.1,
+9/8/2016 1:24,9/8/2016 1:26,Business,Unknown Location,Orlando,1,
+7/26/2016 6:35,7/26/2016 6:37,Business,Lahore,Lahore,1,
+6/30/2016 11:03,6/30/2016 11:07,Personal,Orlando,Orlando,3.4,
+3/19/2016 17:26,3/19/2016 18:59,Business,Durham,West Palm Beach,42.7,Customer Visit
+2/16/2016 8:24,2/16/2016 8:34,Business,Islamabad,Islamabad,6.9,Commute
+8/26/2016 23:00,8/26/2016 23:33,Business,Islamabad,Raleigh,15.3,
+2/13/2016 5:31,2/13/2016 5:37,Business,West Palm Beach,West Palm Beach,4.7,
+11/24/2016 15:46,11/24/2016 15:48,Business,Unknown Location,Berkeley,1.5,Commute
+8/22/2016 7:39,8/22/2016 7:50,Business,Cary,Cary,4.1,
+7/1/2016 19:05,7/1/2016 19:24,Business,Islamabad,Islamabad,6.6,Commute
+9/6/2016 0:33,9/6/2016 0:37,Business,San Francisco,Berkeley,1.8,
+7/15/2016 2:27,7/15/2016 2:41,Business,Karachi,Karachi,9,Airport/Travel
+4/13/2016 21:55,4/13/2016 21:58,Business,Unknown Location,Unknown Location,1.3,Commute
+12/10/2016 4:10,12/10/2016 4:12,Business,Morrisville,Morrisville,1.6,Airport/Travel
+9/4/2016 23:46,9/5/2016 0:02,Business,Midtown,Durham,9.7,
+5/13/2016 14:30,5/13/2016 15:18,Business,Raleigh,Raleigh,18,Between Offices
+11/17/2016 13:40,11/17/2016 13:48,Business,Chapel Hill,Islamabad,5,
+7/24/2016 3:40,7/24/2016 3:48,Business,Midtown,Downtown,6.5,Customer Visit
+9/7/2016 16:21,9/7/2016 16:23,Business,San Francisco,San Francisco,0.8,Customer Visit
+9/22/2016 11:35,9/22/2016 11:37,Personal,San Francisco,Raleigh,1.1,Moving
+7/25/2016 23:24,7/25/2016 23:27,Business,Whitebridge,Chapel Hill,2.7,Moving
+12/19/2016 22:44,12/19/2016 23:11,Business,Lahore,Lahore,13.9,Customer Visit
+3/27/2016 5:21,3/27/2016 5:45,Business,Durham,Cary,14.3,
+2/2/2016 19:32,2/2/2016 19:37,Business,Whitebridge,Unknown Location,3.9,
+12/1/2016 9:32,12/1/2016 9:34,Business,Midtown,San Francisco,1.1,Meeting
+2/19/2016 14:06,2/19/2016 14:11,Business,Orlando,Orlando,4.8,Meal/Entertain
+9/26/2016 17:40,9/26/2016 17:49,Business,San Francisco,Downtown,7.5,
+5/29/2016 2:47,5/29/2016 3:03,Business,Durham,Lahore,10.8,Moving
+8/21/2016 12:21,8/21/2016 12:58,Business,Islamabad,Berkeley,31.6,Customer Visit
+7/13/2016 21:21,7/13/2016 21:23,Business,Unknown Location,Cary,0.7,Errand/Supplies
+8/1/2016 7:25,8/1/2016 7:56,Business,Apex,Karachi,10.4,
+11/11/2016 14:14,11/11/2016 14:37,Business,West Palm Beach,Islamabad,11.4,Errand/Supplies
+7/29/2016 11:18,7/29/2016 11:24,Personal,San Francisco,Midtown,3.9,
+12/30/2016 0:48,12/30/2016 1:06,Business,Kissimmee,Apex,10.9,Charity ($)
+3/10/2016 9:37,3/10/2016 10:08,Business,Karachi,Apex,19.8,
+5/29/2016 14:58,5/29/2016 15:00,Business,Cary,Unknown Location,2,Between Offices
+10/10/2016 6:43,10/10/2016 6:48,Business,Midtown,Chapel Hill,4,Meal/Entertain
+7/21/2016 14:07,7/21/2016 14:10,Business,Islamabad,Durham,1.9,Meeting
+8/9/2016 1:41,8/9/2016 2:09,Business,Kissimmee,Kissimmee,19.7,
+3/22/2016 20:39,3/22/2016 21:06,Business,Downtown,Morrisville,9.1,
+1/31/2016 12:45,1/31/2016 13:40,Business,Orlando,Chapel Hill,32.2,
+4/5/2016 20:49,4/5/2016 20:53,Business,San Francisco,San Francisco,3.4,
+8/20/2016 13:53,8/20/2016 14:16,Business,Apex,Unknown Location,21.2,Charity ($)
+1/30/2016 0:44,1/30/2016 0:48,Business,Cary,Cary,3.4,Charity ($)
+10/20/2016 8:44,10/20/2016 10:47,Business,Downtown,Durham,45.6,Commute
+2/3/2016 12:06,2/3/2016 12:13,Business,Chapel Hill,Kissimmee,5.6,Moving
+9/30/2016 7:43,9/30/2016 7:52,Business,Lahore,Lahore,7.8,Customer Visit
+6/30/2016 7:02,6/30/2016 7:12,Business,West Palm Beach,Lahore,6.1,
+8/9/2016 22:17,8/9/2016 22:22,Business,Kissimmee,Morrisville,3,
+6/20/2016 21:06,6/20/2016 21:09,Business,Islamabad,Islamabad,3,Customer Visit
+9/2/2016 7:23,9/2/2016 7:25,Business,Orlando,Orlando,1.2,
+7/11/2016 14:36,7/11/2016 14:38,Business,Apex,Apex,2.4,
+10/4/2016 3:01,10/4/2016 3:05,Business,Raleigh,Raleigh,2.3,Meal/Entertain
+4/23/2016 9:48,4/23/2016 10:02,Business,Whitebridge,Jacksonville,5.1,Commute
+1/26/2016 17:09,1/26/2016 17:15,Business,Chapel Hill,Whitebridge,5,Meeting
+12/24/2016 22:54,12/24/2016 22:56,Business,Downtown,Jacksonville,1.1,Temporary Site
+12/12/2016 11:12,12/12/2016 11:23,Business,Karachi,Downtown,5.6,
+2/8/2016 18:41,2/8/2016 20:33,Personal,Durham,Jacksonville,38.2,Charity ($)
+12/10/2016 9:43,12/10/2016 9:52,Business,Morrisville,Morrisville,8.9,
+9/17/2016 14:35,9/17/2016 14:37,Business,Jacksonville,Jacksonville,1,
+8/19/2016 18:00,8/19/2016 18:05,Business,Apex,Midtown,2.6,
+8/9/2016 10:48,8/9/2016 10:50,Business,Kissimmee,West Palm Beach,0.8,
+7/11/2016 10:33,7/11/2016 10:40,Business,Durham,Whitebridge,3,Charity ($)
+11/2/2016 9:04,11/2/2016 9:14,Business,Whitebridge,Whitebridge,9.7,Between Offices
+8/29/2016 14:08,8/29/2016 14:21,Business,Lahore,Islamabad,6.3,
+11/5/2016 12:29,11/5/2016 12:35,Business,Berkeley,Morrisville,9999,
+12/22/2016 8:24,12/22/2016 8:47,Business,Raleigh,Raleigh,8.7,
+12/25/2016 21:35,12/25/2016 23:55,Business,Islamabad,Islamabad,52.1,Meal/Entertain
+5/20/2016 21:50,5/20/2016 21:58,Business,Chapel Hill,San Francisco,3.7,Meal/Entertain
+11/16/2016 3:22,11/16/2016 3:28,Business,Midtown,Midtown,3.4,
+7/3/2016 14:43,7/3/2016 15:07,Business,Berkeley,Morrisville,9.1,Airport/Travel
+11/21/2016 8:45,11/21/2016 8:54,Business,Orlando,Orlando,7.7,Meeting
+12/3/2016 19:41,12/3/2016 19:50,Business,Downtown,Downtown,4.4,
+1/13/2016 19:11,1/13/2016 19:17,Business,Orlando,Durham,3.8,Charity ($)
+7/31/2016 17:10,7/31/2016 17:38,Business,Raleigh,Raleigh,8.8,
+8/22/2016 13:06,8/22/2016 13:19,Business,Apex,Apex,11.9,Errand/Supplies
+2/15/2016 8:46,2/15/2016 9:17,Business,Chapel Hill,Chapel Hill,13.1,Temporary Site
+2/10/2016 4:46,2/10/2016 4:50,Business,Karachi,San Francisco,2.7,
+4/17/2016 17:14,4/17/2016 17:20,Business,West Palm Beach,San Francisco,4.4,Between Offices
+8/13/2016 22:50,8/13/2016 23:36,Business,Raleigh,Islamabad,34,
+11/6/2016 8:27,11/6/2016 8:29,Personal,Berkeley,Lahore,1.1,Meeting
+5/19/2016 12:42,5/19/2016 12:46,Business,Raleigh,Jacksonville,2.8,Errand/Supplies
+3/9/2016 11:05,3/9/2016 11:08,Business,Morrisville,Kissimmee,2.2,
+7/2/2016 21:27,7/2/2016 21:31,Business,Cary,Cary,2,
+6/23/2016 6:34,6/23/2016 6:37,Business,Midtown,Midtown,2.2,
+6/30/2016 0:57,6/30/2016 1:06,Business,Apex,Islamabad,5.6,Charity ($)
+9/18/2016 9:52,9/18/2016 9:54,Business,Whitebridge,Whitebridge,2.4,
+6/30/2016 12:19,6/30/2016 13:06,Business,Whitebridge,Whitebridge,15,
+12/4/2016 19:28,12/4/2016 19:30,Business,Jacksonville,Jacksonville,1.7,
+9/19/2016 3:20,9/19/2016 3:52,Business,Jacksonville,Lahore,26.2,
+12/15/2016 21:07,12/15/2016 21:18,,Jacksonville,Jacksonville,7.4,Customer Visit
+8/13/2016 1:30,8/13/2016 1:34,Business,Midtown,Cary,1.3,
+7/10/2016 13:40,7/10/2016 13:49,Business,Berkeley,Berkeley,4.6,Errand/Supplies
+10/4/2016 19:54,10/4/2016 20:02,Business,Chapel Hill,Unknown Location,6,
+3/9/2016 21:08,3/9/2016 21:12,Business,Midtown,Unknown Location,3.5,Errand/Supplies
+2/4/2016 10:19,2/4/2016 10:41,Business,Islamabad,Whitebridge,10.1,Commute
+2/14/2016 2:29,2/14/2016 2:35,Business,Karachi,Whitebridge,5.1,
+12/15/2016 14:28,12/15/2016 14:45,Business,Durham,Durham,5.9,Moving
+10/18/2016 9:33,10/18/2016 11:04,Business,Kissimmee,Kissimmee,28.4,
+11/1/2016 4:39,11/1/2016 4:41,Business,Durham,Midtown,1.2,
+2/19/2016 17:29,2/19/2016 17:31,Business,Midtown,Chapel Hill,1.2,Charity ($)
+12/14/2016 11:36,12/14/2016 11:57,Business,West Palm Beach,West Palm Beach,9.2,
+10/7/2016 10:27,10/7/2016 10:47,Business,San Francisco,West Palm Beach,7.5,
+3/2/2016 3:32,3/2/2016 4:00,Business,Kissimmee,Kissimmee,12.7,Temporary Site
+2/20/2016 3:58,2/20/2016 4:10,Business,Morrisville,Apex,11.2,
+12/11/2016 1:32,12/11/2016 1:44,Business,Midtown,Midtown,7.6,Airport/Travel
+9/5/2016 13:49,9/5/2016 14:13,Business,Downtown,Downtown,8.5,Airport/Travel
+5/13/2016 3:19,5/13/2016 3:21,Personal,West Palm Beach,Apex,1.9,Customer Visit
+12/24/2016 2:19,12/24/2016 2:22,Business,Raleigh,Orlando,2.1,
+7/13/2016 11:50,7/13/2016 12:03,Business,Morrisville,Morrisville,4.6,Charity ($)
+9/23/2016 5:38,9/23/2016 5:42,Business,Chapel Hill,Jacksonville,3,
+10/25/2016 9:34,10/25/2016 9:41,Business,Whitebridge,Whitebridge,5.4,
+6/13/2016 1:14,6/13/2016 1:29,Business,Orlando,San Francisco,9.4,
+11/10/2016 13:12,11/10/2016 13:51,Business,Raleigh,Chapel Hill,16,
+8/6/2016 20:46,8/6/2016 20:52,Business,Karachi,Karachi,4.8,Meeting
+6/26/2016 18:44,6/26/2016 18:49,Business,Cary,Jacksonville,4.3,Commute
+6/12/2016 16:58,6/12/2016 17:15,Business,Unknown Location,Berkeley,9.1,
+12/23/2016 2:46,12/23/2016 2:55,Business,Midtown,Cary,3.1,
+11/8/2016 9:52,11/8/2016 9:55,Business,Kissimmee,Kissimmee,1.3,Charity ($)
+9/22/2016 19:52,9/22/2016 19:54,Business,Morrisville,Jacksonville,0.5,Between Offices
+9/4/2016 6:07,9/4/2016 6:19,Business,Karachi,San Francisco,6,
+8/18/2016 6:15,8/18/2016 7:14,Business,Karachi,Karachi,51.1,
+3/16/2016 12:51,3/16/2016 13:09,Personal,San Francisco,Durham,8.2,Temporary Site
+11/8/2016 1:22,11/8/2016 1:28,Personal,Apex,Apex,4,Customer Visit
+3/10/2016 17:22,3/10/2016 17:35,Business,Durham,Midtown,11.4,
+7/20/2016 14:06,7/20/2016 14:22,Business,Jacksonville,Unknown Location,10.5,Meal/Entertain
+6/3/2016 18:05,6/3/2016 18:07,Business,Durham,Durham,2.5,
+11/5/2016 16:49,11/5/2016 16:52,Business,San Francisco,Whitebridge,2.7,
+12/20/2016 1:00,12/20/2016 1:03,Personal,Fort Pierce,Fort Pierce,1.5,Meeting
+8/21/2016 13:25,8/21/2016 13:32,Business,Midtown,Jacksonville,3.7,
+8/28/2016 19:02,8/28/2016 19:14,Business,Downtown,Chapel Hill,8.7,
+3/21/2016 0:35,3/21/2016 0:37,Personal,Chapel Hill,Orlando,1,Charity ($)
+6/19/2016 21:45,6/19/2016 21:57,Business,Whitebridge,Whitebridge,9.2,
+5/18/2016 2:11,5/18/2016 2:23,Business,Durham,Orlando,5.8,Airport/Travel
+5/4/2016 23:59,5/5/2016 0:18,Business,Midtown,Durham,11.6,
+9/21/2016 8:14,9/21/2016 8:26,Business,Kissimmee,Kissimmee,10.1,Commute
+8/19/2016 4:28,8/19/2016 4:30,Business,Lahore,Jacksonville,2.5,Temporary Site
+12/26/2016 7:28,12/26/2016 7:48,Business,Cary,Midtown,8.3,Commute
+2/1/2016 19:11,2/1/2016 19:13,Business,Midtown,Midtown,1.3,Airport/Travel
+3/10/2016 18:38,3/10/2016 20:02,Business,Jacksonville,Jacksonville,69.7,Between Offices
+8/7/2016 7:12,8/7/2016 7:16,Business,Berkeley,Durham,1.8,Commute
+1/31/2016 21:35,1/31/2016 22:10,Business,San Francisco,San Francisco,16.9,
+11/23/2016 3:19,11/23/2016 3:21,Business,Islamabad,Berkeley,2,Between Offices
+7/19/2016 19:40,7/19/2016 19:48,Personal,Kissimmee,Downtown,7.6,
+6/29/2016 3:25,6/29/2016 3:42,Personal,Kissimmee,Kissimmee,6.3,
+10/17/2016 22:10,10/17/2016 22:17,Business,Whitebridge,Cary,3.9,
+12/18/2016 0:50,12/18/2016 1:19,Business,Karachi,Cary,14.6,
+1/15/2016 21:35,1/15/2016 21:50,Business,Apex,Midtown,8.5,Temporary Site
+12/16/2016 18:38,12/16/2016 18:56,Business,Downtown,Midtown,13.7,
+7/23/2016 7:03,7/23/2016 7:05,Business,Durham,Jacksonville,2.6,
+2/21/2016 12:23,2/21/2016 12:28,Business,Unknown Location,Unknown Location,4.7,Temporary Site
+6/17/2016 7:36,6/17/2016 7:38,Business,Morrisville,Morrisville,1.8,Meal/Entertain
+12/15/2016 17:31,12/15/2016 17:43,Business,Lahore,Midtown,8.1,
+1/20/2016 6:38,1/20/2016 6:40,Business,Kissimmee,Raleigh,1.6,Meal/Entertain
+10/14/2016 13:24,10/14/2016 13:31,Business,Midtown,Morrisville,3,
+9/14/2016 4:09,9/14/2016 4:41,Business,Orlando,Kissimmee,19,Meal/Entertain
+8/11/2016 2:13,8/11/2016 2:26,Business,Orlando,Orlando,9.6,
+2/14/2016 20:08,2/14/2016 21:15,Business,Whitebridge,Karachi,48.2,
+2/18/2016 14:28,2/18/2016 14:36,Business,Morrisville,Downtown,6.3,
+12/1/2016 18:42,12/1/2016 19:04,Business,Islamabad,Islamabad,9,Charity ($)
+7/16/2016 5:54,7/16/2016 6:01,Business,Fort Pierce,Berkeley,2.7,
+10/18/2016 21:54,10/18/2016 22:02,Business,Raleigh,Fort Pierce,5.5,Moving
+12/10/2016 20:24,12/10/2016 20:26,Business,West Palm Beach,Jacksonville,1.1,Temporary Site
+5/27/2016 6:03,5/27/2016 6:14,Business,Fort Pierce,Fort Pierce,3.8,Moving
+11/8/2016 0:07,11/8/2016 0:25,Business,Jacksonville,Whitebridge,14.1,
+11/25/2016 23:25,11/25/2016 23:28,Business,Raleigh,Kissimmee,1,
+2/15/2016 4:12,2/15/2016 4:26,Business,Raleigh,Raleigh,4.9,Errand/Supplies
+3/15/2016 9:16,3/15/2016 9:24,Business,West Palm Beach,West Palm Beach,3.8,
+4/16/2016 3:27,4/16/2016 3:43,Business,Karachi,Midtown,14.6,
+2/5/2016 19:12,2/5/2016 19:18,Business,Downtown,Midtown,2.6,
+12/2/2016 8:29,12/2/2016 8:48,Business,West Palm Beach,West Palm Beach,13.3,Airport/Travel
+8/3/2016 13:16,8/3/2016 13:27,Business,Morrisville,Morrisville,8.3,
+11/27/2016 8:40,11/27/2016 9:04,Business,Whitebridge,Whitebridge,11.9,
+5/15/2016 11:10,5/15/2016 11:23,Business,Morrisville,West Palm Beach,9.8,Airport/Travel
+6/26/2016 12:22,6/26/2016 12:26,Business,Cary,Cary,2.1,
+7/9/2016 16:47,7/9/2016 16:56,Business,Orlando,Orlando,8.2,Temporary Site
+3/9/2016 10:51,3/9/2016 10:53,Business,Berkeley,Berkeley,1.7,
+8/24/2016 6:27,8/24/2016 6:39,Business,Orlando,Unknown Location,6.9,Meeting
+12/24/2016 16:38,12/24/2016 17:04,Business,Lahore,Lahore,22.1,
+8/25/2016 2:39,8/25/2016 2:49,Business,Unknown Location,Islamabad,6.3,Between Offices
+10/15/2016 3:31,10/15/2016 3:33,Business,Fort Pierce,Orlando,0.9,Moving
+2/27/2016 5:48,2/27/2016 5:51,Business,Orlando,Jacksonville,1.6,
+2/7/2016 16:25,2/7/2016 16:27,Business,Chapel Hill,Apex,1.5,Moving
+10/9/2016 6:30,10/9/2016 6:33,Business,San Francisco,Midtown,2.1,
+8/5/2016 10:47,8/5/2016 10:59,Business,Cary,Cary,9.3,Between Offices
+8/19/2016 4:31,8/19/2016 4:42,Business,Whitebridge,Whitebridge,9.9,
+2/2/2016 16:56,2/2/2016 16:59,Personal,Raleigh,Midtown,2.6,Customer Visit
+3/18/2016 5:30,3/18/2016 5:32,Business,Fort Pierce,Fort Pierce,0.9,Customer Visit
+10/1/2016 7:59,10/1/2016 8:01,Business,Islamabad,Islamabad,0.5,Charity ($)
+8/21/2016 14:57,8/21/2016 15:20,Personal,Kissimmee,Durham,12.2,
+5/24/2016 3:11,5/24/2016 3:25,Personal,Lahore,Lahore,13.1,Charity ($)
+12/20/2016 13:42,12/20/2016 14:01,Business,Cary,Cary,9.7,
+4/2/2016 3:34,4/2/2016 3:39,Business,Karachi,Whitebridge,1.7,
+3/8/2016 10:04,3/8/2016 10:06,Business,San Francisco,Morrisville,2,
+6/28/2016 10:49,6/28/2016 10:53,Business,Midtown,Karachi,3.4,Errand/Supplies
+4/25/2016 1:31,4/25/2016 1:46,Business,Apex,Berkeley,6.1,
+9/1/2016 8:56,9/1/2016 9:20,Business,Apex,Berkeley,7.7,
+9/5/2016 18:31,9/5/2016 18:40,Business,Unknown Location,Apex,7,Between Offices
+11/15/2016 13:04,11/15/2016 13:14,Business,West Palm Beach,West Palm Beach,4.7,Between Offices
+2/24/2016 4:24,2/24/2016 4:40,Business,Chapel Hill,Berkeley,8.5,Airport/Travel
+8/14/2016 21:29,8/14/2016 21:39,Business,Chapel Hill,Chapel Hill,7.9,Charity ($)
+2/15/2016 0:22,2/15/2016 0:32,Business,Durham,Durham,7.4,Commute
+10/29/2016 13:32,10/29/2016 14:00,Business,Islamabad,Cary,14.6,Airport/Travel
+4/21/2016 1:04,4/21/2016 1:16,Business,Karachi,Karachi,10.1,
+8/24/2016 0:43,8/24/2016 0:56,Business,Lahore,Lahore,4.3,Temporary Site
+1/24/2016 18:23,1/24/2016 18:48,Business,Jacksonville,San Francisco,9.3,Airport/Travel
+11/2/2016 3:24,11/2/2016 3:28,Business,Jacksonville,Jacksonville,2.6,Between Offices
+11/3/2016 2:56,11/3/2016 2:59,Business,Lahore,Lahore,2.8,
+5/22/2016 15:57,5/22/2016 17:22,Business,Orlando,Orlando,30.6,Temporary Site
+12/12/2016 9:01,12/12/2016 9:09,Business,Karachi,Unknown Location,5.1,
+1/21/2016 17:34,1/21/2016 17:51,Business,Lahore,Durham,11.9,
+5/23/2016 6:40,5/23/2016 6:46,Business,Berkeley,Whitebridge,2.4,Meeting
+9/1/2016 15:07,9/1/2016 15:10,Business,Orlando,Kissimmee,1.3,
+12/4/2016 23:36,12/4/2016 23:47,Business,West Palm Beach,West Palm Beach,6.7,Meal/Entertain
+2/8/2016 6:51,2/8/2016 6:54,Business,Midtown,Midtown,3.2,
+9/27/2016 12:40,9/27/2016 12:48,Business,Whitebridge,Whitebridge,5.7,Between Offices
+1/22/2016 4:39,1/22/2016 4:45,Business,Jacksonville,Apex,3.9,
+1/26/2016 8:41,1/26/2016 9:11,Business,Whitebridge,Midtown,20.9,
+11/19/2016 11:29,11/19/2016 11:34,Business,Cary,West Palm Beach,4.8,Errand/Supplies
+2/17/2016 16:09,2/17/2016 16:11,Business,Fort Pierce,Whitebridge,2.3,Between Offices
+8/2/2016 2:35,8/2/2016 2:40,Business,Chapel Hill,Raleigh,5.2,Customer Visit
+11/17/2016 11:26,11/17/2016 11:28,Business,Jacksonville,Fort Pierce,1.5,Errand/Supplies
+1/31/2016 11:34,1/31/2016 11:56,Business,Apex,Whitebridge,14.8,Meal/Entertain
+1/29/2016 18:36,1/29/2016 18:43,Business,Karachi,San Francisco,2.6,Customer Visit
+12/4/2016 17:48,12/4/2016 17:51,Business,Karachi,Karachi,3.1,
+9/23/2016 8:30,9/23/2016 8:34,Business,Jacksonville,Apex,2.8,Errand/Supplies
+2/17/2016 0:45,2/17/2016 0:47,Business,Apex,Apex,0.8,
+6/6/2016 5:29,6/6/2016 5:34,Business,Cary,Chapel Hill,3,
+4/14/2016 7:56,4/14/2016 8:12,Business,Karachi,Downtown,8.5,
+5/17/2016 12:25,5/17/2016 12:40,Business,Cary,Cary,7.4,
+6/12/2016 18:34,6/12/2016 19:23,Business,Fort Pierce,Fort Pierce,18.4,Meal/Entertain
+6/29/2016 9:14,6/29/2016 9:16,Business,Midtown,Orlando,0.7,Meal/Entertain
+3/13/2016 3:16,3/13/2016 5:12,Business,San Francisco,West Palm Beach,62.7,Airport/Travel
+2/20/2016 8:10,2/20/2016 8:18,Business,Midtown,Berkeley,7,
+3/19/2016 11:23,3/19/2016 11:39,Business,San Francisco,San Francisco,13.1,Airport/Travel
+1/31/2016 11:27,1/31/2016 11:39,Business,Downtown,West Palm Beach,6.3,
+8/14/2016 3:39,8/14/2016 4:04,Business,San Francisco,Morrisville,13.9,Airport/Travel
+1/1/2016 20:40,1/1/2016 20:44,Business,Unknown Location,Chapel Hill,2.9,
+11/25/2016 15:19,11/25/2016 15:26,Personal,Apex,Cary,6,
+9/15/2016 11:35,9/15/2016 11:42,Business,Unknown Location,Unknown Location,5.2,
+4/19/2016 1:42,4/19/2016 2:09,Business,Unknown Location,Unknown Location,12.2,Temporary Site
+8/27/2016 3:20,8/27/2016 3:22,Business,Cary,Cary,1.9,Meeting
+3/10/2016 18:31,3/10/2016 18:39,Business,Fort Pierce,Fort Pierce,5.9,Charity ($)
+1/1/2016 18:08,1/1/2016 18:14,Business,Lahore,Fort Pierce,2.8,
+7/5/2016 2:53,7/5/2016 2:57,Business,Lahore,Lahore,2.9,Errand/Supplies
+10/26/2016 5:46,10/26/2016 5:58,Business,Apex,Apex,3.7,
+11/27/2016 21:29,11/27/2016 21:31,Business,Durham,Fort Pierce,1.8,Commute
+9/18/2016 12:21,9/18/2016 12:33,Business,Berkeley,Unknown Location,6.1,
+1/11/2016 2:28,1/11/2016 2:34,Business,Whitebridge,Midtown,3.7,
+7/29/2016 23:37,7/29/2016 23:40,Business,Jacksonville,Jacksonville,2.5,
+7/25/2016 6:36,7/25/2016 6:38,Business,Islamabad,Islamabad,1.2,Moving
+2/19/2016 8:34,2/19/2016 8:42,Business,Cary,Apex,5.4,
+12/21/2016 18:18,12/21/2016 18:59,Business,Islamabad,Karachi,19,
+12/24/2016 11:34,12/24/2016 11:37,Business,Cary,Whitebridge,2.4,Between Offices
+11/20/2016 5:54,11/20/2016 5:56,Business,West Palm Beach,San Francisco,0.9,
+5/14/2016 22:33,5/14/2016 22:35,Business,Berkeley,Berkeley,1.6,Meeting
+3/17/2016 6:15,3/17/2016 6:30,Business,Karachi,Downtown,6.4,
+9/7/2016 2:09,9/7/2016 2:59,Business,Downtown,West Palm Beach,40.5,
+4/9/2016 13:46,4/9/2016 13:48,Business,Apex,Whitebridge,1,Meeting
+8/5/2016 11:08,8/5/2016 11:22,Business,Raleigh,Berkeley,11.7,Charity ($)
+10/23/2016 18:58,10/23/2016 19:41,,Kissimmee,Kissimmee,35.1,Commute
+10/31/2016 22:59,10/31/2016 23:08,Business,Lahore,Morrisville,4.7,Temporary Site
+6/28/2016 15:34,6/28/2016 15:44,Business,Midtown,Orlando,6,Charity ($)
+6/18/2016 12:50,6/18/2016 12:59,Business,Fort Pierce,Fort Pierce,8.2,Charity ($)
+5/25/2016 12:23,5/25/2016 12:25,Business,Kissimmee,Kissimmee,1.5,
+9/3/2016 21:47,9/3/2016 22:01,Business,Islamabad,Whitebridge,8,Commute
+7/23/2016 15:23,7/23/2016 15:29,Business,Cary,Morrisville,2.6,Meal/Entertain
+1/27/2016 14:38,1/27/2016 14:41,Business,Lahore,Raleigh,1.1,Customer Visit
+9/1/2016 6:11,9/1/2016 6:24,Business,Unknown Location,Orlando,6.3,
+11/1/2016 17:33,11/1/2016 17:41,Business,Fort Pierce,West Palm Beach,3.2,Moving
+10/29/2016 23:26,10/29/2016 23:35,Business,Fort Pierce,Fort Pierce,8.2,
+7/9/2016 15:10,7/9/2016 15:28,Business,Chapel Hill,Downtown,11.9,Between Offices
+9/5/2016 3:47,9/5/2016 3:51,Business,Cary,Cary,2.4,Errand/Supplies
+3/21/2016 14:41,3/21/2016 15:03,Business,San Francisco,San Francisco,7.3,Customer Visit
+11/17/2016 14:16,11/17/2016 14:18,Business,Raleigh,Orlando,0.8,
+8/9/2016 4:27,8/9/2016 4:36,Personal,Kissimmee,Lahore,3.1,
+11/27/2016 21:15,11/27/2016 21:27,Business,Jacksonville,Jacksonville,6.2,Between Offices
+12/14/2016 20:53,12/14/2016 21:00,Business,Downtown,Downtown,5.9,
+1/2/2016 13:33,1/2/2016 14:00,Business,West Palm Beach,Unknown Location,9,Charity ($)
+12/20/2016 8:39,12/20/2016 8:45,Business,Apex,Raleigh,4,Customer Visit
+9/14/2016 9:28,9/14/2016 9:30,,Morrisville,Karachi,1.4,
+1/29/2016 16:03,1/29/2016 16:32,Business,Durham,Cary,18.6,Commute
+8/12/2016 11:12,8/12/2016 11:14,Business,Orlando,Downtown,1.4,
+7/31/2016 17:20,7/31/2016 17:35,Business,Fort Pierce,Downtown,14.2,Meal/Entertain
+9/17/2016 11:04,9/17/2016 11:12,Business,Apex,Apex,3.9,
+7/22/2016 1:02,7/22/2016 1:04,Business,Orlando,Morrisville,1.2,
+7/1/2016 8:07,7/1/2016 8:09,Business,Durham,Islamabad,0.5,
+12/30/2016 1:37,12/30/2016 1:40,Business,Downtown,Raleigh,1.2,
+4/22/2016 11:30,4/22/2016 11:33,Business,Cary,Lahore,3,Meal/Entertain
+1/28/2016 13:00,1/28/2016 13:22,Business,Jacksonville,Jacksonville,9.4,
+3/6/2016 7:23,3/6/2016 7:25,Business,Downtown,Downtown,1.8,
+7/13/2016 16:39,7/13/2016 16:46,Business,Morrisville,Berkeley,3.8,
+11/2/2016 4:39,11/2/2016 5:04,Personal,Lahore,Orlando,12.5,Meal/Entertain
+2/21/2016 3:39,2/21/2016 3:45,Business,Fort Pierce,Fort Pierce,4.9,
+5/24/2016 15:15,5/24/2016 15:18,Business,Apex,Raleigh,1.6,
+8/30/2016 12:47,8/30/2016 12:49,Business,Chapel Hill,Chapel Hill,1.3,Airport/Travel
+12/2/2016 4:06,12/2/2016 4:12,Business,Lahore,Apex,4.5,Errand/Supplies
+6/20/2016 14:25,6/20/2016 14:29,Business,Fort Pierce,Fort Pierce,3.2,
+7/10/2016 0:23,7/10/2016 0:31,Business,Morrisville,Morrisville,6.1,Moving
+10/12/2016 7:06,10/12/2016 7:11,Business,Durham,Durham,1.9,
+12/3/2016 16:47,12/3/2016 17:15,Business,Whitebridge,Morrisville,14,
+10/12/2016 17:55,10/12/2016 18:00,Business,Morrisville,Morrisville,2.9,
+1/19/2016 7:10,1/19/2016 7:26,Business,Whitebridge,Karachi,11.6,Temporary Site
+2/28/2016 12:55,2/28/2016 13:00,Business,West Palm Beach,West Palm Beach,4.1,Meeting
+1/27/2016 8:36,1/27/2016 8:40,Business,Islamabad,Downtown,1.6,Customer Visit
+8/1/2016 6:09,8/1/2016 6:22,Business,Durham,Jacksonville,9.4,
+7/29/2016 10:03,7/29/2016 10:05,Business,Lahore,Lahore,1.1,
+10/1/2016 19:55,10/1/2016 20:55,Business,Morrisville,Lahore,30.4,Commute
+9/1/2016 22:59,9/1/2016 23:06,Business,San Francisco,Morrisville,4.2,
+5/17/2016 3:37,5/17/2016 3:39,Business,Cary,Kissimmee,0.7,Charity ($)
+12/18/2016 17:09,12/18/2016 17:43,Business,Lahore,Lahore,21.4,Customer Visit
+3/1/2016 13:46,3/1/2016 14:32,Business,Jacksonville,Chapel Hill,24.1,
+3/13/2016 15:00,3/13/2016 15:13,Business,Islamabad,Islamabad,11.6,Charity ($)
+4/13/2016 11:20,4/13/2016 11:36,Business,Kissimmee,Kissimmee,10.5,Moving
+8/9/2016 3:56,8/9/2016 3:58,Business,Durham,Karachi,1.7,
+2/26/2016 23:34,2/26/2016 23:46,Business,West Palm Beach,West Palm Beach,11,
+6/10/2016 22:08,6/10/2016 22:22,Business,Durham,Whitebridge,12.4,
+2/4/2016 19:52,2/5/2016 0:29,Business,Morrisville,Morrisville,111.4,Errand/Supplies
+11/14/2016 16:43,11/14/2016 16:54,Business,Islamabad,Islamabad,6.6,
+9/27/2016 14:40,9/27/2016 14:45,Business,Downtown,Midtown,2.9,Moving
+1/25/2016 13:34,1/25/2016 13:49,Business,Islamabad,Whitebridge,12.2,Charity ($)
+2/2/2016 0:58,2/2/2016 1:23,Business,Midtown,Jacksonville,10.9,
+6/20/2016 8:45,6/20/2016 9:27,Business,Fort Pierce,Fort Pierce,18,Between Offices
+12/9/2016 2:22,12/9/2016 2:36,Business,West Palm Beach,Whitebridge,11.7,
+12/24/2016 11:25,12/24/2016 11:33,Business,Durham,Unknown Location,6.2,
+8/5/2016 4:47,8/5/2016 5:00,Business,Berkeley,Durham,5.3,Meal/Entertain
+8/31/2016 1:44,8/31/2016 1:46,Business,Raleigh,Durham,1.2,
+9/29/2016 3:40,9/29/2016 4:01,Business,Raleigh,Raleigh,12.6,Meal/Entertain
+5/12/2016 1:02,5/12/2016 1:07,Personal,Berkeley,Kissimmee,3.8,Moving
+7/5/2016 14:55,7/5/2016 15:07,Business,Kissimmee,Kissimmee,7.6,Errand/Supplies
+1/20/2016 14:08,1/20/2016 14:12,Business,West Palm Beach,Whitebridge,2.1,
+12/25/2016 12:09,12/25/2016 12:11,Business,Morrisville,Morrisville,0.6,
+11/23/2016 19:00,11/23/2016 19:03,Business,San Francisco,Karachi,2.6,Errand/Supplies
+2/20/2016 20:55,2/20/2016 21:02,Business,apex,Apex,4.5,
+11/14/2016 14:22,11/14/2016 14:26,Business,Downtown,Jacksonville,3.5,Meal/Entertain
+2/6/2016 20:08,2/6/2016 20:14,Business,Fort Pierce,Fort Pierce,4.3,
+12/29/2016 4:52,12/29/2016 4:55,Business,Raleigh,Durham,1.2,
+10/13/2016 6:09,10/13/2016 6:11,Business,Cary,Whitebridge,1.6,
+8/30/2016 16:22,8/30/2016 16:31,Business,Midtown,Orlando,7.3,Customer Visit
+6/8/2016 21:15,6/8/2016 21:18,Business,Kissimmee,Kissimmee,1.5,Meeting
+10/17/2016 1:09,10/17/2016 1:30,Business,Durham,West Palm Beach,11.7,Errand/Supplies
+9/8/2016 20:36,9/8/2016 20:43,Business,islamabad,Orlando,2.8,
+1/31/2016 10:07,1/31/2016 10:12,Business,Berkeley,Berkeley,3.2,Airport/Travel
+4/16/2016 16:12,4/16/2016 16:44,Business,Morrisville,Morrisville,15.2,Charity ($)
+6/5/2016 21:48,6/5/2016 21:51,Business,Berkeley,Berkeley,2.4,
+6/14/2016 4:37,6/14/2016 4:44,Business,Cary,Morrisville,4,Airport/Travel
+8/2/2016 22:42,8/2/2016 22:47,Business,Karachi,Chapel Hill,2.7,
+5/23/2016 8:40,5/23/2016 9:26,Business,Jacksonville,Apex,25.1,
+7/13/2016 12:18,7/13/2016 12:26,Business,San Francisco,San Francisco,6.9,Between Offices
+12/30/2016 21:37,12/30/2016 21:56,Business,Chapel Hill,Chapel Hill,14,Temporary Site
+8/5/2016 19:46,8/5/2016 19:54,Business,Karachi,Karachi,4.1,
+9/14/2016 18:29,9/14/2016 18:34,Business,Kissimmee,Kissimmee,3.5,
+4/14/2016 18:59,4/14/2016 19:14,Business,Downtown,Downtown,13,Airport/Travel
+11/22/2016 3:34,11/22/2016 3:41,Business,Downtown,Downtown,2.4,
+10/1/2016 7:45,10/1/2016 7:56,Business,Islamabad,Berkeley,5.3,
+10/8/2016 12:44,10/8/2016 13:18,Business,Berkeley,Berkeley,20.9,
+12/7/2016 5:46,12/7/2016 5:56,Business,Karachi,Unknown Location,4.6,
+12/14/2016 8:33,12/14/2016 8:59,Business,Orlando,Orlando,17.5,Meal/Entertain
+9/12/2016 19:05,9/12/2016 19:17,Personal,Jacksonville,Jacksonville,10.3,
+4/6/2016 5:09,4/6/2016 5:12,Business,Midtown,Midtown,1.5,
+7/23/2016 21:58,7/23/2016 22:00,Business,Karachi,Karachi,2.1,Meal/Entertain
+10/5/2016 20:39,10/5/2016 20:48,Business,San Francisco,San Francisco,6.5,Meal/Entertain
+11/21/2016 5:28,11/21/2016 5:41,Business,Lahore,Midtown,5.3,Between Offices
+2/21/2016 0:40,2/21/2016 0:45,Business,Jacksonville,Berkeley,4.4,Charity ($)
+12/13/2016 8:39,12/13/2016 8:42,Business,Lahore,Lahore,2.8,Charity ($)
+8/17/2016 12:08,8/17/2016 12:12,Business,Jacksonville,West Palm Beach,2.4,Temporary Site
+9/17/2016 2:38,9/17/2016 2:42,Business,Apex,West Palm Beach,2.6,
+9/19/2016 15:42,9/19/2016 17:56,Business,Lahore,Raleigh,69,Charity ($)
+8/1/2016 1:17,8/1/2016 1:55,Business,Downtown,Downtown,14.5,Errand/Supplies
+5/14/2016 22:23,5/14/2016 22:27,Business,Cary,West Palm Beach,2.5,Charity ($)
+11/30/2016 21:32,11/30/2016 21:52,Business,Raleigh,Raleigh,17.9,
+8/2/2016 4:44,8/2/2016 4:57,Business,Raleigh,Apex,5.7,
+2/13/2016 19:45,2/13/2016 20:05,Business,Midtown,Downtown,13.2,
+4/10/2016 14:14,4/10/2016 14:23,Business,Kissimmee,Morrisville,7.4,Commute
+9/27/2016 18:46,9/27/2016 18:48,Business,Downtown,Downtown,1.9,Moving
+5/14/2016 4:03,5/14/2016 4:07,Business,Durham,Durham,1.4,Meeting
+10/31/2016 3:55,10/31/2016 4:21,Business,Whitebridge,Whitebridge,15.5,Meeting
+8/25/2016 10:08,8/25/2016 10:12,Business,Morrisville,Morrisville,3.5,Customer Visit
+4/6/2016 23:16,4/6/2016 23:19,Business,Lahore,Lahore,2.5,
+11/17/2016 7:07,11/17/2016 7:19,Business,Morrisville,Morrisville,6,Moving
+4/17/2016 13:17,4/17/2016 14:04,Business,Whitebridge,Downtown,18.4,
+12/13/2016 1:43,12/13/2016 2:03,Business,Kissimmee,Unknown Location,7.5,Errand/Supplies
+6/4/2016 23:17,6/4/2016 23:24,Business,Morrisville,Morrisville,2.8,
+1/5/2016 5:48,1/5/2016 5:55,Business,Lahore,West Palm Beach,6.2,Meal/Entertain
+11/25/2016 23:15,11/25/2016 23:22,Business,Karachi,Karachi,3,Meeting
+4/6/2016 16:59,4/6/2016 17:02,Business,West Palm Beach,San Francisco,2.4,Meeting
+9/12/2016 0:42,9/12/2016 0:59,Personal,Downtown,Downtown,14.4,
+1/28/2016 16:11,1/28/2016 16:45,Business,Karachi,West Palm Beach,12.5,
+12/19/2016 6:10,12/19/2016 6:16,Business,Apex,Jacksonville,5.2,Customer Visit
+9/11/2016 1:24,9/11/2016 1:38,Personal,Orlando,San Francisco,5.8,Airport/Travel
+10/26/2016 18:54,10/26/2016 19:47,Personal,Downtown,Jacksonville,40.9,
+6/28/2016 22:38,6/28/2016 22:49,Business,Durham,Durham,8.8,
+11/22/2016 18:35,11/22/2016 18:53,Business,Midtown,Lahore,7.2,
+4/24/2016 23:32,4/24/2016 23:42,Business,Raleigh,Chapel Hill,3.4,
+3/3/2016 8:16,3/3/2016 8:29,Business,Apex,Apex,6.3,Meal/Entertain
+11/28/2016 14:27,11/28/2016 14:35,Business,Islamabad,Unknown Location,2.6,Charity ($)
+12/3/2016 22:11,12/3/2016 22:13,Business,Lahore,Lahore,1.7,Meal/Entertain
+9/6/2016 14:18,9/6/2016 15:05,Business,Lahore,Cary,24,Moving
+4/6/2016 23:56,4/7/2016 0:05,Business,Cary,Cary,3.4,
+1/2/2016 7:17,1/2/2016 7:21,Business,Orlando,Orlando,2.6,
+12/26/2016 14:45,12/26/2016 14:52,Personal,Berkeley,Berkeley,2.5,Meal/Entertain
+7/4/2016 12:45,7/4/2016 14:33,Business,Downtown,Downtown,55.4,
+3/28/2016 9:32,3/28/2016 9:50,Business,West Palm Beach,Whitebridge,15.3,Meal/Entertain
+11/21/2016 23:08,11/21/2016 23:12,Personal,Raleigh,Cary,2.1,
+5/6/2016 5:17,5/6/2016 5:19,Business,Lahore,Lahore,1.8,Errand/Supplies
+7/12/2016 23:27,7/12/2016 23:30,Business,San Francisco,Berkeley,1.3,Airport/Travel
+12/4/2016 5:16,12/4/2016 5:18,Business,Jacksonville,Jacksonville,0.5,Airport/Travel
+11/13/2016 21:08,11/13/2016 22:16,Business,Kissimmee,Orlando,34.1,Temporary Site
+11/2/2016 6:05,11/2/2016 6:10,Business,Chapel Hill,Cary,3.6,
+3/21/2016 10:54,3/21/2016 11:22,Business,San Francisco,Islamabad,23.8,Meeting
+11/19/2016 1:01,11/19/2016 1:46,Business,Downtown,Unknown Location,27.2,Commute
+11/16/2016 17:57,11/16/2016 17:59,Business,Lahore,Lahore,0.7,
+10/6/2016 8:03,10/6/2016 8:07,Business,Raleigh,Jacksonville,3.4,Between Offices
+12/3/2016 9:43,12/3/2016 10:30,Business,Karachi,Karachi,21.5,
+3/14/2016 19:26,3/14/2016 19:35,Business,Midtown,Chapel Hill,5.8,
+8/21/2016 4:19,8/21/2016 4:30,Business,Kissimmee,San Francisco,6.1,Meal/Entertain
+2/14/2016 6:00,2/14/2016 6:06,Business,San Francisco,Raleigh,3.5,Between Offices
+10/18/2016 10:49,10/18/2016 10:56,Business,West Palm Beach,West Palm Beach,3.7,
+9/15/2016 19:34,9/15/2016 19:46,Business,Downtown,Cary,8.6,
+4/15/2016 20:32,4/15/2016 20:37,Business,Midtown,Midtown,2.9,
+7/9/2016 6:20,7/9/2016 6:46,Business,Karachi,Karachi,14,Meeting
+7/16/2016 9:48,7/16/2016 9:52,Business,Islamabad,Chapel Hill,3.3,
+3/25/2016 4:26,3/25/2016 5:06,Business,Orlando,Karachi,15.6,
+4/24/2016 14:07,4/24/2016 14:14,Business,Durham,San Francisco,5.6,
+7/5/2016 7:10,7/5/2016 7:23,Business,Karachi,Karachi,7.2,Between Offices
+4/21/2016 23:39,4/21/2016 23:43,Business,Apex,Apex,2.6,Meeting
+9/20/2016 7:24,9/20/2016 7:58,Business,Unknown Location,Unknown Location,20.3,Meeting
+11/23/2016 15:12,11/23/2016 15:16,Business,Islamabad,Downtown,2.4,Meal/Entertain
+12/19/2016 15:42,12/19/2016 15:50,Business,San Francisco,San Francisco,6.5,
+7/23/2016 0:56,7/23/2016 1:28,Business,Morrisville,Karachi,10.3,
+5/29/2016 14:05,5/29/2016 14:14,Business,Durham,Apex,7.1,Airport/Travel
+10/4/2016 7:03,10/4/2016 7:07,Business,Kissimmee,Chapel Hill,4.4,
+7/3/2016 3:21,7/3/2016 3:23,Business,Kissimmee,Kissimmee,1.6,
+7/24/2016 23:32,7/24/2016 23:34,Business,Whitebridge,Whitebridge,0.8,
+6/30/2016 16:14,6/30/2016 16:21,Business,Jacksonville,Jacksonville,2.6,
+9/3/2016 17:39,9/3/2016 18:36,Business,Berkeley,Berkeley,24,Airport/Travel
+12/20/2016 18:09,12/20/2016 18:24,Personal,Apex,Apex,13.5,
+11/19/2016 5:38,11/19/2016 5:43,Business,Orlando,Orlando,4.6,Airport/Travel
+9/29/2016 13:02,9/29/2016 13:05,Business,Berkeley,Berkeley,1.7,Meeting
+3/31/2016 21:37,3/31/2016 21:41,Business,Chapel Hill,Chapel Hill,3,Between Offices
+11/6/2016 19:37,11/6/2016 19:43,Business,Morrisville,Unknown Location,3.9,
+6/1/2016 5:29,6/1/2016 5:36,Business,Berkeley,Chapel Hill,5.9,Errand/Supplies
+8/25/2016 11:10,8/25/2016 11:18,Business,Durham,Chapel Hill,6.1,
+1/10/2016 6:22,1/10/2016 7:00,Business,Kissimmee, San Francisco ,15.8,Customer Visit
+2/4/2016 15:12,2/4/2016 15:31,Business,Islamabad,Islamabad,6.1,Temporary Site
+11/18/2016 12:05,11/18/2016 12:35,Business,Morrisville,Whitebridge,9.9,
+9/19/2016 22:43,9/19/2016 22:48,Business,West Palm Beach,Chapel Hill,2,Airport/Travel
+3/17/2016 8:40,3/17/2016 8:42,Business,Midtown,Kissimmee,0.9,Charity ($)
+2/29/2016 5:30,2/29/2016 5:36,Business,Chapel Hill,Unknown Location,2.7,Commute
+10/23/2016 13:23,10/23/2016 13:25,Business,Midtown,Whitebridge,1,Commute
+7/18/2016 14:49,7/18/2016 15:57,Personal,Orlando,Jacksonville,26.8,Airport/Travel
+6/19/2016 12:13,6/19/2016 12:29,Business,San Francisco,Orlando,10.2,Commute
+10/10/2016 14:53,10/10/2016 14:55,Business,Islamabad,Chapel Hill,0.8,Temporary Site
+12/7/2016 3:14,12/7/2016 3:16,Business,Midtown,Midtown,1,
+12/16/2016 8:40,12/16/2016 8:42,Business,Orlando,Orlando,0.8,Customer Visit
+1/12/2016 7:23,1/12/2016 7:25,Personal,Morrisville,Morrisville,1.9,
+10/23/2016 4:52,10/23/2016 4:57,Business,Durham,Durham,4.1,
+11/1/2016 7:50,11/1/2016 7:52,Business,Islamabad,Islamabad,1.1,
+12/8/2016 3:11,12/8/2016 3:25,Business,whitebridge,Orlando,6.8,Moving
+1/28/2016 11:52,1/28/2016 12:09,Business,Downtown,Raleigh,9.1,Moving
+7/31/2016 18:54,7/31/2016 21:44,Business,Lahore,Lahore,77.5,Between Offices
+5/29/2016 3:26,5/29/2016 3:29,Business,Unknown Location,Chapel Hill,2.9,Charity ($)
+11/21/2016 11:57,11/21/2016 12:03,Business,Whitebridge,Kissimmee,5.6,
+8/17/2016 21:02,8/17/2016 21:11,Business,Apex,Apex,4.3,Meeting
+1/22/2016 12:58,1/22/2016 13:13,Business,West Palm Beach,Lahore,4.8,Commute
+9/9/2016 23:48,9/9/2016 23:50,Business,Fort Pierce,Islamabad,0.5,Between Offices
+10/3/2016 21:58,10/3/2016 22:57,Business,West Palm Beach,West Palm Beach,27.2,
+10/22/2016 3:32,10/22/2016 3:37,Business,Lahore,Lahore,2.4,
+9/10/2016 17:55,9/10/2016 17:57,Business,Berkeley,San Francisco,1.2,Errand/Supplies
+12/10/2016 12:10,12/10/2016 12:33,Business,Midtown,Jacksonville,7.8,
+8/25/2016 13:46,8/25/2016 13:56,Business,Morrisville,Morrisville,8.5,Meeting
+11/25/2016 18:33,11/25/2016 18:39,Business,Islamabad,Berkeley,2.3,
+6/8/2016 16:18,6/8/2016 16:20,Business,Fort Pierce,Apex,1.8,Meeting
+10/8/2016 12:01,10/8/2016 12:05,Business,Whitebridge,Cary,3,Meal/Entertain
+11/27/2016 5:38,11/27/2016 5:58,Business,West Palm Beach,Orlando,6.5,Errand/Supplies
+9/20/2016 13:02,9/20/2016 13:15,Business,Downtown,Downtown,8.7,Charity ($)
+11/20/2016 7:25,11/20/2016 7:29,Business,Unknown Location,Midtown,3.7,Between Offices
+8/28/2016 8:39,8/28/2016 8:54,Business,Downtown,Orlando,12.9,Customer Visit
+11/11/2016 14:38,11/11/2016 15:05,Business,Midtown,Whitebridge,14.1,Charity ($)
+8/6/2016 19:25,8/6/2016 19:27,Business,Orlando,Orlando,0.8,
+10/28/2016 0:18,10/28/2016 0:42,Business,Downtown,Durham,8.5,Errand/Supplies
+12/5/2016 1:34,12/5/2016 2:26,Business,Karachi,Karachi,39.5,Customer Visit
+4/22/2016 3:12,4/22/2016 5:15,Business,Whitebridge,Islamabad,58.7,Meal/Entertain
+9/1/2016 18:56,9/1/2016 20:07,Business,Durham,Durham,27.4,Commute
+10/13/2016 14:56,10/13/2016 15:04,Business,Unknown Location,Unknown Location,7.5,Errand/Supplies
+11/20/2016 22:13,11/20/2016 22:15,Business,Whitebridge,Downtown,2.3,
+4/22/2016 22:05,4/22/2016 22:18,Business,Durham,Durham,4.8,
+1/28/2016 17:37,1/28/2016 17:45,Business,Unknown Location,Unknown Location,3.5,
+9/1/2016 6:23,9/1/2016 6:49,Business,Karachi,Karachi,14.5,
+3/27/2016 15:28,3/27/2016 15:39,Business,Jacksonville,San Francisco,5.7,Moving
+3/21/2016 9:34,3/21/2016 10:09,Business,Berkeley,Unknown Location,25,
+12/16/2016 21:48,12/16/2016 21:52,Business,Morrisville,Morrisville,2.3,Temporary Site
+2/15/2016 13:07,2/15/2016 13:47,Business,Midtown,Whitebridge,13.9,Moving
+2/20/2016 15:32,2/20/2016 15:42,Business,West Palm Beach,West Palm Beach,4.6,
+7/14/2016 17:15,7/14/2016 17:34,Business,Cary,Berkeley,10.8,
+11/13/2016 23:11,11/13/2016 23:14,Business,Whitebridge,Unknown Location,2.7,Meeting
+2/5/2016 4:35,2/5/2016 4:40,Business,San Francisco,San Francisco,3.6,
+9/7/2016 17:27,9/7/2016 17:29,Business,Jacksonville,Morrisville,1.7,Airport/Travel
+2/29/2016 3:39,2/29/2016 3:58,Business,Orlando,Lahore,16.5,Airport/Travel
+4/25/2016 23:24,4/25/2016 23:28,Business,Chapel Hill,Kissimmee,2.9,Airport/Travel
+2/9/2016 6:25,2/9/2016 6:50,Business,Cary,Cary,18,Airport/Travel
+1/18/2016 7:59,1/18/2016 8:20,Business,San Francisco,San Francisco,18.2,
+5/31/2016 13:17,5/31/2016 13:37,Business,Apex,Apex,15.9,
+5/8/2016 9:09,5/8/2016 9:20,Business,Apex,Apex,7.8,
+9/18/2016 18:48,9/18/2016 19:10,Business,Lahore,Apex,7.8,
+6/9/2016 6:36,6/9/2016 6:44,Business,Islamabad,Lahore,4.8,Errand/Supplies
+2/3/2016 6:54,2/3/2016 7:32,Business,Islamabad,Morrisville,19.7,
+2/10/2016 17:45,2/10/2016 17:57,Business,Unknown Location,Orlando,8.5,
+5/30/2016 20:38,5/30/2016 20:45,Business,Chapel Hill,Islamabad,6.4,
+8/6/2016 7:20,8/6/2016 7:22,Business,Jacksonville,Downtown,1.7,Customer Visit
+5/22/2016 22:47,5/22/2016 22:50,Business,Cary,Cary,2.2,Temporary Site
+8/12/2016 16:54,8/12/2016 16:58,Business,Orlando,Downtown,2.1,
+10/18/2016 0:05,10/18/2016 0:39,Business,Durham,Downtown,10.4,
+8/6/2016 7:57,8/6/2016 8:55,Personal,Downtown,West Palm Beach,26,Moving
+5/16/2016 13:55,5/16/2016 14:05,Business,Midtown,Midtown,4.8,
+11/2/2016 5:38,11/2/2016 5:41,Business,Karachi,Karachi,1.9,Commute
+2/1/2016 17:40,2/1/2016 17:42,Business,Unknown Location,Durham,2.4,
+9/28/2016 7:06,9/28/2016 7:28,Business,Kissimmee,Raleigh,14.3,Meal/Entertain
+10/11/2016 14:59,10/11/2016 15:03,Business,Jacksonville,Apex,4.1,
+12/24/2016 17:58,12/24/2016 18:01,Business,San Francisco,Morrisville,1.6,Moving
+12/22/2016 8:10,12/22/2016 8:58,Business,Islamabad,Jacksonville,23.9,Meal/Entertain
+5/6/2016 18:37,5/6/2016 18:48,Business,Fort Pierce,Fort Pierce,6.5,Errand/Supplies
+6/29/2016 4:42,6/29/2016 4:44,Business,Orlando,Orlando,0.5,Between Offices
+7/6/2016 11:53,7/6/2016 11:55,Business,Morrisville,Morrisville,1.8,Charity ($)
+3/1/2016 4:37,3/1/2016 5:00,Business,Raleigh,Raleigh,14.2,Charity ($)
+12/9/2016 21:46,12/9/2016 21:48,Business,Downtown,Downtown,0.9,
+6/3/2016 10:11,6/3/2016 10:26,Business,Downtown,Durham,6.6,
+2/19/2016 9:26,2/19/2016 9:28,Business,Jacksonville,Jacksonville,1.7,Commute
+11/15/2016 17:53,11/15/2016 17:59,Business,Chapel Hill,Islamabad,3.4,Customer Visit
+9/4/2016 0:51,9/4/2016 0:58,Business,West Palm Beach,West Palm Beach,6.1,
+8/17/2016 7:08,8/17/2016 7:25,Business,Islamabad,West Palm Beach,9.4,
+11/3/2016 4:57,11/3/2016 5:07,Business,Berkeley,Whitebridge,4.9,Between Offices
+10/15/2016 0:26,10/15/2016 0:34,Business,Morrisville,Lahore,5.5,
+4/23/2016 0:01,4/23/2016 0:04,Business,Orlando,Durham,2.8,
+2/10/2016 2:19,2/10/2016 2:30,Business,Raleigh,Kissimmee,10.3,Customer Visit
+2/1/2016 10:16,2/1/2016 10:22,Business,Islamabad,Islamabad,4,Charity ($)
+7/6/2016 20:16,7/6/2016 20:28,Business,Kissimmee,Apex,10.1,Meeting
+7/18/2016 10:23,7/18/2016 10:34,Business,Whitebridge,Lahore,9.7,
+7/11/2016 2:04,7/11/2016 2:07,Business,San Francisco,San Francisco,3.2,
+8/5/2016 8:12,8/5/2016 8:16,Business,Downtown,Downtown,3,
+3/16/2016 1:17,3/16/2016 1:23,Business,West Palm Beach,Midtown,4.6,
+6/16/2016 8:13,6/16/2016 8:32,Business,Midtown,Berkeley,11.4,Between Offices
+10/26/2016 1:32,10/26/2016 1:37,Personal,Kissimmee,Kissimmee,3.5,Airport/Travel
+5/15/2016 4:37,5/15/2016 4:39,Business,Apex,Jacksonville,1.1,
+11/24/2016 15:39,11/24/2016 15:45,Business,Unknown Location,Orlando,5.8,Meeting
+11/15/2016 2:41,11/15/2016 3:07,Business,Fort Pierce,Fort Pierce,11.1,
+11/6/2016 4:20,11/6/2016 4:51,Business,Unknown Location,Chapel Hill,13.4,Commute
+7/18/2016 22:28,7/18/2016 22:35,Business,Downtown,Lahore,5.8,Temporary Site
+3/17/2016 20:34,3/17/2016 21:31,Business,Cary,Cary,28.9,Between Offices
+12/11/2016 6:00,12/11/2016 6:12,Business,Raleigh,Downtown,6.5,Meal/Entertain
+6/10/2016 14:36,6/10/2016 14:42,Business,Raleigh,Raleigh,4.5,Airport/Travel
+7/2/2016 4:53,7/2/2016 4:57,Business,Midtown,Berkeley,1.9,Meeting
+8/25/2016 3:43,8/25/2016 4:08,Business,San Francisco,San Francisco,19.5,Airport/Travel
+1/15/2016 0:53,1/15/2016 1:07,Business,Chapel Hill,Chapel Hill,10.7,
+3/28/2016 12:13,3/28/2016 12:18,Business,Jacksonville,Jacksonville,4.6,
+3/14/2016 19:11,3/14/2016 19:21,Business,Cary,Cary,4.4,
+12/9/2016 16:14,12/9/2016 16:21,Business,Downtown,Downtown,5.7,
+11/18/2016 16:42,11/18/2016 17:03,Business,Durham,Durham,9.6,Commute
+11/10/2016 18:03,11/10/2016 18:24,Business,Jacksonville,Apex,15.1,
+7/17/2016 16:22,7/17/2016 16:34,Business,Karachi,Karachi,8.4,Charity ($)
+11/22/2016 8:53,11/22/2016 9:02,Business,Chapel Hill,Chapel Hill,6.7,Charity ($)
+2/29/2016 13:19,2/29/2016 13:32,Business,Morrisville,Morrisville,11.6,
+4/27/2016 10:27,4/27/2016 10:37,Business,San Francisco,Midtown,6.1,Commute
+3/29/2016 1:52,3/29/2016 2:12,Business,West Palm Beach,Kissimmee,6.6,
+8/9/2016 20:54,8/9/2016 21:22,Business,Fort Pierce,Fort Pierce,11.5,
+7/1/2016 6:56,7/1/2016 6:58,Business,Fort Pierce,Kissimmee,1.7,
+5/5/2016 21:20,5/5/2016 21:41,Business,Unknown Location,Lahore,7.2,Meeting
+12/9/2016 20:00,12/9/2016 20:02,Business,West Palm Beach,Lahore,1.6,
+8/24/2016 1:34,8/24/2016 1:36,Business,Orlando,Fort Pierce,2.1,Moving
+10/14/2016 7:10,10/14/2016 7:31,Business,Chapel Hill,Chapel Hill,7.2,
+2/29/2016 21:26,2/29/2016 21:29,Business,Whitebridge,Raleigh,1.7,
+9/15/2016 0:03,9/15/2016 0:05,Business,Fort Pierce,Karachi,2.3,Customer Visit
+2/13/2016 23:27,2/13/2016 23:57,Personal,Berkeley,Downtown,10.1,Meeting
+9/3/2016 9:13,9/3/2016 9:18,Business,Raleigh,Raleigh,3.5,Between Offices
+10/20/2016 12:02,10/20/2016 12:07,Business,Downtown,Downtown,3.7,Commute
+3/28/2016 13:01,3/28/2016 13:12,Business,Berkeley,Berkeley,8.2,
+10/3/2016 4:53,10/3/2016 4:56,Business,San Francisco,Unknown Location,1.3,
+1/5/2016 21:24,1/5/2016 21:26,Business,Midtown,Midtown,1.6,Customer Visit
+9/30/2016 14:37,9/30/2016 14:43,Business,Apex,Apex,5.2,Meeting
+8/21/2016 3:46,8/21/2016 3:49,Business,Karachi,Islamabad,2.3,Moving
+1/5/2016 19:06,1/5/2016 19:08,Business,Raleigh,Raleigh,1,
+11/26/2016 9:59,11/26/2016 10:08,Business,Unknown Location,Orlando,4.1,Customer Visit
+9/9/2016 18:43,9/9/2016 18:45,Business,Apex,West Palm Beach,0.5,
+8/5/2016 4:51,8/5/2016 4:55,Personal,Durham,Durham,2.4,
+9/29/2016 23:11,9/29/2016 23:21,Business,Unknown Location,Lahore,4.7,Charity ($)
+11/1/2016 19:38,11/1/2016 19:49,Business,Durham,Durham,9.2,Customer Visit
+5/29/2016 14:20,5/29/2016 14:23,Business,Chapel Hill,Orlando,1.7,Customer Visit
+7/30/2016 15:21,7/30/2016 15:34,Business,Unknown Location,Unknown Location,11.2,
+11/2/2016 20:45,11/2/2016 20:47,Personal,Jacksonville,Fort Pierce,1.1,Charity ($)
+8/15/2016 3:23,8/15/2016 3:26,Business,Kissimmee,Midtown,2.8,
+8/26/2016 6:54,8/26/2016 6:57,Business,San Francisco,Lahore,2.8,Charity ($)
+7/23/2016 8:06,7/23/2016 8:45,Business,Jacksonville,Jacksonville,22.5,Between Offices
+9/11/2016 23:08,9/11/2016 23:11,Personal,Unknown Location,Fort Pierce,2,
+5/3/2016 11:20,5/3/2016 11:23,Business,Downtown,West Palm Beach,1.4,Meal/Entertain
+9/21/2016 2:43,9/21/2016 2:46,Business,San Francisco,San Francisco,2.5,Airport/Travel
+7/3/2016 6:16,7/3/2016 6:20,Business,Kissimmee,Midtown,1.5,Temporary Site
+8/15/2016 21:09,8/15/2016 21:46,Business,San Francisco,San Francisco,29.1,Meal/Entertain
+4/17/2016 20:46,4/17/2016 21:06,Personal,Berkeley,Jacksonville,9.3,
+10/18/2016 20:10,10/18/2016 20:30,Business,Unknown Location,Karachi,9,Airport/Travel
+7/29/2016 5:26,7/29/2016 5:35,Business,Berkeley,West Palm Beach,3.8,
+7/24/2016 6:37,7/24/2016 6:43,Business,Morrisville,Whitebridge,2.3,Moving
+12/18/2016 10:12,12/18/2016 10:17,Business,Chapel Hill,Chapel Hill,3.8,
+6/14/2016 8:40,6/14/2016 8:59,Business,Durham,Durham,8.8,
+6/9/2016 9:53,6/9/2016 9:55,Business,Fort Pierce,Fort Pierce,2.1,Airport/Travel
+10/5/2016 2:35,10/5/2016 2:39,Business,Unknown Location,Unknown Location,1.8,
+10/28/2016 19:04,10/28/2016 19:06,Business,San Francisco,Apex,1.6,Charity ($)
+12/8/2016 19:02,12/8/2016 19:11,Business,Orlando,Karachi,6.6,Meal/Entertain
+7/24/2016 18:26,7/24/2016 18:40,Business,Orlando,Apex,9.4,Meeting
+12/23/2016 10:44,12/23/2016 10:49,Business,Chapel Hill,Karachi,3.2,
+5/5/2016 12:59,5/5/2016 13:20,Business,Berkeley,Berkeley,16.8,Charity ($)
+12/8/2016 3:50,12/8/2016 3:54,Business,Kissimmee,Chapel Hill,3.9,
+3/20/2016 23:43,3/20/2016 23:49,Business,Whitebridge,Whitebridge,5.5,
+4/11/2016 19:42,4/11/2016 20:07,Personal,Jacksonville,Jacksonville,8,Moving
+3/27/2016 3:21,3/27/2016 3:43,Business,Durham,Chapel Hill,17.9,
+4/13/2016 4:21,4/13/2016 4:26,Business,Apex,Apex,5,Between Offices
+10/30/2016 12:45,10/30/2016 12:54,Business,Morrisville,Morrisville,5.1,
+5/1/2016 19:12,5/1/2016 19:16,Business,Unknown Location,Unknown Location,3.7,Commute
+12/1/2016 21:44,12/1/2016 21:47,Business,Raleigh,Durham,2.4,Errand/Supplies
+11/17/2016 4:11,11/17/2016 4:15,Business,Orlando,Orlando,2.5,
+12/20/2016 21:47,12/20/2016 21:50,Business,Fort Pierce,Cary,2.5,Between Offices
+7/4/2016 6:12,7/4/2016 6:14,Business,Fort Pierce,Midtown,1.3,Airport/Travel
+6/1/2016 0:12,6/1/2016 0:17,Business,Durham,Berkeley,3,Meeting
+2/3/2016 3:26,2/3/2016 4:42,Business,Morrisville,Whitebridge,40.9,Temporary Site
+8/18/2016 14:31,8/18/2016 15:04,Business,Downtown,Islamabad,12.8,Airport/Travel
+6/19/2016 14:41,6/19/2016 15:17,Business,Islamabad,Islamabad,30.3,
+11/19/2016 21:30,11/19/2016 21:48,Personal,Kissimmee,Midtown,11.7,Moving
+10/16/2016 16:16,10/16/2016 16:28,Business,Apex,Apex,10.1,Meeting
+3/13/2016 17:58,3/13/2016 18:00,Business,Orlando,Lahore,0.5,Between Offices
+2/13/2016 20:49,2/13/2016 20:56,Business,Downtown,Morrisville,3.8,
+9/2/2016 0:39,9/2/2016 0:43,Business,West Palm Beach,Unknown Location,3.5,Errand/Supplies
+12/24/2016 14:30,12/24/2016 14:49,Business,Kissimmee,Whitebridge,13.2,Errand/Supplies
+2/23/2016 21:40,2/23/2016 21:42,Business,Chapel Hill,Whitebridge,1.3,Meeting
+6/6/2016 0:21,6/6/2016 0:35,Business,Orlando,Cary,8.2,Temporary Site
+10/19/2016 1:39,10/19/2016 1:52,Business,Durham,Durham,7.7,Airport/Travel
+12/22/2016 5:23,12/22/2016 5:26,Business,Kissimmee,Kissimmee,1.9,Meal/Entertain
+11/25/2016 10:28,11/25/2016 10:37,Business,Karachi,Karachi,5.2,
+11/27/2016 16:24,11/27/2016 16:27,Business,Chapel Hill,Berkeley,2.7,Meal/Entertain
+11/7/2016 6:56,11/7/2016 7:00,Business,Morrisville,Whitebridge,3,
+12/4/2016 18:14,12/4/2016 18:18,Business,Chapel Hill,Karachi,1.6,
+10/14/2016 5:41,10/14/2016 5:46,Business,Fort Pierce,Fort Pierce,3.6,
+11/29/2016 3:12,11/29/2016 3:21,Business,Chapel Hill,Chapel Hill,5.4,Charity ($)
+7/19/2016 4:00,7/19/2016 4:17,Business,Karachi,Orlando,6.4,
+10/23/2016 3:56,10/23/2016 4:00,Personal,Raleigh,Raleigh,3.6,
+9/6/2016 5:06,9/6/2016 6:37,Business,West Palm Beach,Chapel Hill,53.5,
+1/13/2016 6:21,1/13/2016 7:05,Business,Morrisville,Morrisville,20.2,Commute
+3/14/2016 17:04,3/14/2016 17:11,Business,San Francisco,Kissimmee,5,Meeting
+3/5/2016 4:32,3/5/2016 4:35,Personal,West Palm Beach,Lahore,2.7,
+7/7/2016 20:12,7/7/2016 20:17,Business,Apex,Cary,4.3,Meeting
+12/2/2016 6:07,12/2/2016 6:21,Business,Fort Pierce,Cary,6.9,Errand/Supplies
+8/17/2016 13:00,8/17/2016 13:13,Business,Unknown Location,Unknown Location,4.9,Commute
+8/6/2016 3:12,8/6/2016 3:14,Business,Midtown,Lahore,1.9,
+3/10/2016 0:43,3/10/2016 0:47,Business,Lahore,Kissimmee,3.2,
+10/15/2016 6:20,10/15/2016 6:35,Business,San Francisco,Morrisville,12.1,Temporary Site
+11/25/2016 16:40,11/25/2016 16:46,Business,Lahore,Durham,4.3,
+8/31/2016 18:17,8/31/2016 18:26,Business,Berkeley,Berkeley,8,Customer Visit
+9/11/2016 0:53,9/11/2016 1:03,Business,Kissimmee,Kissimmee,6.9,Charity ($)
+11/18/2016 5:27,11/18/2016 5:58,Business,Berkeley,Berkeley,25.6,Airport/Travel
+1/6/2016 18:36,1/6/2016 19:10,Business,Downtown,San Francisco,12,Moving
+10/27/2016 19:30,10/27/2016 19:32,Business,Kissimmee,Orlando,1.1,
+10/22/2016 4:56,10/22/2016 5:44,Business,Jacksonville,Jacksonville,16.7,
+11/6/2016 13:41,11/6/2016 13:46,Business,Jacksonville,Karachi,3.3,Temporary Site
+5/30/2016 23:07,5/30/2016 23:10,Business,Raleigh,Apex,3.2,
+11/13/2016 18:06,11/13/2016 18:38,Business,Durham,Unknown Location,27.9,Charity ($)
+7/23/2016 3:54,7/23/2016 3:59,Business,Raleigh,Kissimmee,4.9,
+11/25/2016 2:14,11/25/2016 2:22,Business,Downtown,Midtown,3.4,Commute
+10/18/2016 9:13,10/18/2016 9:25,Business,Downtown,Downtown,8.9,Customer Visit
+5/27/2016 23:44,5/28/2016 0:07,Business,Jacksonville,Whitebridge,18.4,Between Offices
+7/29/2016 14:10,7/29/2016 14:15,Business,Fort Pierce,Fort Pierce,2.8,Commute
+1/22/2016 10:40,1/22/2016 10:42,Business,Lahore,Lahore,1.2,
+4/16/2016 15:36,4/16/2016 15:45,Business,Orlando,Orlando,4.1,
+11/22/2016 6:53,11/22/2016 6:56,Business,Berkeley,Raleigh,2.5,Charity ($)
+12/6/2016 18:42,12/6/2016 19:12,Business,Midtown,Whitebridge,26.9,Commute
+11/16/2016 18:13,11/16/2016 18:32,Business,Orlando,Cary,9.6,
+1/6/2016 8:17,1/6/2016 8:29,Business,Raleigh,Apex,8.9,
+8/24/2016 16:18,8/24/2016 16:20,Business,Chapel Hill,Morrisville,0.5,
+12/7/2016 22:18,12/7/2016 22:22,Business,West Palm Beach,Whitebridge,1.5,Charity ($)
+6/30/2016 21:12,6/30/2016 21:30,Business,Durham,Durham,7.1,Between Offices
+8/16/2016 22:34,8/16/2016 22:39,Business,Unknown Location,Unknown Location,4.9,
+9/16/2016 7:06,9/16/2016 7:15,Personal,Unknown Location,Unknown Location,7.5,
+11/21/2016 1:04,11/21/2016 1:11,Business,Karachi,Karachi,4.7,
+8/7/2016 11:08,8/7/2016 12:04,Business,Jacksonville,West Palm Beach,21.8,Moving
+10/22/2016 2:27,10/22/2016 2:47,Business,Jacksonville,Jacksonville,8.9,Meal/Entertain
+10/4/2016 13:31,10/4/2016 13:43,Business,Orlando,Orlando,4.6,Meal/Entertain
+2/11/2016 13:36,2/11/2016 14:01,Business,Kissimmee,Karachi,9.2,Customer Visit
+11/4/2016 22:55,11/4/2016 23:06,Business,Downtown,Unknown Location,5.6,Commute
+4/25/2016 15:53,4/25/2016 15:55,Business,Whitebridge,Downtown,1.8,
+11/13/2016 14:14,11/13/2016 14:46,Business,Fort Pierce,San Francisco,10.6,Between Offices
+10/4/2016 2:48,10/4/2016 2:57,Business,Apex,Apex,8.7,Moving
+11/14/2016 12:26,11/14/2016 12:46,Business,Raleigh,Raleigh,15,
+6/20/2016 8:02,6/20/2016 8:07,Personal,Whitebridge,Unknown Location,4.9,
+9/26/2016 23:29,9/26/2016 23:31,Business,Cary,Cary,0.8,
+8/2/2016 2:09,8/2/2016 2:54,Business,San Francisco,San Francisco,29.4,Moving
+2/11/2016 22:37,2/11/2016 22:39,Business,Berkeley,Whitebridge,2.2,Commute
+7/16/2016 5:37,7/16/2016 5:42,Business,Berkeley,Morrisville,2.8,
+5/14/2016 10:31,5/14/2016 10:34,Business,Downtown,Kissimmee,2.7,Charity ($)
+10/13/2016 21:08,10/13/2016 21:10,Business,Orlando,Orlando,1,Customer Visit
+10/19/2016 11:05,10/19/2016 11:50,Business,Midtown,Midtown,34.1,
+12/12/2016 5:27,12/12/2016 5:30,Business,Fort Pierce,Lahore,1.4,
+6/2/2016 4:27,6/2/2016 4:31,Business,Chapel Hill,Apex,1.8,Customer Visit
+10/3/2016 18:26,10/3/2016 18:31,Business,Cary,Cary,2.6,Airport/Travel
+2/27/2016 21:41,2/27/2016 21:54,Business,Orlando,Berkeley,8.1,
+7/19/2016 18:14,7/19/2016 18:41,Business,Whitebridge,Whitebridge,13.6,Moving
+10/8/2016 5:48,10/8/2016 7:14,Business,West Palm Beach,West Palm Beach,26.5,
+8/21/2016 20:02,8/21/2016 20:12,Business,Apex,Whitebridge,5.1,Charity ($)
+3/28/2016 15:55,3/28/2016 16:02,Business,Cary,Cary,3.8,Meeting
+4/8/2016 9:38,4/8/2016 9:42,Business,Karachi,Midtown,1.9,Meal/Entertain
+1/31/2016 14:04,1/31/2016 14:06,Personal,Unknown Location,Unknown Location,0.7,Airport/Travel
+10/23/2016 11:29,10/23/2016 11:31,Business,Whitebridge,Whitebridge,1,Commute
+7/22/2016 8:47,7/22/2016 8:58,Business,Lahore,Berkeley,7.6,
+10/23/2016 22:54,10/23/2016 23:01,Business,Fort Pierce,Apex,2.9,
+1/15/2016 2:46,1/15/2016 2:48,Business,Unknown Location,Berkeley,1.6,Temporary Site
+12/1/2016 6:52,12/1/2016 7:06,Business,Karachi,Orlando,9.9,Customer Visit
+5/27/2016 13:10,5/27/2016 13:12,Business,Midtown,Raleigh,1.8,Meal/Entertain
+11/9/2016 17:19,11/9/2016 17:50,Business,Jacksonville,Berkeley,16.3,
+2/26/2016 18:10,2/26/2016 18:31,Personal,Lahore,Lahore,18.8,
+9/16/2016 3:40,9/16/2016 3:48,Business,San Francisco,Karachi,4.5,Meal/Entertain
+11/2/2016 0:56,11/2/2016 1:03,Business,Orlando,Karachi,4.6,
+2/2/2016 7:34,2/2/2016 7:38,Personal,Whitebridge,Downtown,2.7,Meeting
+8/15/2016 1:17,8/15/2016 2:11,Business,Chapel Hill,Karachi,17.1,Meeting
+1/31/2016 19:11,1/31/2016 19:13,Personal,Apex,Apex,0.6,
+6/19/2016 1:03,6/19/2016 1:13,Business,Apex,Apex,4.5,Between Offices
+2/20/2016 16:07,2/20/2016 16:17,Business,Morrisville,Downtown,3.8,Customer Visit
+12/5/2016 12:49,12/5/2016 12:52,Business,Downtown,Downtown,1.9,
+8/20/2016 7:10,8/20/2016 7:19,Business,Downtown,Lahore,7.5,
+4/27/2016 6:49,4/27/2016 7:04,Business,Jacksonville,Chapel Hill,10.5,Customer Visit
+3/19/2016 15:15,3/19/2016 15:30,Business,Orlando,Orlando,4.8,Airport/Travel
+3/21/2016 7:57,3/21/2016 8:07,Personal,Whitebridge,Raleigh,8.6,
+12/28/2016 18:54,12/28/2016 18:59,Business,Durham,Raleigh,2.9,Errand/Supplies
+12/17/2016 13:41,12/17/2016 13:46,Business,Islamabad,Islamabad,3.3,Commute
+10/1/2016 10:18,10/1/2016 10:23,Business,West Palm Beach,West Palm Beach,2.6,
+8/31/2016 21:00,8/31/2016 21:35,Business,West Palm Beach,Jacksonville,24.6,Moving
+12/1/2016 14:14,12/1/2016 14:16,Business,Raleigh,Raleigh,0.5,Customer Visit
+11/30/2016 11:56,11/30/2016 11:58,Business,Apex,Karachi,1.5,Temporary Site
+10/14/2016 21:02,10/14/2016 21:10,Business,Midtown,Midtown,5.7,
+2/11/2016 14:12,2/11/2016 14:38,Business,Whitebridge,Whitebridge,19.3,
+3/28/2016 21:20,3/28/2016 21:27,Business,Jacksonville,Jacksonville,5.7,Temporary Site
+7/16/2016 17:10,7/16/2016 17:12,Business,Apex,Cary,1.1,Customer Visit
+3/14/2016 4:22,3/14/2016 4:31,Business,Midtown,Orlando,3.8,
+12/4/2016 23:18,12/4/2016 23:29,Business,Kissimmee,Kissimmee,3.7,
+12/30/2016 17:00,12/30/2016 17:15,Business,Karachi,Kissimmee,13.1,Meeting
+11/17/2016 5:21,11/17/2016 5:32,Business,Kissimmee,Kissimmee,4.3,
+9/7/2016 22:43,9/7/2016 22:52,Business,Unknown Location,Kissimmee,4.2,
+12/1/2016 4:31,12/1/2016 5:03,Business,San Francisco,Orlando,13.7,Errand/Supplies
+6/29/2016 5:26,6/29/2016 5:31,Business,Islamabad,Unknown Location,3.7,Errand/Supplies
+2/11/2016 10:35,2/11/2016 10:40,Business,San Francisco,San Francisco,4.9,
+7/9/2016 18:22,7/9/2016 18:24,Business,Karachi,Karachi,0.8,Meal/Entertain
+6/3/2016 18:29,6/3/2016 18:35,Business,Karachi,San Francisco,4.7,
+2/25/2016 23:15,2/25/2016 23:56,Business,Raleigh,Berkeley,21,Moving
+12/28/2016 18:12,12/28/2016 18:22,Business,Durham,Durham,9.4,
+6/10/2016 12:17,6/10/2016 12:44,Business,Apex,Berkeley,15.5,Charity ($)
+2/3/2016 23:37,2/4/2016 2:12,Business,Morrisville,Morrisville,54.2,Meal/Entertain
+11/21/2016 10:19,11/21/2016 10:25,Business,Chapel Hill,Chapel Hill,5.1,Charity ($)
+3/4/2016 17:58,3/4/2016 18:00,Business,Chapel Hill,Kissimmee,0.5,Between Offices
+9/19/2016 0:06,9/19/2016 0:16,Business,Apex,Midtown,8.5,
+7/22/2016 8:05,7/22/2016 8:10,Personal,Downtown,Islamabad,1.9,Meal/Entertain
+10/30/2016 14:03,10/30/2016 14:10,Business,Raleigh,Raleigh,2.9,Errand/Supplies
+8/12/2016 1:00,8/12/2016 1:05,Business,Morrisville,Morrisville,2.2,
+3/2/2016 4:17,3/2/2016 4:24,Business,Chapel Hill,Chapel Hill,3.1,
+7/18/2016 0:39,7/18/2016 0:41,Business,Morrisville,Lahore,0.7,Airport/Travel
+8/14/2016 22:04,8/14/2016 22:32,Business,Unknown Location,Whitebridge,12.2,Temporary Site
+4/21/2016 11:05,4/21/2016 11:20,Business,Orlando,Raleigh,10.2,Temporary Site
+7/14/2016 14:29,7/14/2016 14:31,Business,Morrisville,Unknown Location,2.2,
+10/6/2016 4:30,10/6/2016 4:34,Business,Unknown Location,Whitebridge,3.8,Commute
+8/8/2016 20:38,8/8/2016 20:41,Business,Cary,Downtown,2.4,
+12/24/2016 12:59,12/24/2016 13:01,Business,Chapel Hill,Orlando,1.9,
+5/21/2016 4:26,5/21/2016 4:39,Business,Unknown Location,Unknown Location,7.4,
+5/6/2016 5:34,5/6/2016 5:40,Business,Kissimmee,Kissimmee,5.7,
+7/12/2016 1:59,7/12/2016 2:09,Business,Downtown,Downtown,6.1,
+10/14/2016 6:36,10/14/2016 6:43,Business,Chapel Hill,Cary,5.5,Customer Visit
+10/25/2016 4:59,10/25/2016 5:04,Business,Downtown,Downtown,4.1,
+12/24/2016 17:14,12/24/2016 17:19,Business,Apex,Apex,3.1,Between Offices
+12/1/2016 15:20,12/1/2016 15:23,Business,Jacksonville,Downtown,3.4,
+8/30/2016 13:54,8/30/2016 14:01,Business,Chapel Hill,Cary,4.4,Moving
+1/20/2016 16:17,1/20/2016 16:29,Business,Kissimmee,Apex,5.7,
+12/4/2016 9:53,12/4/2016 10:00,Business,Morrisville,Unknown Location,4.2,
+2/10/2016 23:02,2/11/2016 0:11,Business,Karachi,Karachi,44,Meal/Entertain
+5/2/2016 0:33,5/2/2016 0:44,Business,West Palm Beach,Apex,6.3,
+5/24/2016 13:09,5/24/2016 13:11,Business,Unknown Location,Unknown Location,1,
+11/25/2016 4:59,11/25/2016 5:02,Business,San Francisco,San Francisco,1.7,
+11/15/2016 11:29,11/15/2016 11:52,Business,Durham,Morrisville,8.7,Commute
+4/3/2016 12:04,4/3/2016 12:06,Business,Chapel Hill,Jacksonville,1.5,
+10/12/2016 22:48,10/12/2016 23:03,Business,Durham,Durham,12.6,
+6/11/2016 23:42,6/12/2016 0:05,Business,Orlando,Orlando,18.2,Customer Visit
+1/5/2016 6:26,1/5/2016 6:54,Business,Orlando,Orlando,12,Airport/Travel
+2/23/2016 4:14,2/23/2016 4:40,Business,Orlando,Fort Pierce,22.6,
+12/11/2016 16:01,12/11/2016 16:05,Business,Cary,Midtown,1.7,
+11/16/2016 1:49,11/16/2016 2:00,Business,Raleigh,Orlando,8.1,Errand/Supplies
+12/20/2016 5:49,12/20/2016 6:25,Business,West Palm Beach,Kissimmee,12.8,
+2/29/2016 22:19,2/29/2016 22:22,Business,West Palm Beach,West Palm Beach,2.6,Airport/Travel
+8/14/2016 2:02,8/14/2016 2:06,Business,Islamabad,Unknown Location,1.7,Meal/Entertain
+9/20/2016 4:26,9/20/2016 4:47,Business,Orlando,Downtown,8.5,
+9/15/2016 2:28,9/15/2016 2:37,Business,Berkeley,Downtown,5.3,Customer Visit
+11/19/2016 13:56,11/19/2016 14:05,Business,Fort Pierce,Raleigh,6.4,Temporary Site
+10/21/2016 8:10,10/21/2016 9:02,Business,Fort Pierce,Karachi,37.7,Between Offices
+7/29/2016 5:01,7/29/2016 5:03,Business,Whitebridge,Whitebridge,0.6,
+9/24/2016 7:11,9/24/2016 7:13,Business,Chapel Hill,Kissimmee,0.9,
+4/4/2016 19:08,4/4/2016 19:11,Business,Durham,San Francisco,2.2,Customer Visit
+12/26/2016 14:29,12/26/2016 14:39,Business,Durham,Durham,5.4,
+1/31/2016 7:55,1/31/2016 8:36,Personal,Islamabad,Apex,31.3,Moving
+4/5/2016 1:47,4/5/2016 2:13,Business,Lahore,Fort Pierce,15.9,Airport/Travel
+7/11/2016 7:45,7/11/2016 8:15,Business,Whitebridge,Whitebridge,9.4,Errand/Supplies
+9/30/2016 23:48,9/30/2016 23:57,Business,Morrisville,Morrisville,7.2,Commute
+6/25/2016 18:47,6/25/2016 19:23,Business,Unknown Location,Unknown Location,18.4,Meeting
+7/3/2016 4:15,7/3/2016 4:21,Business,Fort Pierce,Fort Pierce,4.7,Errand/Supplies
+10/7/2016 10:30,10/7/2016 10:32,Business,West Palm Beach,West Palm Beach,2.1,Errand/Supplies
+8/31/2016 19:59,8/31/2016 20:26,Business,Whitebridge,Kissimmee,13.1,Commute
+8/21/2016 14:27,8/21/2016 14:29,Business,Chapel Hill,Chapel Hill,1,Charity ($)
+8/10/2016 15:26,8/10/2016 15:36,Personal,Jacksonville,Midtown,7.4,Meal/Entertain
+10/21/2016 4:51,10/21/2016 5:13,Business,Downtown,Chapel Hill,7,
+1/31/2016 20:52,1/31/2016 20:57,Business,Cary,Cary,5,Commute
+8/4/2016 12:30,8/4/2016 12:58,Business,Orlando,Chapel Hill,10.6,Charity ($)
+10/24/2016 12:47,10/24/2016 13:09,Business,Orlando,Chapel Hill,7.5,Moving
+9/20/2016 12:13,9/20/2016 12:20,Business,Morrisville,Chapel Hill,3.3,Meal/Entertain
+12/19/2016 1:04,12/19/2016 1:09,Business,Midtown,Midtown,2.8,
+6/11/2016 6:21,6/11/2016 6:28,Business,Morrisville,Morrisville,5.9,Charity ($)
+7/18/2016 5:37,7/18/2016 6:05,Personal,Berkeley,Raleigh,16.5,
+8/8/2016 23:39,8/8/2016 23:44,Business,Berkeley,Berkeley,2,
+9/18/2016 12:40,9/18/2016 13:03,Business,Jacksonville,Jacksonville,14.6,
+1/30/2016 22:57,1/30/2016 23:13,Business,Berkeley,Berkeley,6.7,Moving
+2/28/2016 13:11,2/28/2016 13:34,Business,Apex,Durham,8.3,Errand/Supplies
+4/19/2016 10:44,4/19/2016 11:05,Business,Islamabad,Whitebridge,12.8,
+9/14/2016 23:07,9/14/2016 23:19,Business,Lahore,Lahore,3.9,Between Offices
+7/28/2016 6:12,7/28/2016 6:15,Business,Islamabad,Unknown Location,1.1,
+8/15/2016 12:08,8/15/2016 12:31,Business,Cary,Downtown,19.7,Errand/Supplies
+11/15/2016 6:16,11/15/2016 6:27,Business,Raleigh,Raleigh,4.3,
+7/21/2016 4:23,7/21/2016 4:27,Business,Islamabad,Islamabad,2,Customer Visit
+9/30/2016 14:57,9/30/2016 15:03,Business,Morrisville,Morrisville,5.6,Moving
+8/2/2016 21:02,8/2/2016 21:28,Business,Orlando,Midtown,21.1,Meal/Entertain
+10/31/2016 9:04,10/31/2016 9:23,Personal,Downtown,Orlando,9,
+2/26/2016 19:16,2/26/2016 19:26,Business,Jacksonville,Orlando,4.9,Meeting
+10/27/2016 0:27,10/27/2016 0:53,Business,Apex,West Palm Beach,20,
+11/20/2016 11:09,11/20/2016 11:14,Personal,Fort Pierce,Kissimmee,2.4,Temporary Site
+4/5/2016 5:21,4/5/2016 5:37,Business,Orlando,Berkeley,8.6,Charity ($)
+5/24/2016 13:46,5/24/2016 13:56,Personal,Whitebridge,Islamabad,8.7,
+7/26/2016 2:09,7/26/2016 2:38,Business,Apex,West Palm Beach,23.1,Between Offices
+8/25/2016 21:40,8/25/2016 21:55,Business,Apex,Apex,11.3,
+11/23/2016 23:25,11/23/2016 23:29,Business,Downtown,Downtown,2.4,Errand/Supplies
+7/29/2016 6:38,7/29/2016 6:51,Business,Fort Pierce,Fort Pierce,4,
+10/15/2016 11:24,10/15/2016 11:52,Business,Lahore,Lahore,13.1,Errand/Supplies
+6/25/2016 16:10,6/25/2016 16:51,Business,Lahore,Orlando,32.7,Temporary Site
+8/8/2016 23:48,8/9/2016 1:13,Business,Unknown Location,Unknown Location,32.8,
+5/19/2016 1:14,5/19/2016 1:17,Business,Lahore,Cary,1.9,Charity ($)
+11/18/2016 5:04,11/18/2016 5:12,Business,Fort Pierce,Fort Pierce,4.9,
+9/26/2016 1:12,9/26/2016 1:42,Business,San Francisco,Cary,10.9,Airport/Travel
+11/28/2016 22:56,11/28/2016 22:58,Business,Karachi,Karachi,1,Temporary Site
+11/11/2016 20:19,11/11/2016 20:30,Business,Orlando,Durham,8.4,
+4/2/2016 0:13,4/2/2016 0:15,Business,Orlando,Orlando,0.9,Errand/Supplies
+2/16/2016 14:31,2/16/2016 14:45,Business,Downtown,Downtown,12.9,Between Offices
+10/29/2016 15:42,10/29/2016 15:45,Business,Kissimmee,Karachi,1.9,
+12/12/2016 11:06,12/12/2016 11:15,Business,Midtown,Midtown,7.1,
+7/18/2016 6:05,7/18/2016 6:10,Business,Karachi,Lahore,4.6,
+7/25/2016 2:10,7/25/2016 2:35,Business,San Francisco,Whitebridge,12.6,Errand/Supplies
+10/3/2016 8:48,10/3/2016 8:50,Business,Chapel Hill,Chapel Hill,1.4,Customer Visit
+10/20/2016 16:39,10/20/2016 16:41,Business,Kissimmee,Lahore,0.5,
+8/19/2016 12:22,8/19/2016 12:31,Business,Downtown,Unknown Location,2.9,
+2/24/2016 15:59,2/24/2016 16:24,Business,Islamabad,Karachi,13.8,Commute
+5/16/2016 10:28,5/16/2016 10:32,Business,West Palm Beach,West Palm Beach,3.8,
+8/21/2016 19:31,8/21/2016 19:34,Business,Unknown Location,Cary,2.9,Customer Visit
+3/14/2016 3:19,3/14/2016 3:21,Business,West Palm Beach,Chapel Hill,1.1,
+10/13/2016 16:30,10/13/2016 17:20,Business,Jacksonville,Durham,15.5,Moving
+1/19/2016 6:26,1/19/2016 6:46,Business,Raleigh,Raleigh,6.2,
+3/2/2016 5:43,3/2/2016 5:48,Business,Orlando,Kissimmee,2.6,Customer Visit
+8/15/2016 14:18,8/15/2016 14:23,Business,Fort Pierce,Fort Pierce,3.5,Meeting
+9/24/2016 16:32,9/24/2016 16:58,Business,Whitebridge,Whitebridge,13.5,
+8/18/2016 17:00,8/18/2016 17:28,Business,Cary,Jacksonville,14.9,Meeting
+4/24/2016 18:19,4/24/2016 18:37,Business,Islamabad,Islamabad,12.8,Customer Visit
+8/24/2016 14:33,8/24/2016 14:41,Business,Morrisville,Morrisville,6,
+12/26/2016 14:41,12/26/2016 14:45,Business,Whitebridge,Fort Pierce,2.9,Moving
+8/28/2016 2:12,8/28/2016 3:01,Business,Downtown,Downtown,35.9,Meeting
+2/8/2016 23:04,2/8/2016 23:11,Business,Raleigh,Midtown,4.1,
+8/24/2016 1:37,8/24/2016 1:39,Personal,Kissimmee,Unknown Location,1.4,Meeting
+1/8/2016 1:40,1/8/2016 1:42,Business,Kissimmee,Islamabad,1.2,Customer Visit
+7/9/2016 5:34,7/9/2016 5:38,Business,Cary,Morrisville,2.4,Charity ($)
+8/11/2016 17:58,8/11/2016 18:00,Business,Chapel Hill,Midtown,1.1,
+3/6/2016 20:39,3/6/2016 20:55,Business,San Francisco,San Francisco,13.9,
+6/21/2016 12:46,6/21/2016 12:49,Business,Lahore,San Francisco,1.2,Between Offices
+11/23/2016 16:36,11/23/2016 16:47,Business,Kissimmee,Kissimmee,3.8,Errand/Supplies
+1/11/2016 2:26,1/11/2016 2:47,Business,West Palm Beach,Cary,17.7,Temporary Site
+10/5/2016 12:12,10/5/2016 12:18,Business,Islamabad,Unknown Location,4,Meal/Entertain
+8/2/2016 10:56,8/2/2016 11:03,Business,Berkeley,Raleigh,2.9,Airport/Travel
+5/14/2016 2:10,5/14/2016 2:12,Business,Islamabad,Islamabad,1,
+2/15/2016 7:30,2/15/2016 7:42,Business,San Francisco,Whitebridge,9.1,Customer Visit
+12/23/2016 1:37,12/23/2016 1:39,Business,Durham,Fort Pierce,0.5,Charity ($)
+2/11/2016 6:31,2/11/2016 6:34,Business,Lahore,Lahore,2.5,
+7/20/2016 23:19,7/20/2016 23:22,Personal,Morrisville,Morrisville,3,Charity ($)
+4/10/2016 22:36,4/10/2016 22:50,Business,Chapel Hill,Chapel Hill,10.1,Temporary Site
+9/25/2016 13:06,9/25/2016 13:14,Business,Lahore,Cary,2.8,Charity ($)
+12/9/2016 19:25,12/9/2016 19:41,Business,West Palm Beach,Karachi,5.3,
+4/9/2016 5:51,4/9/2016 5:55,Business,Orlando,Orlando,2.1,Meal/Entertain
+7/27/2016 21:31,7/27/2016 21:33,Business,West Palm Beach,West Palm Beach,0.5,Moving
+9/23/2016 19:07,9/23/2016 19:17,Business,Cary,Cary,8.8,Between Offices
+8/11/2016 0:04,8/11/2016 0:49,Business,Downtown,Downtown,21.8,Meeting
+2/7/2016 13:30,2/7/2016 13:32,Business,Apex,Morrisville,0.8,Between Offices
+2/1/2016 0:24,2/1/2016 0:30,Business,Karachi,Karachi,5.3,Between Offices
+9/30/2016 21:25,9/30/2016 21:32,Business,Jacksonville,Jacksonville,3.7,Moving
+12/24/2016 15:20,12/24/2016 15:24,Business,Morrisville,Midtown,1.8,
+4/21/2016 12:56,4/21/2016 13:17,Business,Whitebridge,Whitebridge,8.1,Moving
+6/7/2016 4:10,6/7/2016 4:19,Business,Midtown,Midtown,4.2,
+8/6/2016 22:39,8/6/2016 22:42,Business,Downtown,Downtown,2.5,
+6/11/2016 11:22,6/11/2016 11:33,Business,Apex,Apex,3.9,Temporary Site
+8/29/2016 22:57,8/29/2016 23:01,Business,Midtown,Midtown,1.7,Meal/Entertain
+4/12/2016 9:09,4/12/2016 9:11,Business,Lahore,Lahore,2.2,Meal/Entertain
+3/22/2016 11:26,3/22/2016 11:28,Business,Fort Pierce,Fort Pierce,0.9,
+10/15/2016 6:20,10/15/2016 6:35,Business,San Francisco,Morrisville,12.1,Temporary Site
+10/31/2016 7:27,10/31/2016 9:14,Business,Whitebridge,Whitebridge,60.3,
+12/10/2016 22:26,12/10/2016 22:32,Business,Apex,Apex,3.9,Meeting
+7/28/2016 16:49,7/28/2016 16:53,Business,Karachi,Durham,3.8,
+9/19/2016 13:23,9/19/2016 13:34,Business,Midtown,Berkeley,8.6,Moving
+1/29/2016 9:29,1/29/2016 10:04,Personal,Chapel Hill,San Francisco,31.3,Moving
+10/30/2016 9:57,10/30/2016 10:00,Business,Apex,Apex,2.7,Between Offices
+9/6/2016 12:12,9/6/2016 12:14,Business,Midtown,Midtown,1.4,Meeting
+1/7/2016 0:18,1/7/2016 0:48,Business,Karachi,Jacksonville,14.9,Charity ($)
+6/24/2016 19:02,6/24/2016 19:12,Business,Chapel Hill,Chapel Hill,5.9,Between Offices
+3/28/2016 12:28,3/28/2016 12:31,Business,Orlando,Orlando,1.2,Meeting
+3/2/2016 7:51,3/2/2016 8:09,Business,Cary,Chapel Hill,9.8,
+8/12/2016 9:06,8/12/2016 9:19,Business,Durham,Durham,6.4,
+1/29/2016 0:26,1/29/2016 1:45,Business,Chapel Hill,Unknown Location,54,
+11/15/2016 8:43,11/15/2016 8:51,Business,Chapel Hill,Karachi,7,Temporary Site
+6/3/2016 16:56,6/3/2016 16:59,Business,Whitebridge,Midtown,2.2,Temporary Site
+10/18/2016 16:42,10/18/2016 16:45,Business,Chapel Hill,Jacksonville,1.2,Moving
+8/22/2016 19:26,8/22/2016 19:28,Business,Cary,Cary,1.1,Temporary Site
+12/6/2016 3:47,12/6/2016 4:13,Business,Morrisville,Karachi,8.7,Errand/Supplies
+8/1/2016 1:57,8/1/2016 2:30,Business,Orlando,Karachi,19.1,Customer Visit
+7/20/2016 5:28,7/20/2016 5:53,Business,Morrisville,Jacksonville,12,
+12/9/2016 5:25,12/9/2016 5:41,Business,Chapel Hill,San Francisco,10.9,Customer Visit
+8/30/2016 13:13,8/30/2016 13:26,Business,Unknown Location,Lahore,5.8,Temporary Site
+10/27/2016 7:42,10/27/2016 7:45,Business,Apex,Kissimmee,2.4,Commute
+7/18/2016 11:16,7/18/2016 11:25,Business,Morrisville,Cary,4.2,Meal/Entertain
+8/9/2016 6:35,8/9/2016 6:42,Business,Whitebridge,Fort Pierce,4.9,Airport/Travel
+9/13/2016 11:13,9/13/2016 11:15,Business,Fort Pierce,Fort Pierce,0.9,
+9/24/2016 0:45,9/24/2016 0:50,Business,Orlando,Orlando,4.3,Meal/Entertain
+10/12/2016 10:08,10/12/2016 10:14,Business,West Palm Beach,Downtown,3.8,Meeting
+12/18/2016 1:13,12/18/2016 1:17,Business,Raleigh,Raleigh,2.8,Charity ($)
+6/30/2016 22:42,6/30/2016 22:47,Business,Cary,Cary,3.3,
+9/27/2016 17:31,9/27/2016 17:40,Business,Kissimmee,Lahore,8.5,
+7/27/2016 20:28,7/27/2016 20:37,Business,Morrisville,Morrisville,3.2,
+8/5/2016 16:43,8/5/2016 16:46,Personal,Orlando,Orlando,1.7,
+11/5/2016 14:12,11/5/2016 14:38,Business,Berkeley,Berkeley,16.7,
+11/14/2016 5:20,11/14/2016 5:25,Business,San Francisco,Raleigh,4.3,Meal/Entertain
+12/17/2016 2:20,12/17/2016 2:22,Business,Downtown,Downtown,0.8,Between Offices
+6/26/2016 9:35,6/26/2016 10:00,Business,Cary,Karachi,9.8,
+12/30/2016 4:44,12/30/2016 4:51,Personal,Morrisville,Raleigh,2.7,
+11/5/2016 18:39,11/5/2016 19:37,Business,Morrisville,San Francisco,18.8,
+11/15/2016 16:02,11/15/2016 16:08,Business,West Palm Beach,West Palm Beach,3.1,Airport/Travel
+3/7/2016 4:28,3/7/2016 5:05,Business,Chapel Hill,Chapel Hill,18.2,Airport/Travel
+8/25/2016 15:52,8/25/2016 15:54,Business,Whitebridge,Apex,2.2,
+3/5/2016 14:31,3/5/2016 14:47,Business,Whitebridge,Whitebridge,10.6,
+12/19/2016 19:39,12/19/2016 20:01,Business,Morrisville,Lahore,10.3,Meal/Entertain
+6/18/2016 13:08,6/18/2016 13:14,Business,Durham,West Palm Beach,4.5,
+1/27/2016 19:01,1/27/2016 19:03,Personal,Downtown,Cary,0.8,Airport/Travel
+12/27/2016 0:27,12/27/2016 0:37,Business,Orlando,Jacksonville,9.5,
+3/2/2016 7:02,3/2/2016 7:04,Business,Downtown,Unknown Location,0.5,Airport/Travel
+1/25/2016 1:03,1/25/2016 1:35,Business,West Palm Beach,Fort Pierce,28.9,Moving
+9/21/2016 14:27,9/21/2016 14:34,Business,Lahore,Lahore,3.3,Meeting
+1/1/2016 11:17,1/1/2016 11:21,Business,Fort Pierce,Lahore,1.6,Errand/Supplies
+4/23/2016 1:05,4/23/2016 2:20,Personal,Islamabad,Fort Pierce,54.7,Airport/Travel
+9/3/2016 4:19,9/3/2016 4:26,Business,Apex,Apex,5,Temporary Site
+5/8/2016 7:15,5/8/2016 8:12,Business,Islamabad,Islamabad,36.7,Commute
+1/19/2016 7:12,1/19/2016 7:20,Business,West Palm Beach,West Palm Beach,5.9,Temporary Site
+2/27/2016 4:18,2/27/2016 4:52,Business,Morrisville,Chapel Hill,15.2,Commute
+9/19/2016 0:59,9/19/2016 1:25,Personal,Karachi,Karachi,10.3,Between Offices
+12/21/2016 15:54,12/21/2016 16:14,Business,Fort Pierce,Apex,8.6,Errand/Supplies
+4/8/2016 17:40,4/8/2016 17:42,Business,Unknown Location,Unknown Location,0.5,
+10/21/2016 6:46,10/21/2016 6:53,Business,Karachi,Karachi,4.7,
+2/2/2016 23:37,2/3/2016 0:20,Business,Whitebridge,Whitebridge,22.8,
+6/11/2016 20:11,6/11/2016 20:26,Business,Lahore,Downtown,5.4,
+3/14/2016 9:11,3/14/2016 9:32,Business,Morrisville,Jacksonville,11.1,Airport/Travel
+3/23/2016 13:24,3/23/2016 13:34,Business,San Francisco,Raleigh,6.3,Meal/Entertain
+6/10/2016 14:20,6/10/2016 14:22,Business,Morrisville,Morrisville,1.6,Temporary Site
+6/10/2016 1:28,6/10/2016 1:30,Business,Chapel Hill,Chapel Hill,0.5,
+3/18/2016 21:12,3/18/2016 21:19,Business,Islamabad,Morrisville,2.9,Moving
+8/28/2016 2:13,8/28/2016 2:24,Business,Whitebridge,Whitebridge,8.3,
+8/26/2016 15:52,8/26/2016 16:13,,Apex,San Francisco,10.6,
+4/2/2016 3:16,4/2/2016 3:20,Business,Durham,Orlando,1.8,
+10/28/2016 19:04,10/28/2016 19:06,Business,San Francisco,Apex,1.6,Charity ($)
+9/3/2016 14:27,9/3/2016 15:43,Business,Berkeley,Midtown,37.3,Charity ($)
+10/14/2016 7:18,10/14/2016 7:22,Business,Durham,Downtown,3.5,Temporary Site
+12/12/2016 21:25,12/12/2016 21:27,Business,Berkeley,Cary,1.3,
+5/24/2016 16:14,5/24/2016 16:18,Business,Orlando,Apex,2.7,Between Offices
+7/29/2016 8:04,7/29/2016 8:06,Business,Cary,Cary,0.5,
+8/27/2016 11:56,8/27/2016 12:12,Business,Jacksonville,Durham,13.8,Customer Visit
+6/30/2016 1:45,6/30/2016 1:49,Business,Berkeley,Midtown,3.4,
+12/16/2016 13:45,12/16/2016 13:58,Business,Jacksonville,Jacksonville,5.8,Meeting
+9/18/2016 21:52,9/18/2016 21:56,Business,Whitebridge,Whitebridge,3.4,Errand/Supplies
+8/19/2016 10:53,8/19/2016 11:02,Business,Jacksonville,Jacksonville,6.2,
+2/17/2016 2:14,2/17/2016 2:17,Business,San Francisco,San Francisco,2.4,Meeting
+4/24/2016 1:53,4/24/2016 2:01,Business,Apex,Cary,6.5,Errand/Supplies
+11/16/2016 1:43,11/16/2016 1:51,Business,Unknown Location,Unknown Location,2.8,
+9/5/2016 8:10,9/5/2016 8:39,Business,Chapel Hill,Chapel Hill,11,Between Offices
+8/21/2016 7:58,8/21/2016 8:09,Business,Whitebridge,Whitebridge,4.1,Errand/Supplies
+10/17/2016 20:05,10/17/2016 21:02,Business,Durham,Durham,30.7,
+9/11/2016 6:11,9/11/2016 6:14,Business,San Francisco,San Francisco,1.9,
+12/7/2016 15:58,12/7/2016 16:55,Business,Chapel Hill,Islamabad,27.5,
+2/3/2016 20:30,2/3/2016 20:39,Business,Apex,Downtown,6,
+9/28/2016 23:07,9/28/2016 23:11,Business,Lahore,Lahore,3.1,Charity ($)
+12/9/2016 6:25,12/9/2016 6:42,Business,Karachi,Durham,6.4,Moving
+9/23/2016 0:15,9/23/2016 0:17,Business,Unknown Location,Apex,2.2,Customer Visit
+12/28/2016 2:04,12/28/2016 2:06,Business,Raleigh,Raleigh,1.2,
+8/6/2016 17:58,8/6/2016 18:01,Business,Raleigh,Raleigh,2.7,
+7/26/2016 14:21,7/26/2016 14:28,Business,Orlando,Berkeley,5.1,Meal/Entertain
+3/23/2016 1:27,3/23/2016 1:29,Business,Morrisville,Morrisville,1.1,Airport/Travel
+12/3/2016 8:00,12/3/2016 8:31,Business,Apex,San Francisco,11,Meal/Entertain
+11/16/2016 9:56,11/16/2016 10:10,Business,Berkeley,Berkeley,6.8,
+1/3/2016 7:08,1/3/2016 7:15,Business,Kissimmee,Kissimmee,4.9,Temporary Site
+7/9/2016 0:10,7/9/2016 0:15,Business,Downtown,Morrisville,4.7,Meeting
+8/7/2016 4:32,8/7/2016 4:34,Business,Karachi,Apex,1.2,
+8/28/2016 21:57,8/28/2016 22:05,Business,Raleigh,Unknown Location,5.2,Errand/Supplies
+3/19/2016 18:29,3/19/2016 18:41,Personal,Downtown,Downtown,9.7,
+10/30/2016 4:25,10/30/2016 4:28,Business,Whitebridge,Cary,1.3,Meeting
+10/5/2016 3:13,10/5/2016 3:37,Business,Durham,Jacksonville,16.3,
+9/12/2016 20:33,9/12/2016 20:35,Personal,Chapel Hill,Chapel Hill,1.2,
+9/30/2016 13:15,9/30/2016 13:52,Business,Downtown,Karachi,30.5,Moving
+7/3/2016 0:22,7/3/2016 0:32,Business,Raleigh,Raleigh,5.5,
+2/16/2016 23:09,2/16/2016 23:11,Business,Downtown,Midtown,0.7,
+4/24/2016 11:13,4/24/2016 11:22,Business,Karachi,Lahore,7.1,Errand/Supplies
+11/27/2016 19:56,11/27/2016 20:01,Business,Karachi,Morrisville,3.2,Commute
+11/13/2016 14:27,11/13/2016 14:30,Business,San Francisco,San Francisco,2.2,Errand/Supplies
+8/2/2016 14:47,8/2/2016 14:56,Business,Cary,Midtown,2.9,
+2/12/2016 14:29,2/12/2016 14:35,Business,Apex,Apex,4.8,Commute
+12/2/2016 15:34,12/2/2016 15:42,Business,West Palm Beach,West Palm Beach,7.1,Customer Visit
+12/22/2016 7:15,12/22/2016 7:20,Business,Apex,Apex,2,Meeting
+9/20/2016 13:57,9/20/2016 14:14,Business,Apex,Downtown,6.7,Meal/Entertain
+6/12/2016 14:49,6/12/2016 14:53,Business,Fort Pierce,Jacksonville,3.2,Airport/Travel
+12/15/2016 2:02,12/15/2016 2:32,Personal,Morrisville,Jacksonville,13.7,
+8/7/2016 21:32,8/7/2016 21:46,Business,Berkeley,Raleigh,5.8,
+11/25/2016 10:07,11/25/2016 10:17,Business,Downtown,Downtown,6.2,Meeting
+4/3/2016 22:52,4/3/2016 22:57,Business,Unknown Location,Islamabad,4.2,
+2/3/2016 20:18,2/3/2016 20:24,Business,Unknown Location,Unknown Location,4.3,Temporary Site
+7/16/2016 21:37,7/16/2016 21:56,Business,Apex,San Francisco,17.2,
+9/14/2016 23:11,9/14/2016 23:14,Business,Lahore,Chapel Hill,2.1,
+4/20/2016 10:52,4/20/2016 11:00,Business,Berkeley,Berkeley,3.5,
+12/7/2016 7:17,12/7/2016 7:41,Business,Berkeley,Berkeley,12.5,Between Offices
+11/5/2016 10:30,11/5/2016 10:50,Business,Orlando,Apex,6.8,
+5/23/2016 6:50,5/23/2016 7:16,Business,Orlando,Orlando,16.9,
+10/16/2016 22:39,10/16/2016 22:41,Business,San Francisco,Raleigh,1.2,
+6/26/2016 5:32,6/26/2016 5:52,Business,West Palm Beach,Lahore,12.8,Charity ($)
+12/7/2016 22:23,12/7/2016 22:45,Business,Apex,San Francisco,7.4,
+8/2/2016 21:51,8/2/2016 21:59,Business,Cary,Cary,5.7,
+5/20/2016 9:52,5/20/2016 10:00,Business,Islamabad,Karachi,5.3,Errand/Supplies
+1/5/2016 6:45,1/5/2016 6:48,Business,Jacksonville,Jacksonville,1.8,Commute
+11/25/2016 5:08,11/25/2016 6:13,Business,Midtown,Midtown,55.1,
+1/23/2016 23:08,1/23/2016 23:13,Business,Karachi,Karachi,3.5,
+2/13/2016 3:46,2/13/2016 3:48,Business,Raleigh,Berkeley,0.6,Meal/Entertain
+1/1/2016 11:42,1/1/2016 11:50,Business,Unknown Location,Unknown Location,6.8,Meal/Entertain
+12/19/2016 5:23,12/19/2016 5:32,Business,Orlando,Orlando,7.3,Commute
+5/7/2016 8:47,5/7/2016 8:53,Business,Berkeley,Downtown,2.6,
+11/24/2016 21:00,11/24/2016 21:02,Business,Downtown,Chapel Hill,1.3,Between Offices
+4/1/2016 12:05,4/1/2016 12:07,Business,Midtown,Midtown,0.5,Commute
+7/25/2016 20:41,7/25/2016 20:43,Business,Fort Pierce,San Francisco,1.9,
+10/1/2016 17:34,10/1/2016 17:36,Business,Whitebridge,Karachi,2.1,
+7/9/2016 19:57,7/9/2016 20:12,Business,Raleigh,Islamabad,5.7,Meeting
+6/2/2016 4:17,6/2/2016 4:26,Business,Karachi,Kissimmee,3.4,Meal/Entertain
+12/19/2016 7:28,12/19/2016 7:30,Business,Unknown Location,Unknown Location,1.2,Moving
+7/26/2016 7:48,7/26/2016 7:50,Business,Karachi,Karachi,1.6,
+6/15/2016 14:38,6/15/2016 14:53,Business,Fort Pierce,Fort Pierce,12.3,Moving
+7/5/2016 8:06,7/5/2016 8:10,Business,Raleigh,Raleigh,1.4,Between Offices
+4/21/2016 12:04,4/21/2016 12:33,Personal,Cary,Cary,17.3,Temporary Site
+11/15/2016 9:50,11/15/2016 9:54,Business,Karachi,Karachi,2.6,
+9/11/2016 8:30,9/11/2016 9:01,Business,Durham,Unknown Location,11,
+10/15/2016 15:51,10/15/2016 15:53,Business,Unknown Location,Jacksonville,2.5,Customer Visit
+12/14/2016 3:14,12/14/2016 3:18,Business,Berkeley,Durham,3,
+11/22/2016 8:52,11/22/2016 8:54,Business,Jacksonville,Kissimmee,0.5,
+5/1/2016 7:02,5/1/2016 7:53,Business,Unknown Location,Unknown Location,19.6,
+6/30/2016 5:05,6/30/2016 5:43,Business,Apex,Apex,23.1,
+9/24/2016 4:04,9/24/2016 4:10,Business,Cary,Cary,4.8,
+10/21/2016 3:40,10/21/2016 3:58,Personal,Karachi,Karachi,6.4,
+12/15/2016 4:29,12/15/2016 4:57,Business,Raleigh,Midtown,8.6,
+8/13/2016 17:54,8/13/2016 18:11,Business,San Francisco,San Francisco,6,Customer Visit
+6/3/2016 6:08,6/3/2016 6:16,Business,Morrisville,Lahore,5.2,Airport/Travel
+8/1/2016 20:11,8/1/2016 20:13,Personal,Kissimmee,Islamabad,0.8,Moving
+2/18/2016 2:19,2/18/2016 2:26,Business,Unknown Location,Unknown Location,5.3,Customer Visit
+7/31/2016 12:40,7/31/2016 12:48,Business,Apex,Lahore,3.5,
+9/14/2016 6:45,9/14/2016 7:06,Business,Apex,Unknown Location,9.3,Temporary Site
+11/13/2016 17:05,11/13/2016 17:12,Business,Berkeley,Islamabad,5,
+12/19/2016 0:08,12/19/2016 0:17,Personal,Karachi,Karachi,6.4,Meeting
+10/23/2016 21:41,10/23/2016 21:47,Business,Downtown,Raleigh,5.7,
+11/7/2016 13:56,11/7/2016 14:02,Business,Jacksonville,Jacksonville,3.1,
+2/28/2016 6:40,2/28/2016 6:46,Business,Lahore,Apex,3.1,
+2/1/2016 4:42,2/1/2016 5:08,Business,West Palm Beach,West Palm Beach,8.9,
+8/2/2016 13:45,8/2/2016 13:50,Business,Islamabad,Islamabad,3.6,Meeting
+9/11/2016 12:24,9/11/2016 12:30,Business,Durham,Chapel Hill,5.2,Moving
+11/5/2016 20:10,11/5/2016 20:23,Business,Whitebridge,San Francisco,7.5,
+12/19/2016 19:39,12/19/2016 20:01,Business,Morrisville,Lahore,10.3,Meal/Entertain
+4/10/2016 0:56,4/10/2016 1:07,Business,Jacksonville,Kissimmee,7.9,
+1/15/2016 9:19,1/15/2016 10:47,Business,Durham,Durham,27.3,Customer Visit
+11/27/2016 2:18,11/27/2016 2:23,Business,Berkeley,Apex,2.9,
+10/11/2016 23:18,10/11/2016 23:33,Business,Karachi,Karachi,11.1,Charity ($)
+3/15/2016 6:00,3/15/2016 6:07,Business,Midtown,Midtown,6.6,Temporary Site
+2/8/2016 11:46,2/8/2016 11:49,Business,Cary,Cary,2.9,Commute
+8/31/2016 17:10,8/31/2016 17:12,Business,Chapel Hill,Chapel Hill,1.9,
+11/29/2016 13:09,11/29/2016 13:16,Business,Jacksonville,West Palm Beach,2.5,Moving
+3/6/2016 16:18,3/6/2016 16:31,Business,Cary,Kissimmee,5.5,Errand/Supplies
+3/16/2016 1:36,3/16/2016 1:42,Personal,Cary,Durham,2.4,Commute
+9/5/2016 13:24,9/5/2016 13:27,Business,San Francisco,San Francisco,2.2,
+3/21/2016 16:33,3/21/2016 16:35,Business,Orlando,Kissimmee,1.2,Between Offices
+7/23/2016 20:36,7/23/2016 20:39,Business,Lahore,Islamabad,2.4,Between Offices
+7/25/2016 9:56,7/25/2016 9:59,Business,Chapel Hill,Chapel Hill,2.5,
+12/10/2016 5:52,12/10/2016 5:56,Personal,Jacksonville,Jacksonville,2.6,
+8/1/2016 3:31,8/1/2016 3:33,Business,Downtown,Downtown,1.2,Moving
+9/24/2016 23:57,9/25/2016 0:10,Business,Fort Pierce,Raleigh,6.8,Errand/Supplies
+1/23/2016 21:50,1/23/2016 22:18,Business,Unknown Location,Unknown Location,14.1,Temporary Site
+6/19/2016 5:59,6/19/2016 6:11,Business,Cary,Morrisville,8.1,Meal/Entertain
+8/18/2016 0:06,8/18/2016 0:10,Business,Downtown,Downtown,3.5,
+12/22/2016 3:56,12/22/2016 4:19,Business,Cary,Downtown,13,
+11/18/2016 5:18,11/18/2016 5:40,Business,San Francisco,San Francisco,9.5,
+3/31/2016 11:25,3/31/2016 11:35,Business,durham,Raleigh,5.2,
+10/10/2016 12:54,10/10/2016 13:10,Business,Chapel Hill,Apex,13.4,
+7/13/2016 1:53,7/13/2016 2:02,Business,Cary,Cary,6.5,
+8/27/2016 22:40,8/27/2016 22:43,Business,San Francisco,Apex,2.1,Moving
+12/9/2016 2:18,12/9/2016 2:26,Business,Chapel Hill,Fort Pierce,4,Meal/Entertain
+12/15/2016 7:50,12/15/2016 8:12,Business,Chapel Hill,Chapel Hill,8.2,
+10/8/2016 3:43,10/8/2016 3:50,Business,Orlando,San Francisco,4.3,
+11/22/2016 10:17,11/22/2016 10:23,Business,Raleigh,Lahore,4.9,Errand/Supplies
+9/23/2016 13:08,9/23/2016 13:31,Business,Chapel Hill,Orlando,11.3,
+6/1/2016 1:32,6/1/2016 1:37,Business,Chapel Hill,Kissimmee,3.9,
+5/8/2016 7:27,5/8/2016 7:35,Business,Berkeley,Jacksonville,6,
+7/3/2016 22:49,7/3/2016 23:05,Personal,Apex,Berkeley,5.4,
+10/16/2016 13:13,10/16/2016 13:40,Business,Orlando,Downtown,13.5,
+8/3/2016 4:29,8/3/2016 4:36,Business,Durham,Durham,5.2,
+3/3/2016 9:34,3/3/2016 9:43,Business,Berkeley,Berkeley,6.5,Moving
+1/28/2016 23:06,1/28/2016 23:10,Business,Lahore,Unknown Location,2.9,Errand/Supplies
+1/17/2016 12:58,1/17/2016 13:02,Business,Kissimmee,Lahore,3.6,Meeting
+5/28/2016 21:38,5/28/2016 21:44,Business,Morrisville,Morrisville,5.3,Errand/Supplies
+10/7/2016 23:44,10/7/2016 23:46,Business,Lahore,Lahore,1.5,Commute
+10/9/2016 11:10,10/9/2016 11:15,Personal,Chapel Hill,Chapel Hill,3,Customer Visit
+10/29/2016 9:26,10/29/2016 9:35,Business,Islamabad,Unknown Location,5.1,
+5/4/2016 22:43,5/4/2016 23:06,Personal,San Francisco,San Francisco,17,Meal/Entertain
+8/8/2016 9:50,8/8/2016 9:54,Business,Berkeley,Morrisville,3.2,
+9/29/2016 14:40,9/29/2016 14:50,Business,Karachi,Kissimmee,7.2,
+6/24/2016 7:59,6/24/2016 8:03,Personal,Raleigh,Midtown,2.3,Errand/Supplies
+3/10/2016 11:38,3/10/2016 12:04,Personal,Downtown,Unknown Location,13.6,Temporary Site
+11/30/2016 13:21,11/30/2016 13:25,Personal,Karachi,Karachi,1.5,Commute
+12/9/2016 14:33,12/9/2016 14:35,Business,Cary,Cary,2,Meal/Entertain
+9/9/2016 7:15,9/9/2016 7:24,Business,Jacksonville,Jacksonville,5.7,Errand/Supplies
+2/27/2016 4:51,2/27/2016 4:54,Business,Raleigh,Raleigh,1.2,Temporary Site
+10/29/2016 10:03,10/29/2016 10:08,Business,Midtown,Unknown Location,2.6,Charity ($)
+9/20/2016 22:53,9/20/2016 22:57,Business,Jacksonville,Morrisville,2.9,Airport/Travel
+10/24/2016 0:43,10/24/2016 0:49,Business,Islamabad,Raleigh,2.3,
+2/18/2016 19:20,2/18/2016 19:25,,Fort Pierce,Karachi,4.6,
+11/25/2016 9:16,11/25/2016 9:28,Business,Lahore,Lahore,4.2,
+12/7/2016 11:06,12/7/2016 11:09,Business,Chapel Hill,Morrisville,3.5,
+7/23/2016 11:38,7/23/2016 12:16,Business,West Palm Beach,Lahore,21.8,Temporary Site
+9/9/2016 23:42,9/9/2016 23:59,Business,Downtown,West Palm Beach,7.2,Meal/Entertain
+11/2/2016 20:45,11/2/2016 20:47,Personal,Jacksonville,Fort Pierce,1.1,Charity ($)
+12/7/2016 0:48,12/7/2016 1:01,Personal,Whitebridge,Raleigh,4.9,Customer Visit
+8/9/2016 18:08,8/9/2016 18:10,Business,Cary,Cary,1.1,Errand/Supplies
+12/23/2016 9:14,12/23/2016 10:02,Business,West Palm Beach,Kissimmee,17.9,
+9/19/2016 9:23,9/19/2016 9:29,Business,Kissimmee,Berkeley,4.1,
+11/29/2016 6:09,11/29/2016 6:18,Business,Whitebridge,Whitebridge,7.5,Meeting
+11/18/2016 4:56,11/18/2016 5:15,Business,Islamabad,Morrisville,9.5,Moving
+3/15/2016 16:29,3/15/2016 16:37,Business,Cary,San Francisco,3.4,Airport/Travel
+3/21/2016 18:56,3/21/2016 19:13,Personal,Jacksonville,Raleigh,8.9,Commute
+11/13/2016 2:51,11/13/2016 2:55,Business,Lahore,West Palm Beach,2.4,
+8/27/2016 20:49,8/27/2016 21:18,Business,Orlando,Raleigh,10.8,
+12/13/2016 17:24,12/13/2016 17:46,Business,Lahore,Apex,8.5,Commute
+1/6/2016 21:42,1/6/2016 21:45,Business,Fort Pierce,Morrisville,1.1,
+9/5/2016 6:04,9/5/2016 6:26,Business,Berkeley,Downtown,9.6,Meeting
+9/18/2016 10:37,9/18/2016 10:41,Business,Kissimmee,Kissimmee,2.7,Errand/Supplies
+4/8/2016 5:10,4/8/2016 5:23,Business,Midtown,Raleigh,8.5,Airport/Travel
+12/17/2016 16:50,12/17/2016 16:58,Business,Cary,San Francisco,7.1,Customer Visit
+3/8/2016 16:58,3/8/2016 17:11,Business,Unknown Location,Whitebridge,6.6,Customer Visit
+2/2/2016 4:08,2/2/2016 4:16,Business,Cary,West Palm Beach,5.3,
+11/5/2016 21:08,11/5/2016 21:13,Business,San Francisco,San Francisco,3.9,Errand/Supplies
+12/13/2016 20:43,12/13/2016 20:48,Personal,Morrisville,Unknown Location,4.1,Commute
+9/9/2016 0:43,9/9/2016 0:53,Business,Morrisville,Chapel Hill,4.6,
+6/25/2016 8:17,6/25/2016 9:05,Business,Islamabad,Downtown,31.9,Between Offices
+2/20/2016 2:15,2/20/2016 2:17,Business,Unknown Location,West Palm Beach,1,Meal/Entertain
+1/8/2016 22:01,1/8/2016 22:07,Personal,Unknown Location,Raleigh,2.2,
+1/3/2016 5:03,1/3/2016 5:06,Business,Cary,Morrisville,2.9,Commute
+5/7/2016 17:02,5/7/2016 17:09,Business,Lahore,Islamabad,4.8,Moving
+10/12/2016 21:10,10/12/2016 21:12,Business,Jacksonville,Jacksonville,1.8,
+7/29/2016 9:09,7/29/2016 9:31,Business,Karachi,Downtown,14.7,Meal/Entertain
+9/27/2016 16:35,9/27/2016 16:49,Business,West Palm Beach,Karachi,5.9,
+9/27/2016 15:03,9/27/2016 15:09,Business,Apex,Lahore,2.6,
+7/17/2016 12:45,7/17/2016 12:51,Business,San Francisco,Fort Pierce,2.2,Customer Visit
+9/12/2016 22:58,9/12/2016 23:00,Personal,Cary,Orlando,1.9,Charity ($)
+5/8/2016 12:39,5/8/2016 12:42,Business,Fort Pierce,Fort Pierce,2.3,
+9/5/2016 17:00,9/5/2016 17:11,Business,Unknown Location,Morrisville,5.2,Meeting
+2/10/2016 19:33,2/10/2016 19:37,Business,Berkeley,Fort Pierce,3.2,Customer Visit
+3/14/2016 17:33,3/14/2016 17:40,Business,Raleigh,Raleigh,5.8,Meeting
+9/29/2016 0:36,9/29/2016 0:46,Business,Kissimmee,Kissimmee,7.5,Errand/Supplies
+12/6/2016 11:26,12/6/2016 11:28,,Fort Pierce,Orlando,0.9,Between Offices
+10/27/2016 12:52,10/27/2016 13:11,Business,Unknown Location,West Palm Beach,14.5,Commute
+11/6/2016 19:14,11/6/2016 19:21,Business,Berkeley,Berkeley,6.9,Meeting
+3/1/2016 21:02,3/1/2016 21:04,Business,Lahore,Orlando,0.7,
+7/5/2016 8:04,7/5/2016 8:09,Business,Jacksonville,Karachi,3.7,Errand/Supplies
+4/28/2016 3:36,4/28/2016 3:58,Business,Midtown,Midtown,11.9,Errand/Supplies
+10/23/2016 12:28,10/23/2016 12:39,Business,Whitebridge,Whitebridge,8.5,Customer Visit
+12/16/2016 1:10,12/16/2016 1:12,Business,Midtown,Apex,1.7,Airport/Travel
+10/31/2016 18:52,10/31/2016 18:59,Business,Cary,Cary,5.7,Between Offices
+8/22/2016 4:50,8/22/2016 5:05,Business,Cary,Raleigh,10.6,Meeting
+9/4/2016 16:30,9/4/2016 16:43,Business,Downtown,Berkeley,6.4,Charity ($)
+12/25/2016 19:52,12/25/2016 19:56,Business,Cary,Cary,3.4,
+7/8/2016 23:59,7/9/2016 0:09,Business,Raleigh,Raleigh,8.3,Errand/Supplies
+7/6/2016 7:06,7/6/2016 7:12,Business,Berkeley,Midtown,4.7,
+12/16/2016 12:28,12/16/2016 12:34,Business,Raleigh,Raleigh,3.5,Charity ($)
+7/7/2016 11:07,7/7/2016 11:13,Business,San Francisco,Unknown Location,5.7,
+4/30/2016 7:11,4/30/2016 7:13,Personal,Apex,Apex,1,
+1/4/2016 10:10,1/4/2016 10:31,Business,Orlando,Orlando,16.3,
+5/23/2016 23:17,5/23/2016 23:26,Business,Durham,Jacksonville,4.9,Commute
+2/4/2016 1:07,2/4/2016 1:14,Business,Apex,Apex,4.4,
+11/6/2016 13:09,11/6/2016 13:28,Business,Midtown,Kissimmee,13,
+5/22/2016 3:51,5/22/2016 4:13,Business,Unknown Location,Lahore,10.5,
+7/13/2016 23:52,7/13/2016 23:56,Business,San Francisco,Morrisville,1.5,Meeting
+11/29/2016 2:43,11/29/2016 2:49,Business,Raleigh,Apex,4.2,Commute
+6/7/2016 14:09,6/7/2016 14:21,Business,West Palm Beach,West Palm Beach,5.5,
+10/11/2016 21:07,10/11/2016 21:11,Business,Jacksonville,Midtown,2.7,Charity ($)
+10/29/2016 16:22,10/29/2016 16:25,Personal,Orlando,Fort Pierce,1.7,
+6/28/2016 23:30,6/28/2016 23:59,Business,Chapel Hill,West Palm Beach,15.6,
+2/24/2016 10:22,2/24/2016 11:09,Business,Morrisville,Morrisville,38.4,
+11/26/2016 8:26,11/26/2016 8:36,Business,Lahore,San Francisco,3.7,
+5/23/2016 14:59,5/23/2016 15:16,Business,Downtown,Downtown,6.8,Customer Visit
+12/30/2016 8:21,12/30/2016 9:18,Business,Chapel Hill,Chapel Hill,23.8,Commute
+2/11/2016 14:43,2/11/2016 15:07,Personal,Durham,Durham,8.7,
+7/16/2016 23:05,7/16/2016 23:15,Business,Downtown,Orlando,6.6,Charity ($)
+11/8/2016 3:01,11/8/2016 3:10,Business,Whitebridge,Karachi,8.7,
+11/8/2016 22:31,11/8/2016 22:36,Business,Orlando,Jacksonville,4.4,
+8/12/2016 8:31,8/12/2016 8:37,Business,San Francisco,San Francisco,3.3,Charity ($)
+9/10/2016 19:45,9/10/2016 19:52,Business,Jacksonville,Apex,6.2,Meal/Entertain
+8/14/2016 3:41,8/14/2016 3:43,Business,Kissimmee,Kissimmee,1.2,Moving
+1/22/2016 20:13,1/22/2016 20:18,Business,Lahore,Lahore,4.4,
+6/1/2016 4:30,6/1/2016 4:36,Business,Whitebridge,Unknown Location,5.2,Commute
+1/3/2016 9:44,1/3/2016 12:57,Business,Cary,Durham,79.7,Customer Visit
+7/24/2016 20:59,7/24/2016 21:04,Personal,Midtown,Midtown,3.6,Errand/Supplies
+9/29/2016 10:34,9/29/2016 10:39,Business,Downtown,Downtown,3.1,Charity ($)
+3/4/2016 17:07,3/4/2016 17:21,Business,Berkeley,Karachi,6.6,Between Offices
+3/26/2016 15:52,3/26/2016 15:57,Business,Midtown,Jacksonville,4,Between Offices
+7/3/2016 3:30,7/3/2016 3:39,Business,Midtown,Midtown,6.3,Meeting
+10/22/2016 13:31,10/22/2016 13:38,Business,Berkeley,Berkeley,5.2,Meeting
+8/13/2016 22:27,8/13/2016 22:34,Business,Islamabad,Cary,3.7,
+6/14/2016 9:34,6/14/2016 9:47,Business,Durham,Kissimmee,5.7,Temporary Site
+7/24/2016 2:59,7/24/2016 3:12,Business,Midtown,Midtown,5.1,
+11/20/2016 9:01,11/20/2016 9:03,Business,Kissimmee,San Francisco,1.3,Errand/Supplies
+10/23/2016 21:06,10/23/2016 21:11,Personal,Morrisville,Morrisville,2.5,
+4/8/2016 9:03,4/8/2016 9:23,Business,Fort Pierce,Fort Pierce,12,
+7/10/2016 12:44,7/10/2016 12:54,Business,West Palm Beach,West Palm Beach,4,Moving
+12/28/2016 9:24,12/28/2016 9:32,Business,West Palm Beach,West Palm Beach,3.9,Commute
+11/19/2016 8:28,11/19/2016 8:31,Business,Morrisville,Morrisville,2.3,
+11/26/2016 4:50,11/26/2016 4:54,Business,Apex,Raleigh,3,Moving
+8/27/2016 15:54,8/27/2016 15:57,Business,Apex,Apex,2.6,Between Offices
+1/13/2016 11:09,1/13/2016 11:14,Business,Durham,Durham,1.7,Errand/Supplies
+12/29/2016 5:20,12/29/2016 5:44,Business,Durham,Morrisville,9.7,
+9/17/2016 20:36,9/17/2016 21:12,Business,Kissimmee,Kissimmee,16.3,
+8/28/2016 19:15,8/28/2016 19:18,Business,Orlando,Islamabad,2.9,Moving
+8/5/2016 19:23,8/5/2016 19:55,Business,Cary,Cary,17.9,Moving
+5/4/2016 13:08,5/4/2016 13:14,Business,Midtown,Midtown,3.8,
+2/17/2016 5:52,2/17/2016 6:01,Business,Apex,Kissimmee,4.4,Customer Visit
+7/16/2016 16:30,7/16/2016 17:01,Business,San Francisco,Cary,15.3,Charity ($)
+9/18/2016 2:24,9/18/2016 2:29,Business,Whitebridge,Whitebridge,2.7,Customer Visit
+6/21/2016 15:19,6/21/2016 15:21,Business,Cary,San Francisco,1.6,Charity ($)
+1/7/2016 20:20,1/7/2016 20:57,Business,Whitebridge,Whitebridge,22.1,
+7/19/2016 17:15,7/19/2016 17:19,Business,Morrisville,Morrisville,4,
+12/28/2016 21:46,12/28/2016 22:15,Business,Jacksonville,Chapel Hill,9.8,Meeting
+2/13/2016 4:35,2/13/2016 5:14,Business,Berkeley,Jacksonville,23.8,Meal/Entertain
+3/4/2016 20:21,3/4/2016 20:23,Business,Kissimmee,Kissimmee,1.6,Errand/Supplies
+8/31/2016 1:43,8/31/2016 1:50,Business,San Francisco,Kissimmee,4.7,Meeting
+1/17/2016 7:42,1/17/2016 7:55,Business,Morrisville,Morrisville,8.6,Temporary Site
+5/16/2016 16:15,5/16/2016 16:18,Business,Unknown Location,Unknown Location,1.9,
+11/27/2016 5:15,11/27/2016 5:37,Personal,San Francisco,Durham,8.5,Meeting
+3/6/2016 8:18,3/6/2016 8:32,Business,Raleigh,Durham,5.9,Meal/Entertain
+12/11/2016 4:33,12/11/2016 4:47,Business,Durham,Durham,7.6,Meal/Entertain
+11/9/2016 6:48,11/9/2016 7:08,Business,San Francisco,Fort Pierce,15.2,Between Offices
+4/24/2016 2:28,4/24/2016 3:04,Business,Karachi,Islamabad,30.3,
+8/13/2016 6:31,8/13/2016 6:42,Business,Downtown,Downtown,8,
+10/20/2016 10:35,10/20/2016 10:56,Personal,Berkeley,Berkeley,-3.2,Airport/Travel
+10/15/2016 15:52,10/15/2016 16:03,Business,Fort Pierce,Jacksonville,5.6,
+7/27/2016 20:37,7/27/2016 20:48,Business,Apex,Cary,7.4,
+12/16/2016 22:07,12/16/2016 22:15,Business,Downtown,Downtown,3.3,Errand/Supplies
+2/28/2016 5:23,2/28/2016 5:32,Business,Cary,Cary,3.2,
+12/16/2016 12:11,12/16/2016 12:15,Business,Karachi,Karachi,3.4,Airport/Travel
+8/8/2016 2:35,8/8/2016 2:41,Business,Orlando,Cary,1.9,Airport/Travel
+5/30/2016 3:01,5/30/2016 3:03,Business,Jacksonville,Downtown,1,Errand/Supplies
+12/7/2016 11:13,12/7/2016 11:26,Business,Islamabad,Cary,6.2,Between Offices
+3/24/2016 11:00,3/24/2016 11:02,Business,San Francisco,Orlando,0.8,
+9/19/2016 21:14,9/19/2016 21:16,Business,Cary,West Palm Beach,1.7,Errand/Supplies
+10/19/2016 11:56,10/19/2016 12:21,Business,Kissimmee,Fort Pierce,14.2,Charity ($)
+12/20/2016 13:58,12/20/2016 14:00,Business,Chapel Hill,Midtown,0.8,Commute
+1/25/2016 2:06,1/25/2016 2:25,Business,Whitebridge,Whitebridge,14.3,Between Offices
+10/18/2016 11:35,10/18/2016 11:52,Business,Islamabad,Islamabad,7.6,
+8/20/2016 7:44,8/20/2016 7:56,Business,Islamabad,Islamabad,8.5,Moving
+8/4/2016 3:30,8/4/2016 3:37,Personal,Karachi,Cary,6.1,Between Offices
+3/8/2016 18:00,3/8/2016 18:13,Business,Chapel Hill,Chapel Hill,8.2,
+8/30/2016 9:56,8/30/2016 10:08,Business,Lahore,Midtown,7.4,
+10/17/2016 20:15,10/17/2016 20:20,Personal,San Francisco,San Francisco,3.4,Charity ($)
+8/27/2016 23:15,8/27/2016 23:37,Business,Jacksonville,Fort Pierce,12.6,
+1/8/2016 18:20,1/8/2016 18:51,Business,Cary,Cary,14,Errand/Supplies
+6/14/2016 0:25,6/14/2016 1:08,Personal,Raleigh,Orlando,29.9,
+3/7/2016 17:29,3/7/2016 17:36,Business,Jacksonville,Jacksonville,5,
+9/10/2016 23:17,9/10/2016 23:37,Business,Lahore,Fort Pierce,10.2,Airport/Travel
+12/26/2016 14:08,12/26/2016 14:13,Business,Orlando,Islamabad,3,
+5/11/2016 19:11,5/11/2016 19:28,Business,Lahore,Jacksonville,13.5,Commute
+1/9/2016 18:59,1/9/2016 19:08,Business,Whitebridge,Whitebridge,8.2,
+9/6/2016 9:39,9/6/2016 9:46,Business,Durham,Midtown,5.8,
+10/11/2016 9:50,10/11/2016 9:58,Business,Downtown,Kissimmee,6.1,
+9/21/2016 12:12,9/21/2016 12:24,Business,Lahore,Orlando,10.4,Meeting
+7/17/2016 4:39,7/17/2016 4:53,Business,San Francisco,Cary,7.2,Moving
+10/5/2016 9:31,10/5/2016 9:33,Business,West Palm Beach,Raleigh,0.9,
+10/15/2016 11:00,10/15/2016 11:05,Business,Downtown,Downtown,5.1,
+10/8/2016 19:07,10/8/2016 19:38,Business,Apex,West Palm Beach,11.1,
+8/24/2016 20:43,8/24/2016 21:03,Business,Downtown,Morrisville,17.1,
+2/18/2016 19:01,2/18/2016 19:27,Business,Downtown,Downtown,21.7,Airport/Travel
+10/8/2016 20:40,10/8/2016 20:42,Business,West Palm Beach,Islamabad,1.9,Customer Visit
+3/7/2016 0:08,3/7/2016 0:15,Business,Berkeley,Apex,3.9,
+10/27/2016 11:49,10/27/2016 12:01,Business,Jacksonville,Jacksonville,7.5,
+7/27/2016 11:23,7/27/2016 11:58,Business,Kissimmee,Jacksonville,21.7,
+9/28/2016 11:20,9/28/2016 11:26,Business,San Francisco,Jacksonville,5.1,
+11/11/2016 22:19,11/11/2016 22:27,Business,Jacksonville,Jacksonville,7.6,
+9/8/2016 3:34,9/8/2016 3:40,Personal,Orlando,Apex,2.9,
+11/9/2016 13:05,11/9/2016 13:30,Business,Midtown,Fort Pierce,8.6,
+9/2/2016 15:17,9/2/2016 15:19,Business,Lahore,Jacksonville,0.5,
+6/28/2016 3:31,6/28/2016 3:37,Business,Lahore,Cary,2.4,Airport/Travel
+8/16/2016 19:17,8/16/2016 19:38,Business,Downtown,Downtown,7.7,
+2/5/2016 9:55,2/5/2016 9:59,Business,Lahore,Lahore,3.5,
+1/15/2016 5:58,1/15/2016 6:30,Business,West Palm Beach,Unknown Location,20.2,Between Offices
+3/21/2016 15:57,3/21/2016 15:59,Business,Kissimmee,Apex,0.5,Moving
+11/17/2016 18:57,11/17/2016 19:09,Business,Orlando,Lahore,8.5,
+10/25/2016 17:55,10/25/2016 18:02,Business,Kissimmee,Kissimmee,2.5,Commute
+3/4/2016 4:07,3/4/2016 5:28,Business,Chapel Hill,Chapel Hill,38.2,
+12/2/2016 8:25,12/2/2016 8:34,Business,Chapel Hill,Chapel Hill,8.4,
+10/13/2016 18:56,10/13/2016 18:58,Business,Raleigh,Raleigh,0.8,Meeting
+11/15/2016 13:17,11/15/2016 13:19,Business,West Palm Beach,West Palm Beach,0.9,Meal/Entertain
+6/28/2016 22:04,6/28/2016 22:06,Business,Berkeley,Berkeley,1.6,
+12/14/2016 2:01,12/14/2016 2:09,Business,Whitebridge,Whitebridge,4.8,Meeting
+7/6/2016 11:26,7/6/2016 12:12,Business,Durham,West Palm Beach,29.1,Between Offices
+8/18/2016 2:06,8/18/2016 2:10,Business,Durham,Morrisville,4,Charity ($)
+9/20/2016 20:05,9/20/2016 20:10,Business,Karachi,Karachi,1.8,Temporary Site
+8/7/2016 0:29,8/7/2016 0:43,Business,Karachi,Apex,5.3,Temporary Site
+9/23/2016 7:32,9/23/2016 7:34,Business,Downtown,Downtown,2.3,
+9/2/2016 15:13,9/2/2016 15:29,Business,Durham,Durham,10.8,
+12/30/2016 15:31,12/30/2016 15:35,Business,Raleigh,Morrisville,2.1,Charity ($)
+7/20/2016 19:53,7/20/2016 20:00,Business,Karachi,Karachi,2.9,
+12/6/2016 21:05,12/6/2016 21:31,Business,Cary,Downtown,7.9,Commute
+7/11/2016 10:28,7/11/2016 10:33,Business,Karachi,Kissimmee,3.6,Moving
+7/3/2016 0:08,7/3/2016 0:48,Business,Raleigh,Raleigh,23.8,Between Offices
+12/29/2016 11:16,12/29/2016 11:18,Business,Berkeley,Chapel Hill,0.5,
+7/27/2016 23:37,7/27/2016 23:50,Business,Lahore,Lahore,7.1,Customer Visit
+7/21/2016 4:28,7/21/2016 4:37,Business,Downtown,Jacksonville,5.4,
+9/13/2016 12:31,9/13/2016 13:16,Business,Whitebridge,Orlando,23.6,
+12/11/2016 20:25,12/11/2016 20:29,Business,Berkeley,Whitebridge,2.6,Temporary Site
+7/18/2016 0:53,7/18/2016 1:04,Business,Berkeley,Kissimmee,5.6,Temporary Site
+8/9/2016 11:39,8/9/2016 11:43,Business,Apex,Apex,3.5,
+10/20/2016 2:14,10/20/2016 2:37,Business,Orlando,Morrisville,8.6,
+8/20/2016 11:19,8/20/2016 11:39,Business,Downtown,Berkeley,13.2,Meal/Entertain
+4/28/2016 0:38,4/28/2016 1:00,Business,Islamabad, Orlando ,12.6,Meal/Entertain
+7/5/2016 13:33,7/5/2016 13:49,Business,Morrisville,West Palm Beach,5.8,Charity ($)
+8/4/2016 10:44,8/4/2016 11:05,Business,Lahore,Whitebridge,7.3,
+2/16/2016 3:20,2/16/2016 3:22,Business,Karachi,Morrisville,1,
+10/17/2016 5:18,10/17/2016 5:24,Business,Jacksonville,Whitebridge,2.2,
+12/8/2016 5:22,12/8/2016 5:25,Business,Cary,Cary,2.7,
+7/10/2016 11:34,7/10/2016 11:51,Business,Midtown,Midtown,10.6,Charity ($)
+2/13/2016 17:27,2/13/2016 17:33,Business,Downtown,Lahore,5.4,
+9/4/2016 5:24,9/4/2016 6:00,Business,Unknown Location,Unknown Location,13.7,
+9/27/2016 12:26,9/27/2016 12:31,Business,Unknown Location,Unknown Location,4.6,Moving
+8/5/2016 3:34,8/5/2016 3:38,Business,Whitebridge,Islamabad,2.9,
+2/24/2016 16:59,2/24/2016 17:17,Personal,Lahore,Raleigh,5.8,Airport/Travel
+8/26/2016 17:48,8/26/2016 17:53,Business,Fort Pierce,Fort Pierce,1.8,
+8/27/2016 19:12,8/27/2016 19:20,Business,Chapel Hill,Islamabad,4.6,Errand/Supplies
+3/5/2016 18:58,3/5/2016 19:00,Business,Whitebridge,Lahore,0.8,Meeting
+8/24/2016 2:04,8/24/2016 2:08,Business,San Francisco,Morrisville,2.7,
+7/23/2016 16:46,7/23/2016 17:02,Business,West Palm Beach,Apex,7.5,
+2/11/2016 15:20,2/11/2016 15:33,Business,Midtown,San Francisco,11.9,
+3/29/2016 0:01,3/29/2016 0:18,Business,Downtown,Durham,11.8,
+2/13/2016 15:06,2/13/2016 15:21,Personal,Cary,Morrisville,8.1,
+2/12/2016 0:53,2/12/2016 0:55,Business,Apex,Apex,0.6,
+11/11/2016 2:21,11/11/2016 2:33,Business,Berkeley,Raleigh,8.5,
+5/1/2016 17:13,5/1/2016 17:24,Business,Fort Pierce,Chapel Hill,6.8,
+10/27/2016 14:10,10/27/2016 15:04,Business,West Palm Beach,Lahore,22.8,Charity ($)
+1/11/2016 6:14,1/11/2016 6:20,Business,Berkeley,Whitebridge,3.3,Charity ($)
+7/6/2016 21:13,7/6/2016 21:15,Business,Raleigh,Whitebridge,0.6,
+8/15/2016 0:13,8/15/2016 0:23,Business,Apex,Islamabad,7.7,Commute
+1/16/2016 16:54,1/16/2016 16:59,Business,Jacksonville,Jacksonville,2,Temporary Site
+7/28/2016 22:25,7/28/2016 22:34,Business,Jacksonville,Raleigh,4,Commute
+2/13/2016 4:39,2/13/2016 4:45,Business,Berkeley,Berkeley,2.5,Commute
+12/8/2016 0:00,12/8/2016 0:16,Business,Karachi,Raleigh,13.7,Airport/Travel
+11/22/2016 22:52,11/22/2016 22:56,Business,Unknown Location,West Palm Beach,2.4,
+8/22/2016 11:15,8/22/2016 11:26,Business,Midtown,Karachi,5.4,Commute
+1/11/2016 0:38,1/11/2016 0:54,Business,Fort Pierce,Fort Pierce,5.9,
+1/7/2016 10:20,1/7/2016 10:29,Business,San Francisco,Islamabad,6.7,
+7/14/2016 5:36,7/14/2016 5:42,Business,Midtown,Morrisville,3.8,
+8/10/2016 5:04,8/10/2016 5:08,Business,Fort Pierce,Fort Pierce,3.4,Airport/Travel
+5/13/2016 20:00,5/13/2016 20:12,Business,Downtown,Berkeley,3.8,Moving
+6/19/2016 22:58,6/19/2016 23:06,Business,Lahore,Midtown,3.9,
+9/12/2016 1:33,9/12/2016 1:40,Business,Berkeley,Berkeley,5,Charity ($)
+6/28/2016 21:45,6/28/2016 22:00,Business,Chapel Hill,Cary,5.7,
+11/13/2016 11:10,11/13/2016 11:18,Business,Kissimmee,Whitebridge,5.8,
+8/10/2016 4:35,8/10/2016 5:02,Business,Cary,Berkeley,17.7,Temporary Site
+11/3/2016 7:06,11/3/2016 7:33,Business,Kissimmee,Jacksonville,15.1,
+7/1/2016 0:44,7/1/2016 0:49,Business,Durham,Midtown,2.1,
+3/26/2016 1:26,3/26/2016 1:28,Business,Cary,Cary,1.3,
+12/20/2016 13:27,12/20/2016 13:31,Business,Raleigh,Raleigh,2,Moving
+7/6/2016 10:27,7/6/2016 11:29,Business,Jacksonville,Islamabad,49.1,Between Offices
+2/8/2016 10:51,2/8/2016 10:53,Business,Orlando,Midtown,0.6,Charity ($)
+9/18/2016 6:23,9/18/2016 6:47,Business,Kissimmee,West Palm Beach,14.8,
+11/5/2016 8:34,11/5/2016 8:42,Business,Kissimmee,Cary,7.2,
+2/2/2016 10:48,2/2/2016 11:00,Personal,Berkeley,Morrisville,4.7,
+8/18/2016 6:23,8/18/2016 6:33,Business,Jacksonville,Raleigh,6,Between Offices
+10/8/2016 8:04,10/8/2016 8:08,Business,Morrisville,Morrisville,2.7,Errand/Supplies
+3/12/2016 4:02,3/12/2016 4:04,Business,Chapel Hill,Whitebridge,1.3,
+1/31/2016 21:07,1/31/2016 21:10,Business,Cary,Raleigh,1.3,
+3/18/2016 11:07,3/18/2016 11:09,Business,Berkeley,Berkeley,0.9,
+4/24/2016 0:37,4/24/2016 0:41,Business,Whitebridge,Whitebridge,1.7,
+2/4/2016 2:10,2/4/2016 2:16,Business,Durham,Morrisville,3,
+6/24/2016 1:14,6/24/2016 2:42,Business,Jacksonville,Jacksonville,26.6,Errand/Supplies
+2/23/2016 17:29,2/23/2016 17:44,Business,Apex,Apex,6.8,Airport/Travel
+10/12/2016 17:05,10/12/2016 17:25,Personal,Islamabad,Islamabad,11.4,
+8/9/2016 9:35,8/9/2016 9:49,Business,Lahore,Lahore,7.5,Temporary Site
+9/6/2016 16:34,9/6/2016 16:37,Business,Islamabad,Morrisville,2.3,
+10/5/2016 22:49,10/5/2016 22:58,Personal,Midtown,Downtown,6.6,
+11/26/2016 14:59,11/26/2016 15:03,Business,Cary,Downtown,2.2,
+7/15/2016 11:07,7/15/2016 11:11,Business,Durham,Durham,3.7,Airport/Travel
+9/16/2016 0:34,9/16/2016 0:42,Business,Raleigh,Raleigh,2.6,
+4/8/2016 5:48,4/8/2016 6:14,Business,Downtown,Downtown,14.6,
+4/5/2016 3:37,4/5/2016 4:38,Business,Unknown Location,Unknown Location,25.1,
+7/11/2016 11:35,7/11/2016 11:42,Business,Downtown,Downtown,5.6,
+2/13/2016 0:28,2/13/2016 0:32,Business,Unknown Location,Unknown Location,3.1,Meal/Entertain
+7/7/2016 3:47,7/7/2016 3:49,Business,Unknown Location,Unknown Location,2.3,Temporary Site
+7/23/2016 22:14,7/23/2016 22:18,Personal,Orlando,Jacksonville,3,
+2/25/2016 3:50,2/25/2016 4:28,Business,Jacksonville,San Francisco,11.9,Meal/Entertain
+12/14/2016 6:17,12/14/2016 6:24,Personal,Durham,Fort Pierce,5.8,Meeting
+10/1/2016 1:49,10/1/2016 2:05,Business,Lahore,Lahore,11.1,Customer Visit
+9/10/2016 20:52,9/10/2016 21:03,Business,Raleigh,Downtown,5.2,Errand/Supplies
+12/10/2016 11:49,12/10/2016 11:58,Business,Cary,Apex,4.6,Charity ($)
+10/25/2016 14:40,10/25/2016 14:43,Business,Berkeley,Berkeley,1.7,
+2/11/2016 8:32,2/11/2016 8:37,Business,Midtown,Morrisville,2.5,Airport/Travel
+1/7/2016 9:27,1/7/2016 9:46,Business,Fort Pierce,Karachi,11.4,
+8/25/2016 22:31,8/25/2016 22:36,Business,Cary,Cary,2.6,Airport/Travel
+12/18/2016 7:25,12/18/2016 7:31,Business,Berkeley,Morrisville,5.7,
+5/10/2016 16:44,5/10/2016 17:04,Business,Apex,Apex,6.7,Customer Visit
+2/18/2016 0:08,2/18/2016 0:26,Business,Berkeley,Downtown,10.4,Charity ($)
+2/15/2016 6:19,2/15/2016 6:30,Business,Unknown Location,Chapel Hill,6.6,
+1/29/2016 18:46,1/29/2016 18:51,Business,Cary,Lahore,2.3,Between Offices
+2/3/2016 3:42,2/3/2016 3:50,Personal,Midtown,Kissimmee,4.6,
+3/6/2016 8:46,3/6/2016 8:53,Business,Kissimmee,Lahore,5.4,
+4/21/2016 21:28,4/21/2016 21:33,Business,West Palm Beach,San Francisco,3.6,Customer Visit
+11/2/2016 6:21,11/2/2016 6:32,Business,Unknown Location,Unknown Location,8.1,
+8/19/2016 4:25,8/19/2016 4:27,Business,San Francisco,San Francisco,2,Charity ($)
+9/23/2016 9:18,9/23/2016 9:38,Business,Durham,Islamabad,16.7,Moving
+12/26/2016 16:29,12/26/2016 16:32,Business,Jacksonville,Jacksonville,1.9,Between Offices
+9/12/2016 8:32,9/12/2016 8:37,Business,West Palm Beach,San Francisco,5.1,Customer Visit
+3/22/2016 3:49,3/22/2016 4:04,Business,Raleigh,Berkeley,8.8,Meal/Entertain
+7/30/2016 8:57,7/30/2016 9:00,Business,Unknown Location,Unknown Location,2.3,
+12/16/2016 0:23,12/16/2016 0:39,Business,Apex,Orlando,7.6,
+1/31/2016 8:01,1/31/2016 8:11,Business,Lahore,Karachi,3.9,Meal/Entertain
+11/2/2016 21:17,11/2/2016 21:21,Business,West Palm Beach,Downtown,3.7,Errand/Supplies
+11/20/2016 5:54,11/20/2016 6:38,Business,Kissimmee,Durham,17.7,Meal/Entertain
+8/19/2016 21:44,8/19/2016 21:58,Personal,Fort Pierce,Fort Pierce,11.7,Customer Visit
+10/1/2016 5:19,10/1/2016 5:28,Business,Downtown,Unknown Location,7.3,
+5/24/2016 15:45,5/24/2016 15:48,Business,Raleigh,Orlando,2.4,Airport/Travel
+7/6/2016 14:00,7/6/2016 14:05,Business,Midtown,Midtown,4.4,Meeting
+7/26/2016 9:41,7/26/2016 9:44,Business,Durham,Cary,1.9,Charity ($)
+8/5/2016 10:43,8/5/2016 11:02,Business,Chapel Hill,Kissimmee,17.8,
+11/7/2016 6:30,11/7/2016 6:32,Business,Jacksonville,Midtown,1.4,
+8/9/2016 14:17,8/9/2016 14:24,Business,Orlando,Orlando,6.3,
+10/9/2016 15:44,10/9/2016 16:55,Business,Unknown Location,Morrisville,24.9,
+8/28/2016 19:15,8/28/2016 19:18,Business,Orlando,Islamabad,2.9,Moving
+10/22/2016 10:59,10/22/2016 11:08,Business,Whitebridge,Islamabad,3.9,
+3/11/2016 13:27,3/11/2016 14:01,Business,Midtown,West Palm Beach,29.4,Airport/Travel
+2/25/2016 6:51,2/25/2016 6:53,Business,Islamabad,Midtown,0.9,
+1/23/2016 19:24,1/23/2016 19:36,Business,Karachi,Karachi,10.4,Moving
+6/13/2016 1:31,6/13/2016 1:50,Business,Orlando,Orlando,16.9,Airport/Travel
+11/17/2016 21:07,11/17/2016 21:10,Business,Durham,Durham,2.5,
+2/16/2016 9:15,2/16/2016 10:12,Business,Chapel Hill,Karachi,21.7,
+10/27/2016 22:05,10/27/2016 22:20,Business,Lahore,Kissimmee,5.9,
+2/8/2016 6:06,2/8/2016 6:37,Personal,Karachi,Unknown Location,23.4,
+11/27/2016 12:01,11/27/2016 12:16,Business,Chapel Hill,Durham,6.9,Between Offices
+6/3/2016 3:32,6/3/2016 3:46,Business,West Palm Beach,Kissimmee,8.2,
+7/30/2016 9:47,7/30/2016 9:55,Business,Fort Pierce,Fort Pierce,4.1,
+10/18/2016 8:57,10/18/2016 9:10,,Downtown,Downtown,5.5,Customer Visit
+1/2/2016 3:02,1/2/2016 3:04,Business,Raleigh,Raleigh,1.1,
+9/7/2016 17:14,9/7/2016 17:26,Business,Fort Pierce,Fort Pierce,9.8,Airport/Travel
+3/14/2016 15:20,3/14/2016 15:22,Business,Midtown,Cary,1.8,Temporary Site
+12/8/2016 6:47,12/8/2016 7:00,Business,Whitebridge,Whitebridge,11.6,
+11/16/2016 17:21,11/16/2016 17:38,Business,Chapel Hill,Chapel Hill,6.9,Commute
+10/31/2016 0:49,10/31/2016 1:21,Business,Cary,Orlando,15,
+8/6/2016 15:25,8/6/2016 15:31,Business,Islamabad,Kissimmee,2.7,Moving
+4/21/2016 23:43,4/22/2016 0:22,Business,Unknown Location,Durham,13.4,Commute
+8/8/2016 17:41,8/8/2016 17:51,Business,Berkeley,Berkeley,4.1,Moving
+11/18/2016 8:05,11/18/2016 8:23,Business,Apex,Jacksonville,16.8,Customer Visit
+9/9/2016 17:13,9/9/2016 17:26,Business,Islamabad,Islamabad,9.9,Errand/Supplies
+6/1/2016 23:24,6/2/2016 0:40,Business,Lahore,Lahore,58.3,Moving
+1/16/2016 19:49,1/16/2016 19:54,Business,Cary,Cary,3.5,
+5/17/2016 17:33,5/17/2016 17:39,Business,Chapel Hill,Kissimmee,4.2,
+3/16/2016 1:28,3/16/2016 1:31,Business,Berkeley,West Palm Beach,2.4,Between Offices
+10/29/2016 7:51,10/29/2016 8:11,Business,Raleigh,Chapel Hill,15,Moving
+6/21/2016 2:45,6/21/2016 2:50,Business,West Palm Beach,Raleigh,1.6,
+8/15/2016 22:04,8/15/2016 22:07,Business,Whitebridge,Whitebridge,2.5,
+6/7/2016 14:14,6/7/2016 14:17,Business,Fort Pierce,Fort Pierce,1.6,
+12/29/2016 19:51,12/29/2016 19:53,Business,Downtown,Jacksonville,0.8,Meeting
+1/18/2016 23:15,1/18/2016 23:17,Business,Morrisville,Raleigh,2.1,Errand/Supplies
+9/14/2016 10:54,9/14/2016 10:56,Business,Kissimmee,Chapel Hill,0.8,Meal/Entertain
+9/20/2016 23:03,9/20/2016 23:07,Business,Midtown,Whitebridge,1.8,
+2/25/2016 2:49,2/25/2016 3:40,Business,Raleigh,Karachi,22,
+10/25/2016 9:32,10/25/2016 9:35,Business,Cary,Cary,2.7,
+8/29/2016 1:53,8/29/2016 1:55,Business,Cary,San Francisco,2.2,
+4/5/2016 5:46,4/5/2016 5:49,Business,Cary,Cary,2.7,Errand/Supplies
+11/6/2016 9:27,11/6/2016 9:45,Business,Cary,Cary,15.9,
+3/13/2016 3:39,3/13/2016 3:55,Business,Whitebridge,Whitebridge,8.4,Meeting
+4/19/2016 3:22,4/19/2016 3:34,Business,Whitebridge,Karachi,4,
+9/30/2016 10:52,9/30/2016 11:02,Business,San Francisco,Cary,4.9,
+9/6/2016 16:34,9/6/2016 16:37,Business,Islamabad,Morrisville,2.3,
+5/28/2016 18:04,5/28/2016 18:07,Business,Chapel Hill,Chapel Hill,1.5,Temporary Site
+10/1/2016 14:46,10/1/2016 15:01,Personal,Midtown,Fort Pierce,5.7,Moving
+9/22/2016 10:34,9/22/2016 10:36,Business,Raleigh,Downtown,0.5,Between Offices
+7/7/2016 2:11,7/7/2016 2:36,Business,West Palm Beach,West Palm Beach,15.8,Customer Visit
+7/2/2016 23:40,7/2/2016 23:44,Business,Berkeley,Berkeley,3.7,
+12/2/2016 13:10,12/2/2016 13:12,Business,Whitebridge,Apex,0.5,Customer Visit
+7/25/2016 17:34,7/25/2016 17:39,Business,Apex,Downtown,5,Moving
+9/20/2016 4:02,9/20/2016 4:16,Business,Cary,Cary,8.8,Meal/Entertain
+6/15/2016 0:49,6/15/2016 0:51,Business,Raleigh,Karachi,1.3,
+9/14/2016 0:01,9/14/2016 0:19,Business,Cary,Chapel Hill,14.1,
+3/9/2016 22:54,3/9/2016 23:39,Business,Kissimmee,Kissimmee,17.9,Meeting
+7/4/2016 13:35,7/4/2016 13:42,Business,Midtown,Midtown,3.2,Between Offices
+12/20/2016 14:00,12/20/2016 14:44,Business,Raleigh,Orlando,22.4,Between Offices
+5/6/2016 2:38,5/6/2016 2:42,Business,West Palm Beach,Apex,4.3,
+10/21/2016 19:11,10/21/2016 19:32,Business,Lahore,Midtown,17.2,Temporary Site
+9/12/2016 10:52,9/12/2016 11:00,Business,Unknown Location,Apex,4.9,Moving
+11/30/2016 4:31,11/30/2016 4:34,Business,Jacksonville,Durham,1.6,
+2/29/2016 21:18,2/29/2016 21:20,Business,Islamabad,Lahore,0.5,
+9/24/2016 11:02,9/24/2016 11:10,Business,West Palm Beach,Whitebridge,7.2,Meeting
+12/9/2016 16:27,12/9/2016 16:30,Business,Durham,Islamabad,2.5,
+5/6/2016 17:03,5/6/2016 17:13,Business,Unknown Location,Unknown Location,7.4,Between Offices
+9/4/2016 6:00,9/4/2016 6:08,Business,San Francisco,San Francisco,3.9,
+10/21/2016 17:54,10/21/2016 18:02,Business,Apex,Islamabad,4.1,
+7/10/2016 0:02,7/10/2016 0:08,Personal,Apex,Morrisville,5.4,Commute
+2/5/2016 16:45,2/5/2016 16:50,Business,Apex,Fort Pierce,2.4,
+12/12/2016 9:17,12/12/2016 9:20,Business,Apex,Apex,2.8,Meal/Entertain
+10/23/2016 21:35,10/23/2016 21:41,Business,Fort Pierce,Apex,3.8,
+2/29/2016 4:05,2/29/2016 4:20,Business,Chapel Hill,Chapel Hill,11.6,Meal/Entertain
+7/21/2016 16:28,7/21/2016 17:00,Business,West Palm Beach,Midtown,10.8,
+9/23/2016 13:00,9/23/2016 13:02,Business,West Palm Beach,Fort Pierce,2.2,
+7/7/2016 18:36,7/7/2016 18:42,Business,Morrisville,Morrisville,3.5,
+6/16/2016 21:07,6/16/2016 21:09,Business,Midtown,Midtown,2.2,Errand/Supplies
+10/1/2016 20:19,10/1/2016 20:23,Business,West Palm Beach,West Palm Beach,2.6,
+8/11/2016 9:49,8/11/2016 9:51,Business,Orlando,Orlando,0.7,
+12/8/2016 18:49,12/8/2016 19:16,Business,Orlando,Orlando,17.3,Temporary Site
+12/2/2016 4:42,12/2/2016 4:48,Business,Raleigh,Raleigh,5.3,Meal/Entertain
+12/29/2016 21:15,12/29/2016 21:24,Business,Unknown Location,Jacksonville,4.2,
+6/6/2016 17:47,6/6/2016 17:49,Business,Cary,Orlando,1.5,Charity ($)
+12/29/2016 2:30,12/29/2016 2:34,Business,West Palm Beach,Kissimmee,2.3,Commute
+8/13/2016 21:18,8/13/2016 21:48,Business,Raleigh,San Francisco,11.8,
+11/25/2016 10:07,11/25/2016 10:17,Business,Downtown,Downtown,6.2,Meeting
+10/14/2016 11:34,10/14/2016 11:36,Business,Orlando,Orlando,1.4,
+8/8/2016 12:44,8/8/2016 12:52,Business,Fort Pierce,Fort Pierce,4.3,Moving
+3/1/2016 11:26,3/1/2016 11:34,Business,Karachi,Berkeley,3.2,
+7/22/2016 7:39,7/22/2016 7:46,Business,San Francisco,San Francisco,2.9,Airport/Travel
+5/27/2016 11:50,5/27/2016 12:21,Business,Midtown,Midtown,27.9,Commute
+6/25/2016 2:13,6/25/2016 2:19,Personal,Whitebridge,Chapel Hill,2.1,Errand/Supplies
+10/3/2016 3:48,10/3/2016 3:55,Business,Islamabad,Islamabad,3.7,
+11/1/2016 6:07,11/1/2016 6:27,Business,Durham,Durham,15,
+10/14/2016 21:51,10/14/2016 22:03,Business,Jacksonville,Jacksonville,5.8,
+4/21/2016 21:01,4/21/2016 21:03,Business,Raleigh,Raleigh,1.3,
+1/8/2016 1:30,1/8/2016 1:42,Business,San Francisco,Downtown,6.9,Meal/Entertain
+7/17/2016 1:24,7/17/2016 1:26,Business,Karachi,Midtown,1.1,
+4/24/2016 2:06,4/24/2016 2:08,Business,Raleigh,Lahore,2.2,Charity ($)
+6/29/2016 14:44,6/29/2016 15:37,Business,Chapel Hill,Cary,47.7,Commute
+4/1/2016 22:19,4/1/2016 22:21,Personal,Kissimmee,Cary,0.9,
+2/16/2016 14:46,2/16/2016 14:48,Business,Raleigh,Raleigh,0.8,Meeting
+8/23/2016 22:28,8/23/2016 22:34,Business,Islamabad,Islamabad,4.3,
+7/4/2016 4:40,7/4/2016 4:42,Business,Midtown,Orlando,2,Temporary Site
+3/10/2016 13:02,3/10/2016 13:12,Business,Karachi,Islamabad,5.9,
+10/21/2016 10:12,10/21/2016 10:54,Business,Raleigh,Raleigh,12.9,Airport/Travel
+9/12/2016 10:14,9/12/2016 10:16,Business,Midtown,Midtown,1.1,Errand/Supplies
+9/26/2016 6:14,9/26/2016 6:16,Business,Orlando,Orlando,0.5,Temporary Site
+9/21/2016 18:34,9/21/2016 18:36,Business,Jacksonville,Islamabad,0.9,Airport/Travel
+8/29/2016 20:23,8/29/2016 21:00,Business,West Palm Beach,Morrisville,11.7,Airport/Travel
+11/22/2016 5:00,11/22/2016 5:19,Business,Karachi,Karachi,7.6,Moving
+8/1/2016 16:00,8/1/2016 16:03,Business,Apex,Morrisville,1.5,
+2/1/2016 8:25,2/1/2016 8:31,Business,Cary,Unknown Location,4,Between Offices
+4/12/2016 7:56,4/12/2016 8:00,Business,Islamabad,Cary,3.4,
+9/19/2016 11:51,9/19/2016 11:57,Business,Downtown,Morrisville,5.6,
+7/11/2016 3:07,7/11/2016 3:10,Business,Downtown,Downtown,2.9,
+4/23/2016 6:49,4/23/2016 7:04,Business,Jacksonville,Jacksonville,4.8,
+10/20/2016 11:36,10/20/2016 11:53,Business,Fort Pierce,Fort Pierce,7.6,
+8/29/2016 19:29,8/29/2016 19:32,Personal,Morrisville,Kissimmee,3.3,Moving
+11/21/2016 23:04,11/21/2016 23:09,Business,Raleigh,Raleigh,2.1,Meal/Entertain
+7/11/2016 5:23,7/11/2016 5:25,Business,Fort Pierce,Morrisville,0.5,
+6/12/2016 7:16,6/12/2016 7:24,Business,Morrisville,Morrisville,3.2,
+12/28/2016 13:42,12/28/2016 13:47,Business,Cary,Lahore,2.2,
+2/26/2016 4:18,2/26/2016 4:22,Business,Orlando,Jacksonville,3,
+7/9/2016 17:12,7/9/2016 17:16,Business,Islamabad,Islamabad,3.9,
+10/20/2016 13:02,10/20/2016 13:24,Business,Raleigh,Raleigh,6.8,
+7/9/2016 8:30,7/9/2016 8:32,Business,Berkeley,Berkeley,1,
+3/27/2016 7:06,3/27/2016 7:40,Personal,West Palm Beach,West Palm Beach,11.2,Customer Visit
+9/24/2016 13:03,9/24/2016 14:22,Business,Karachi,Jacksonville,28.5,
+5/1/2016 15:50,5/1/2016 16:02,Business,Unknown Location,Unknown Location,10.8,Customer Visit
+2/13/2016 5:28,2/13/2016 5:48,Business,Durham,Durham,7,
+11/7/2016 14:05,11/7/2016 14:08,Business,Orlando,Unknown Location,1.2,
+5/5/2016 19:08,5/5/2016 19:18,Business,Jacksonville,Apex,3.7,Charity ($)
+2/29/2016 8:44,2/29/2016 10:26,Personal,Midtown,Midtown,53.2,
+10/20/2016 15:04,10/20/2016 15:06,Business,Berkeley, Berkeley ,2.2,Between Offices
+9/25/2016 15:15,9/25/2016 15:17,Business,Cary,Berkeley,1,Meal/Entertain
+3/16/2016 13:34,3/16/2016 13:37,Business,Jacksonville,West Palm Beach,1.7,
+9/13/2016 6:39,9/13/2016 7:07,Business,Whitebridge,Cary,11.4,
+7/5/2016 17:50,7/5/2016 17:52,Personal,Apex,Orlando,1.4,Charity ($)
+10/6/2016 0:19,10/6/2016 0:30,Business,Kissimmee,Lahore,5.2,Errand/Supplies
+2/24/2016 5:14,2/24/2016 5:22,Business,Durham,Durham,6.3,Charity ($)
+5/1/2016 0:13,5/1/2016 0:19,Business,Orlando,Orlando,2.8,
+11/24/2016 19:46,11/24/2016 22:28,Business,West Palm Beach,Kissimmee,49.1,
+1/29/2016 19:57,1/29/2016 20:54,Business,Cary,Cary,26.1,Meeting
+1/31/2016 4:51,1/31/2016 4:53,Personal,Fort Pierce,Midtown,1.3,Meal/Entertain
+10/28/2016 5:38,10/28/2016 5:47,Personal,West Palm Beach,San Francisco,7.1,
+9/16/2016 21:03,9/16/2016 21:05,Business,Fort Pierce,Karachi,1.3,Errand/Supplies
+8/30/2016 9:36,8/30/2016 9:56,Business,Unknown Location,Unknown Location,14.3,Meeting
+8/31/2016 13:49,8/31/2016 13:53,Business,Raleigh,Berkeley,3.3,
+3/4/2016 14:23,3/4/2016 15:23,Business,Unknown Location,Raleigh,25,
+10/13/2016 19:20,10/13/2016 19:50,Business,Kissimmee,Lahore,10.9,Temporary Site
+7/21/2016 6:58,7/21/2016 7:00,Business,Berkeley,Karachi,1,
+9/14/2016 18:36,9/14/2016 18:49,Business,Midtown,Midtown,4.2,Charity ($)
+3/12/2016 23:05,3/12/2016 23:43,Business,Apex,Apex,32.7,
+10/15/2016 4:19,10/15/2016 4:21,Business,Unknown Location,Unknown Location,2,
+3/9/2016 9:42,3/9/2016 10:04,Business,Jacksonville,Kissimmee,17.2,
+7/12/2016 22:25,7/12/2016 22:29,Personal,Durham,Unknown Location,2.9,Errand/Supplies
+9/24/2016 15:49,9/24/2016 16:01,Business,Chapel Hill,Durham,8,
+8/8/2016 16:55,8/8/2016 17:02,Business,Berkeley,Berkeley,3.6,
+1/2/2016 20:05,1/2/2016 20:12,Business,Islamabad,Downtown,2.7,
+9/21/2016 18:34,9/21/2016 19:03,Business,Morrisville,West Palm Beach,9.9,Temporary Site
+12/19/2016 22:09,12/19/2016 22:17,Business,Orlando,Orlando,3.8,
+12/16/2016 3:34,12/16/2016 3:50,Business,Islamabad,Islamabad,5.6,Meal/Entertain
+1/28/2016 8:41,1/28/2016 9:05,Personal,Berkeley,Berkeley,9.7,
+9/12/2016 18:26,9/12/2016 18:48,Business,West Palm Beach,West Palm Beach,8.8,
+8/17/2016 8:43,8/17/2016 8:50,Business,Orlando,Cary,3.9,Meal/Entertain
+11/9/2016 22:36,11/9/2016 22:40,Business,Fort Pierce,Chapel Hill,4.1,Temporary Site
+8/21/2016 20:35,8/21/2016 20:50,Business,Cary,Raleigh,9.1,Between Offices
+10/25/2016 21:08,10/25/2016 21:49,Business,Whitebridge,Whitebridge,28.8,Meal/Entertain
+10/14/2016 17:20,10/14/2016 17:29,Business,Karachi,Karachi,6.4,Customer Visit
+2/29/2016 18:20,2/29/2016 18:22,Business,Islamabad,Islamabad,1.8,
+7/31/2016 19:44,7/31/2016 19:46,Business,Morrisville,Lahore,0.5,
+7/24/2016 15:16,7/24/2016 15:48,Business,Midtown,Lahore,26.9,
+3/15/2016 1:15,3/15/2016 1:50,Business,Downtown,Downtown,19.9,
+2/15/2016 6:30,2/15/2016 6:36,Business,Berkeley,Berkeley,4.4,Temporary Site
+9/2/2016 6:34,9/2/2016 6:40,Business,Cary,Orlando,2.1,
+10/20/2016 10:59,10/20/2016 11:08,Business,San Francisco,Lahore,3.6,Meal/Entertain
+7/26/2016 1:32,7/26/2016 2:31,Business,Cary,Durham,40.7,Meal/Entertain
+7/19/2016 17:13,7/19/2016 17:36,Business,Cary,San Francisco,14.7,
+9/29/2016 10:24,9/29/2016 10:33,Business,Downtown,Downtown,2.9,Between Offices
+12/17/2016 8:25,12/17/2016 8:27,Business,Apex,Apex,0.5,
+10/3/2016 7:45,10/3/2016 7:48,Business,Whitebridge,Lahore,2.9,
+10/29/2016 11:44,10/29/2016 11:47,Business,Fort Pierce,Fort Pierce,1.8,
+12/5/2016 19:47,12/5/2016 19:52,Business,Orlando,Orlando,2.8,Airport/Travel
+9/20/2016 20:35,9/20/2016 20:44,Business,Downtown,Downtown,5,Charity ($)
+6/25/2016 18:22,6/25/2016 18:36,Business,Durham,Durham,4.9,Commute
+6/6/2016 1:19,6/6/2016 2:17,,Kissimmee,Berkeley,48.8,Meal/Entertain
+9/21/2016 17:37,9/21/2016 17:45,Business,Fort Pierce,Fort Pierce,2.8,Moving
+2/11/2016 14:21,2/11/2016 14:26,Business,Raleigh,Raleigh,4.2,
+9/5/2016 16:44,9/5/2016 16:56,Business,Downtown,Apex,7.8,Charity ($)
+12/3/2016 22:37,12/3/2016 22:39,Business,Midtown,Durham,2.2,
+8/23/2016 21:21,8/23/2016 21:34,Business,Fort Pierce,Fort Pierce,4.5,Meeting
+1/18/2016 5:06,1/18/2016 5:11,Business,unknown location,Downtown,4,
+11/6/2016 7:21,11/6/2016 7:34,Business,Downtown,Islamabad,9.3,Between Offices
+7/1/2016 21:27,7/2/2016 0:15,Business,Fort Pierce,Fort Pierce,60.1,Commute
+8/29/2016 0:14,8/29/2016 0:26,Business,Islamabad,Durham,6.9,Moving
+3/20/2016 23:36,3/20/2016 23:39,Business,Unknown Location,Unknown Location,1.4,
+10/7/2016 2:12,10/7/2016 3:09,Business,Downtown,Durham,21.3,Charity ($)
+10/2/2016 16:32,10/2/2016 17:01,Business,Whitebridge,Islamabad,19.8,
+4/15/2016 20:23,4/15/2016 20:45,Business,Islamabad,San Francisco,7.1,
+3/11/2016 22:02,3/11/2016 22:24,Business,Cary,Cary,8.9,
+10/13/2016 20:46,10/13/2016 20:52,Business,Fort Pierce,Fort Pierce,3.2,
+1/29/2016 14:34,1/29/2016 15:04,Business,Durham,Berkeley,14.1,Customer Visit
+12/28/2016 3:56,12/28/2016 4:00,Business,Islamabad,Islamabad,2.6,Temporary Site
+4/7/2016 15:18,4/7/2016 15:28,Business,Raleigh,Downtown,8.9,Moving
+10/23/2016 0:29,10/23/2016 0:53,Business,Raleigh,Raleigh,20.7,
+11/3/2016 0:47,11/3/2016 0:53,Business,Raleigh,Raleigh,5,Moving
+10/31/2016 13:20,10/31/2016 14:33,Business,Downtown,Downtown,29.7,
+7/24/2016 8:40,7/24/2016 8:47,Business,Jacksonville,Jacksonville,3.8,Charity ($)
+10/5/2016 5:50,10/5/2016 6:19,Business,Downtown,Unknown Location,13.6,Moving
+11/19/2016 18:38,11/19/2016 18:40,Business,Midtown,Whitebridge,1.4,
+2/29/2016 19:07,2/29/2016 19:57,Business,Fort Pierce,West Palm Beach,22.7,
+1/12/2016 2:16,1/12/2016 2:23,Business,Apex,West Palm Beach,3.7,
+9/13/2016 23:44,9/13/2016 23:46,Business,Apex,Berkeley,0.9,
+10/18/2016 15:07,10/18/2016 15:15,Business,Downtown,Morrisville,5.9,
+10/14/2016 5:27,10/14/2016 5:35,Business,Orlando,Whitebridge,4.9,
+9/15/2016 9:06,9/15/2016 9:08,Personal,Orlando,Orlando,1.9,Moving
+7/6/2016 23:22,7/6/2016 23:25,Business,Cary,Cary,2.6,Airport/Travel
+8/15/2016 20:11,8/15/2016 20:18,Business,Apex,Unknown Location,6.5,Charity ($)
+9/18/2016 11:11,9/18/2016 11:25,Business,Karachi,Unknown Location,7.1,Meal/Entertain
+8/3/2016 12:41,8/3/2016 12:51,Business,Islamabad,Islamabad,3.6,
+11/25/2016 2:02,11/25/2016 2:41,Business,Jacksonville,Islamabad,16,Meal/Entertain
+1/19/2016 14:35,1/19/2016 14:38,Business,Jacksonville,Karachi,1.5,Commute
+3/9/2016 21:57,3/9/2016 22:10,Business,Apex,West Palm Beach,11.3,
+7/18/2016 18:09,7/18/2016 18:12,Business,Apex,Fort Pierce,1.9,Meeting
+2/1/2016 7:55,2/1/2016 10:05,Business,Orlando,Orlando,51.8,
+8/2/2016 3:26,8/2/2016 3:39,Business,Jacksonville,Morrisville,8.1,Moving
+8/11/2016 23:25,8/11/2016 23:27,Business,Berkeley,Berkeley,1.1,
+2/3/2016 14:17,2/3/2016 14:25,Business,Jacksonville,Jacksonville,6.6,Charity ($)
+9/23/2016 15:53,9/23/2016 16:21,Business,raleigh,Jacksonville,11.7,Airport/Travel
+3/14/2016 15:15,3/14/2016 15:21,Business,Kissimmee,Kissimmee,4.2,
+8/18/2016 17:09,8/18/2016 17:13,Business,Chapel Hill,Berkeley,3.3,Commute
+5/4/2016 11:50,5/4/2016 11:52,Business,Lahore,West Palm Beach,1,Temporary Site
+8/18/2016 1:39,8/18/2016 1:58,Business,Chapel Hill,Chapel Hill,15.9,
+12/27/2016 22:26,12/27/2016 22:28,Business,San Francisco,Apex,0.9,
+9/9/2016 1:04,9/9/2016 1:21,Personal,Morrisville,Morrisville,7.8,Between Offices
+8/17/2016 9:06,8/17/2016 9:09,Business,Fort Pierce,Whitebridge,1.6,
+9/30/2016 20:14,9/30/2016 20:16,Business,Chapel Hill,Karachi,1.8,
+1/25/2016 10:27,1/25/2016 10:34,Business,Morrisville,Islamabad,5.2,Charity ($)
+10/17/2016 21:28,10/17/2016 22:02,Business,Midtown,Midtown,24.3,
+11/19/2016 8:46,11/19/2016 8:53,Business,Orlando,Orlando,3.8,
+5/27/2016 13:52,5/27/2016 14:08,Business,Islamabad,Cary,9.3,Meeting
+2/2/2016 14:15,2/2/2016 14:24,Business,Karachi,Fort Pierce,8.2,
+10/6/2016 1:03,10/6/2016 1:42,Business,Orlando,Whitebridge,26.2,
+8/6/2016 4:57,8/6/2016 5:08,Business,Lahore,Kissimmee,10.3,
+1/27/2016 19:14,1/27/2016 19:36,Business,Orlando,Lahore,7.1,Meal/Entertain
+1/19/2016 23:18,1/19/2016 23:21,Business,Apex,Morrisville,2.3,Meeting
+7/14/2016 3:37,7/14/2016 3:39,Business,Chapel Hill,Islamabad,1.8,
+6/29/2016 7:01,6/29/2016 7:03,Business,Orlando,Kissimmee,1.5,Commute
+3/17/2016 22:40,3/17/2016 23:20,Business,San Francisco,San Francisco,18.5,
+7/18/2016 8:17,7/18/2016 8:31,Business,Cary,Cary,10.2,Meeting
+10/27/2016 22:34,10/27/2016 22:47,Business,Raleigh,Raleigh,7.7,Meeting
+11/29/2016 0:56,11/29/2016 1:01,Business,Durham,Karachi,3.7,Commute
+12/30/2016 6:48,12/30/2016 6:59,Business,Cary,Chapel Hill,5.2,Temporary Site
+2/20/2016 1:52,2/20/2016 2:01,Business,Durham,Chapel Hill,3.7,
+7/1/2016 6:56,7/1/2016 6:58,Business,Fort Pierce,Kissimmee,1.7,
+11/26/2016 20:38,11/26/2016 20:45,Business,Fort Pierce,Unknown Location,2.6,
+4/29/2016 10:21,4/29/2016 10:23,Business,West Palm Beach,Cary,1,
+9/2/2016 9:33,9/2/2016 9:36,Business,Berkeley,Fort Pierce,1.1,Meeting
+11/14/2016 6:20,11/14/2016 7:08,Business,Chapel Hill,Midtown,30,Commute
+9/27/2016 3:18,9/27/2016 3:33,Business,Kissimmee,Jacksonville,11.2,
+6/2/2016 0:44,6/2/2016 0:50,Business,Chapel Hill,Berkeley,3.7,Errand/Supplies
+1/13/2016 18:06,1/13/2016 18:24,Business,Fort Pierce,Lahore,8,Commute
+10/19/2016 12:45,10/19/2016 12:53,Business,Orlando,Raleigh,7,Between Offices
+4/23/2016 9:34,4/23/2016 9:38,Business,Berkeley,Raleigh,2.1,
+3/6/2016 17:33,3/6/2016 17:46,Business,Lahore,West Palm Beach,8.5,
+2/13/2016 19:13,2/13/2016 19:18,Business,Chapel Hill,Chapel Hill,5.3,
+8/4/2016 1:32,8/4/2016 1:43,Business,San Francisco,Chapel Hill,5.2,
+4/14/2016 14:56,4/14/2016 15:02,Business,Morrisville,Morrisville,5.2,
+8/3/2016 2:57,8/3/2016 3:00,Business,Chapel Hill,Chapel Hill,2,
+12/5/2016 11:22,12/5/2016 11:27,Business,Durham,Morrisville,3.4,Charity ($)
+3/15/2016 4:50,3/15/2016 4:52,Business,Chapel Hill,Chapel Hill,0.5,Temporary Site
+7/17/2016 3:40,7/17/2016 3:52,Business,Orlando,Orlando,9.7,
+9/22/2016 22:24,9/22/2016 22:29,Business,Karachi,Karachi,1.8,Between Offices
+11/18/2016 23:30,11/18/2016 23:40,Business,Cary,Midtown,5.7,
+3/1/2016 5:15,3/1/2016 5:30,Business,Raleigh,Kissimmee,9.5,Temporary Site
+2/6/2016 4:55,2/6/2016 5:10,Business,Apex,Cary,11.9,Between Offices
+11/13/2016 8:54,11/13/2016 11:38,Business,Kissimmee,Islamabad,105.8,Temporary Site
+11/12/2016 9:03,11/12/2016 9:26,Business,Downtown,Downtown,18.7,
+8/2/2016 2:44,8/2/2016 2:58,Business,Whitebridge,Berkeley,12.4,Meal/Entertain
+8/10/2016 21:29,8/10/2016 21:31,Business,Islamabad,Islamabad,1,Errand/Supplies
+2/4/2016 21:20,2/4/2016 21:22,Business,Chapel Hill,Orlando,0.8,Between Offices
+12/19/2016 10:16,12/19/2016 10:20,Business,West Palm Beach,West Palm Beach,3.7,Moving
+11/28/2016 11:11,11/28/2016 11:13,Business,San Francisco,Raleigh,1.6,Commute
+4/14/2016 15:41,4/14/2016 15:58,Business,Kissimmee,Whitebridge,5.9,
+11/7/2016 5:07,11/7/2016 6:01,Business,Lahore,Whitebridge,29,Meal/Entertain
+10/25/2016 8:57,10/25/2016 8:59,Business,Lahore,Lahore,2.6,Errand/Supplies
+8/2/2016 2:18,8/2/2016 2:20,Business,Chapel Hill,West Palm Beach,1.8,
+12/14/2016 3:33,12/14/2016 4:05,Business,Durham,Durham,13.7,Commute
+10/19/2016 7:05,10/19/2016 7:41,Business,Chapel Hill,Fort Pierce,14.7,Temporary Site
+10/2/2016 18:05,10/2/2016 18:33,Business,West Palm Beach,Unknown Location,15.6,Temporary Site
+8/12/2016 5:03,8/12/2016 5:32,Business,Apex,Berkeley,23.9,
+5/3/2016 0:57,5/3/2016 1:19,Personal,Fort Pierce,Fort Pierce,11.1,Airport/Travel
+2/17/2016 7:13,2/17/2016 7:30,Business,Chapel Hill,Orlando,7.1,
+1/3/2016 4:09,1/3/2016 4:31,Business,Whitebridge,West Palm Beach,12.8,
+11/10/2016 20:18,11/10/2016 20:55,Business,San Francisco,San Francisco,14.6,
+11/22/2016 8:53,11/22/2016 8:58,Business,Downtown,Downtown,2.5,Moving
+1/29/2016 17:23,1/29/2016 17:43,Business,Kissimmee,Unknown Location,14.3,
+6/7/2016 4:02,6/7/2016 4:10,Business,Berkeley,Berkeley,4.8,
+6/11/2016 5:13,6/11/2016 5:17,Business,Apex,Chapel Hill,2.6,
+9/28/2016 16:39,9/28/2016 17:03,Business,Berkeley,Berkeley,7.6,Airport/Travel
+3/23/2016 21:33,3/23/2016 21:35,Business,Lahore,Durham,1,
+10/14/2016 12:54,10/14/2016 13:00,Business,Berkeley,Berkeley,2.5,
+7/22/2016 7:06,7/22/2016 7:30,Business,Unknown Location,Midtown,14.4,Moving
+8/21/2016 8:45,8/21/2016 8:50,Business,Morrisville,Kissimmee,4.4,Charity ($)
+7/27/2016 23:32,7/27/2016 23:35,Business,Karachi,Durham,3,Airport/Travel
+8/22/2016 18:46,8/22/2016 18:50,Business,Morrisville,Berkeley,1.8,Customer Visit
+10/28/2016 9:05,10/28/2016 9:12,Business,Orlando,Orlando,3.5,
+2/9/2016 7:43,2/9/2016 7:47,Business,Whitebridge,Whitebridge,3.8,Temporary Site
+12/14/2016 10:43,12/14/2016 11:13,Business,Orlando,Orlando,9.8,Meal/Entertain
+8/3/2016 13:54,8/3/2016 14:04,Business,Raleigh,Raleigh,4.2,Airport/Travel
+8/6/2016 15:55,8/6/2016 15:57,Business,Durham,Durham,1.8,Between Offices
+8/1/2016 15:37,8/1/2016 16:09,Business,Berkeley,Apex,13.1,
+12/6/2016 3:49,12/6/2016 4:12,Business,Karachi,Fort Pierce,10,
+12/16/2016 18:24,12/16/2016 18:43,Business,Islamabad,Islamabad,15,
+7/29/2016 8:21,7/29/2016 8:36,Business,Fort Pierce,Durham,5,Meal/Entertain
+12/21/2016 11:34,12/21/2016 11:36,Business,Raleigh,Raleigh,1.9,
+8/17/2016 4:47,8/17/2016 5:00,Business,Unknown Location,Unknown Location,7.3,Moving
+10/26/2016 1:35,10/26/2016 1:58,Business,West Palm Beach,Morrisville,14,Airport/Travel
+8/8/2016 0:13,8/8/2016 0:19,Business,Chapel Hill,Chapel Hill,3.4,Customer Visit
+1/28/2016 7:20,1/28/2016 7:23,Business,Morrisville,Lahore,2,Moving
+1/30/2016 16:26,1/30/2016 17:00,Business,Whitebridge,Cary,26.1,Airport/Travel
+10/17/2016 5:50,10/17/2016 6:40,Personal,Orlando,Morrisville,18.8,Errand/Supplies
+10/29/2016 3:22,10/29/2016 4:43,Business,Islamabad,Apex,32,Meal/Entertain
+1/30/2016 23:12,1/30/2016 23:35,Business,Apex,Apex,17.6,
+2/17/2016 13:58,2/17/2016 14:02,Business,Kissimmee,Kissimmee,3.5,Meal/Entertain
+4/11/2016 5:20,4/11/2016 5:23,Personal,Downtown,Durham,2.6,
+5/30/2016 22:16,5/30/2016 22:21,Business,Raleigh,Raleigh,4.9,Errand/Supplies
+3/5/2016 1:40,3/5/2016 1:59,Personal,Chapel Hill,Chapel Hill,6.5,Airport/Travel
+7/27/2016 18:25,7/27/2016 18:51,Business,Fort Pierce,Lahore,9.1,Between Offices
+8/9/2016 9:22,8/9/2016 9:35,Business,Downtown,Kissimmee,4.5,
+11/2/2016 5:51,11/2/2016 6:36,Business,Fort Pierce,Berkeley,20.8,Airport/Travel
+9/10/2016 1:21,9/10/2016 1:24,Business,Jacksonville,Jacksonville,2.4,
+2/16/2016 19:09,2/16/2016 21:38,Business,Cary,West Palm Beach,50.6,
+10/3/2016 9:04,10/3/2016 9:13,Business,West Palm Beach,Berkeley,5.4,
+8/17/2016 11:39,8/17/2016 12:09,Business,Raleigh,Apex,10.2,
+12/2/2016 4:18,12/2/2016 4:21,Business,San Francisco,Whitebridge,2.6,
+2/2/2016 6:51,2/2/2016 7:06,Business,Jacksonville,Jacksonville,13.1,
+7/10/2016 13:40,7/10/2016 13:49,Business,Berkeley,Berkeley,4.6,Errand/Supplies
+12/16/2016 7:49,12/16/2016 7:58,Business,Islamabad,Islamabad,7.7,
+5/23/2016 4:58,5/23/2016 5:08,Business,Cary,Cary,8.4,
+10/8/2016 10:08,10/8/2016 10:14,Business,Whitebridge,Whitebridge,5.1,Charity ($)
+5/25/2016 7:04,5/25/2016 7:18,Business,Unknown Location,Cary,10,Customer Visit
+9/5/2016 3:19,9/5/2016 3:39,Business,Durham,Jacksonville,9.7,
+11/11/2016 3:22,11/11/2016 3:24,Business,Unknown Location,Unknown Location,1.5,
+4/16/2016 1:13,4/16/2016 1:31,Business,Morrisville,Midtown,10.3,Meal/Entertain
+3/23/2016 4:17,3/23/2016 4:27,Business,Morrisville,Berkeley,3.5,
+1/15/2016 6:37,1/15/2016 7:01,Business,Midtown,San Francisco,19.9,Moving
+9/11/2016 0:06,9/11/2016 0:10,Business,Lahore,Raleigh,2.8,Charity ($)
+3/7/2016 14:06,3/7/2016 14:08,Business,Raleigh,Raleigh,1,
+11/24/2016 17:33,11/24/2016 17:36,Business,San Francisco,Raleigh,3.1,Airport/Travel
+12/30/2016 0:23,12/30/2016 0:30,Business,Islamabad,Midtown,4.2,
+2/9/2016 9:18,2/9/2016 9:23,Business,Downtown,Cary,5,
+9/7/2016 7:45,9/7/2016 7:49,Business,Whitebridge,Whitebridge,3.8,
+11/27/2016 0:12,11/27/2016 0:15,Business,San Francisco,West Palm Beach,2.2,
+8/25/2016 16:38,8/25/2016 18:28,Business,Berkeley,Berkeley,70,Errand/Supplies
+7/10/2016 12:46,7/10/2016 12:51,Business,Apex,Berkeley,4.1,
+12/24/2016 18:08,12/24/2016 18:16,Business,Unknown Location,Chapel Hill,7,
+6/14/2016 1:22,6/14/2016 1:41,Business,Cary,Cary,8.6,Customer Visit
+7/4/2016 2:36,7/4/2016 2:49,Business,Unknown Location,Downtown,12,
+5/13/2016 3:19,5/13/2016 3:21,Personal,West Palm Beach,Apex,1.9,Customer Visit
+11/15/2016 12:01,11/15/2016 12:07,Business,Lahore,Lahore,2.4,Between Offices
+8/25/2016 5:55,8/25/2016 5:57,Business,Whitebridge,Whitebridge,0.8,
+6/29/2016 6:51,6/29/2016 6:54,Business,Raleigh,San Francisco,1.2,Moving
+7/6/2016 1:26,7/6/2016 1:36,Business,Durham,Downtown,7.3,
+5/8/2016 12:39,5/8/2016 12:42,Business,Fort Pierce,Fort Pierce,2.3,
+12/23/2016 12:18,12/23/2016 12:22,Business,Lahore,Durham,3.8,Errand/Supplies
+10/2/2016 17:09,10/2/2016 17:15,Personal,Raleigh,Lahore,3.9,Customer Visit
+10/26/2016 7:29,10/26/2016 7:42,Business,Whitebridge,Whitebridge,4,
+6/8/2016 20:32,6/8/2016 20:37,Business,Islamabad,Islamabad,4.8,
+8/16/2016 18:14,8/16/2016 18:44,Personal,Karachi,Karachi,11.9,Temporary Site
+8/15/2016 1:35,8/15/2016 1:42,Business,Raleigh,Durham,4.8,Between Offices
+9/13/2016 12:28,9/13/2016 12:43,Business,Unknown Location,Kissimmee,4.9,Temporary Site
+7/23/2016 0:22,7/23/2016 0:51,Business,San Francisco,San Francisco,12.2,Moving
+2/29/2016 13:04,2/29/2016 13:08,Business,Chapel Hill,Whitebridge,3.6,
+4/27/2016 8:22,4/27/2016 8:31,Business,Berkeley,Berkeley,3,Meal/Entertain
+10/22/2016 8:09,10/22/2016 8:18,Business,Jacksonville,Raleigh,5.7,Meeting
+12/9/2016 13:40,12/9/2016 13:50,Business,Chapel Hill,Unknown Location,5.9,Airport/Travel
+8/10/2016 19:14,8/10/2016 19:39,Business,Jacksonville,Jacksonville,12.2,Airport/Travel
+12/16/2016 7:43,12/16/2016 7:59,Business,Karachi,Morrisville,5.9,Meal/Entertain
+2/9/2016 5:10,2/9/2016 5:12,Business,Karachi,Durham,1,
+11/2/2016 23:17,11/2/2016 23:23,Business,Apex,Durham,2.4,
+5/16/2016 10:54,5/16/2016 11:02,Business,Whitebridge,Orlando,7.3,
+7/17/2016 14:05,7/17/2016 14:09,Business,Lahore,Lahore,3.3,Between Offices
+7/13/2016 8:55,7/13/2016 9:06,Business,Karachi,Fort Pierce,4.7,
+8/20/2016 14:41,8/20/2016 14:44,Business,Jacksonville,Jacksonville,2.7,
+11/15/2016 5:52,11/15/2016 6:07,Business,Whitebridge,Whitebridge,5.3,Temporary Site
+7/30/2016 14:44,7/30/2016 14:50,Business,Karachi,Raleigh,4.9,Errand/Supplies
+7/30/2016 11:57,7/30/2016 12:00,Business,Karachi,Karachi,2.1,
+5/4/2016 16:00,5/4/2016 16:08,Business,Jacksonville,Jacksonville,3.8,
+11/17/2016 13:34,11/17/2016 14:16,Business,Midtown,Midtown,14.7,Errand/Supplies
+9/9/2016 1:26,9/9/2016 1:35,Business,Fort Pierce,Fort Pierce,6.8,Meal/Entertain
+1/13/2016 17:44,1/13/2016 17:46,Business,Unknown Location,Unknown Location,1.8,
+7/15/2016 15:25,7/15/2016 15:27,Business,Orlando,Orlando,0.7,
+7/7/2016 0:56,7/7/2016 1:06,Business,Fort Pierce,Durham,4.7,
+12/14/2016 7:57,12/14/2016 8:24,Business,Downtown,Downtown,18.6,Charity ($)
+6/5/2016 10:02,6/5/2016 10:07,Business,Raleigh,Lahore,5,
+11/21/2016 6:07,11/21/2016 6:10,Business,Karachi,Karachi,1.9,
+10/17/2016 6:33,10/17/2016 6:39,Business,Whitebridge,Midtown,5,Airport/Travel
+9/10/2016 14:48,9/10/2016 14:53,Business,West Palm Beach,West Palm Beach,4.3,
+3/6/2016 14:44,3/6/2016 14:49,Business,Karachi,Karachi,4.4,
+11/22/2016 3:41,11/22/2016 3:47,Business,Apex,Apex,2.5,
+8/30/2016 15:32,8/30/2016 15:35,Business,Lahore,Downtown,1.2,
+8/26/2016 19:53,8/26/2016 19:58,Business,Islamabad,Whitebridge,2.1,Commute
+2/4/2016 1:29,2/4/2016 1:55,Business,Unknown Location,Unknown Location,8.7,Airport/Travel
+9/8/2016 15:04,9/8/2016 15:14,Business,Durham,Durham,6.2,
+9/7/2016 10:29,9/7/2016 11:07,Business,Berkeley,Fort Pierce,32.8,Moving
+6/30/2016 6:02,6/30/2016 6:14,Personal,Morrisville,Morrisville,7.4,Moving
+5/24/2016 4:08,5/24/2016 4:49,Business,Midtown,Midtown,14.9,
+12/3/2016 16:47,12/3/2016 17:15,Business,Whitebridge,Morrisville,14,
+10/24/2016 21:41,10/24/2016 22:18,Business,Karachi,Karachi,12.7,Meeting
+2/14/2016 23:17,2/14/2016 23:19,Business,Whitebridge,Whitebridge,1.3,Errand/Supplies
+11/15/2016 9:20,11/15/2016 9:32,Business,Downtown,Morrisville,6.7,Between Offices
+1/26/2016 3:41,1/26/2016 3:44,Business,Durham,Islamabad,2.7,Meal/Entertain
+11/5/2016 7:48,11/5/2016 7:53,Business,Berkeley,Downtown,3.7,
+4/3/2016 10:21,4/3/2016 10:23,Business,Berkeley,Berkeley,0.7,Errand/Supplies
+8/12/2016 8:07,8/12/2016 8:26,Business,Islamabad,Downtown,9.7,Errand/Supplies
+9/4/2016 8:59,9/4/2016 9:05,Business,Midtown,Midtown,2.6,Between Offices
+11/14/2016 12:51,11/14/2016 13:00,Business,San Francisco,San Francisco,7.6,Meal/Entertain
+1/5/2016 21:56,1/5/2016 22:02,Personal,Raleigh,Cary,5.7,
+5/14/2016 17:16,5/14/2016 17:18,Business,Orlando,Lahore,0.5,
+11/19/2016 20:27,11/19/2016 20:29,Business,Midtown,Islamabad,0.6,
+9/4/2016 16:30,9/4/2016 16:32,Business,Midtown,Islamabad,0.6,
+8/12/2016 22:58,8/12/2016 23:04,Business,Karachi,Karachi,4.2,Temporary Site
+10/25/2016 14:44,10/25/2016 15:19,Business,Kissimmee,Apex,24.4,
+7/28/2016 7:04,7/28/2016 7:10,Business,West Palm Beach,West Palm Beach,4,Meal/Entertain
+1/10/2016 21:58,1/10/2016 22:21,Business,Jacksonville,Jacksonville,19.5,
+8/26/2016 19:53,8/26/2016 19:58,Business,Islamabad,Whitebridge,2.1,Commute
+12/7/2016 5:52,12/7/2016 5:55,Business,Berkeley,Cary,1.6,Meal/Entertain
+11/27/2016 13:17,11/27/2016 13:23,Business,Islamabad,San Francisco,5.8,
+10/8/2016 5:45,10/8/2016 6:28,Business,San Francisco,San Francisco,14.9,Charity ($)
+9/24/2016 6:37,9/24/2016 7:07,Business,Islamabad,Downtown,21.3,
+9/13/2016 2:11,9/13/2016 2:16,Business,Whitebridge,Downtown,2.7,Meeting
+9/23/2016 2:54,9/23/2016 3:10,Business,Whitebridge,Jacksonville,5.7,Commute
+8/24/2016 12:37,8/24/2016 12:40,Business,Kissimmee,Fort Pierce,2.6,
+9/27/2016 15:45,9/27/2016 15:48,Business,Midtown,Midtown,2.2,Meeting
+1/30/2016 1:31,1/30/2016 1:58,Business,Cary,Jacksonville,12.7,Charity ($)
+11/19/2016 13:00,11/19/2016 13:18,Business,Whitebridge,Midtown,14.2,
+5/12/2016 15:47,5/12/2016 15:49,Business,Unknown Location,West Palm Beach,0.9,Errand/Supplies
+5/21/2016 17:15,5/21/2016 17:23,Business,Orlando,Orlando,3.8,Errand/Supplies
+11/27/2016 6:43,11/27/2016 7:05,Business,Lahore,Morrisville,17.5,Commute
+4/16/2016 7:20,4/16/2016 7:22,Business,Midtown,San Francisco,1.4,
+12/27/2016 8:07,12/27/2016 8:10,Business,Raleigh,Morrisville,2.3,Moving
+11/9/2016 19:03,11/9/2016 19:36,Business,Raleigh,Downtown,15.5,
+10/6/2016 23:49,10/6/2016 23:55,Personal,Islamabad,Islamabad,2.9,Moving
+1/28/2016 5:40,1/28/2016 5:44,Business,Chapel Hill,Raleigh,2.6,
+2/7/2016 4:47,2/7/2016 5:02,Business,San Francisco,Downtown,5,Meeting
+8/14/2016 15:17,8/14/2016 15:27,Business,San Francisco,San Francisco,6.6,
+9/29/2016 7:01,9/29/2016 7:11,Business,Berkeley,Berkeley,7.8,Charity ($)
+8/16/2016 8:32,8/16/2016 9:45,Business,Chapel Hill,Downtown,60.6,
+8/13/2016 3:39,8/13/2016 3:41,Business,Raleigh,Raleigh,1.6,
+4/23/2016 13:20,4/23/2016 13:28,Business,Durham,Durham,6,Temporary Site
+2/7/2016 10:40,2/7/2016 10:44,Personal,Apex,Apex,3.9,
+11/22/2016 12:04,11/22/2016 12:14,Business,Lahore,Lahore,4,Errand/Supplies
+7/14/2016 11:18,7/14/2016 12:13,Business,Lahore,Islamabad,20.5,
+5/29/2016 20:36,5/29/2016 20:39,Business,Morrisville,Morrisville,2.1,
+9/12/2016 7:36,9/12/2016 7:48,Personal,Whitebridge,San Francisco,4.2,Meeting
+5/6/2016 14:29,5/6/2016 14:35,Business,Cary,Cary,2.1,
+7/10/2016 23:48,7/11/2016 0:01,Business,Islamabad,Islamabad,11.4,
+10/3/2016 23:34,10/3/2016 23:36,Business,Morrisville,Morrisville,0.9,Moving
+12/9/2016 4:31,12/9/2016 4:45,Business,Whitebridge,Fort Pierce,4.7,
+9/28/2016 20:09,9/28/2016 20:22,Business,Midtown,Whitebridge,10.8,Customer Visit
+12/26/2016 20:57,12/26/2016 21:22,Business,Cary,Cary,13.5,
+7/29/2016 7:35,7/29/2016 7:37,Business,Downtown,Downtown,1.3,Charity ($)
+2/20/2016 4:56,2/20/2016 5:04,Business,Kissimmee,Unknown Location,3.8,
+2/11/2016 18:36,2/11/2016 18:54,Personal,Whitebridge,Whitebridge,15.7,Temporary Site
+11/13/2016 7:44,11/13/2016 7:47,Business,Jacksonville,Karachi,1.9,Commute
+10/13/2016 16:26,10/13/2016 16:35,Business,Karachi,San Francisco,3.1,
+7/2/2016 20:41,7/2/2016 21:00,Business,Islamabad,Berkeley,9.8,
+9/29/2016 2:49,9/29/2016 3:09,Business,San Francisco,San Francisco,11.9,
+10/9/2016 2:20,10/9/2016 2:22,Business,Whitebridge,Chapel Hill,0.6,Meal/Entertain
+5/13/2016 22:44,5/13/2016 22:46,Business,Fort Pierce,Fort Pierce,1.4,
+1/9/2016 0:24,1/9/2016 0:50,Personal,Durham,Durham,10.4,
+2/8/2016 15:13,2/8/2016 15:54,Business,Orlando,Orlando,12.8,Between Offices
+12/28/2016 16:26,12/28/2016 16:32,Business,Kissimmee,West Palm Beach,5.3,Temporary Site
+8/4/2016 12:07,8/4/2016 12:09,Business,Karachi,Karachi,0.5,Meeting
+8/31/2016 14:32,8/31/2016 14:51,Business,Apex,Apex,17.6,Meeting
+7/24/2016 13:57,7/24/2016 14:27,Business,Cary,Unknown Location,11.9,Temporary Site
+11/13/2016 23:21,11/13/2016 23:29,Business,Midtown,West Palm Beach,5.6,
+11/19/2016 22:56,11/19/2016 23:00,Business,Raleigh,West Palm Beach,2,Moving
+7/30/2016 5:05,7/30/2016 5:28,Business,Lahore,Whitebridge,12.4,Meeting
+7/29/2016 11:26,7/29/2016 11:32,Personal,Karachi,Cary,4.8,Errand/Supplies
+3/14/2016 16:27,3/14/2016 16:42,Business,Lahore,Lahore,8.3,Moving
+9/21/2016 11:03,9/21/2016 11:23,Business,Raleigh,Lahore,14,
+9/30/2016 16:33,9/30/2016 16:37,Business,Whitebridge,Karachi,4.3,Temporary Site
+9/24/2016 7:40,9/24/2016 7:52,Business,Chapel Hill,Chapel Hill,7.2,
+9/25/2016 6:40,9/25/2016 6:46,Business,Whitebridge,Whitebridge,3.7,Between Offices
+4/14/2016 18:11,4/14/2016 18:21,Business,West Palm Beach,West Palm Beach,7.5,Between Offices
+1/15/2016 14:20,1/15/2016 14:47,Business,Midtown,Midtown,11.9,
+9/16/2016 11:02,9/16/2016 11:05,Business,Lahore,Apex,1,
+10/3/2016 8:14,10/3/2016 8:16,Business,Durham,Midtown,1.3,Customer Visit
+8/17/2016 18:09,8/17/2016 18:30,Business,Chapel Hill,Kissimmee,16.3,
+11/24/2016 9:25,11/24/2016 9:33,Business,Unknown Location,Islamabad,4.7,
+12/24/2016 4:45,12/24/2016 5:20,Business,Kissimmee,West Palm Beach,14.7,Meeting
+7/19/2016 7:50,7/19/2016 8:04,Business,Whitebridge,San Francisco,4.6,
+8/25/2016 12:52,8/25/2016 13:06,Business,West Palm Beach,Unknown Location,4.8,Moving
+10/20/2016 11:23,10/20/2016 11:29,Business,Downtown,Morrisville,3,Charity ($)
+2/10/2016 11:45,2/10/2016 11:47,Business,Apex,Lahore,0.8,
+4/26/2016 5:04,4/26/2016 5:06,Business,Unknown Location,Whitebridge,1.9,
+8/5/2016 7:17,8/5/2016 10:58,Business,Midtown,Durham,72.1,
+7/21/2016 6:14,7/21/2016 6:27,Business,West Palm Beach,West Palm Beach,11.8,
+9/2/2016 10:28,9/2/2016 10:30,Business,Lahore,Lahore,1.6,
+11/11/2016 7:37,11/11/2016 7:47,Business,Kissimmee,Kissimmee,7.2,Meal/Entertain
+8/3/2016 21:12,8/3/2016 21:20,Business,Raleigh,Durham,4.2,Commute
+6/23/2016 21:46,6/23/2016 21:48,Business,Islamabad,Islamabad,0.6,Charity ($)
+6/29/2016 11:20,6/29/2016 11:30,Business,Lahore,Lahore,5.9,
+5/6/2016 9:48,5/6/2016 10:00,Business,Karachi,Karachi,7.8,
+7/18/2016 8:17,7/18/2016 8:31,Business,Cary,Cary,10.2,Meeting
+7/11/2016 14:58,7/11/2016 15:15,Business,Midtown,San Francisco,12.5,Customer Visit
+4/14/2016 18:40,4/14/2016 18:42,Business,San Francisco,Downtown,0.8,
+11/17/2016 14:40,11/17/2016 14:45,Business,Jacksonville,Cary,3.3,
+5/17/2016 16:09,5/17/2016 16:15,Personal,Orlando,Jacksonville,4.3,Temporary Site
+3/24/2016 8:47,3/24/2016 8:51,Business,Kissimmee,Kissimmee,3.3,Moving
+9/22/2016 0:52,9/22/2016 0:59,Business,Apex,Kissimmee,5.7,Moving
+10/6/2016 5:45,10/6/2016 5:52,Business,Orlando,Orlando,3.4,Airport/Travel
+5/27/2016 0:21,5/27/2016 0:23,Business,Orlando,Jacksonville,1.4,
+6/5/2016 1:48,6/5/2016 1:57,Business,West Palm Beach,Raleigh,3.3,
+12/15/2016 4:03,12/15/2016 5:24,Business,Kissimmee,Kissimmee,27.8,Between Offices
